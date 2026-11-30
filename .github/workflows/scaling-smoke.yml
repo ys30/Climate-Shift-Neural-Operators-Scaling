@@ -1,0 +1,26 @@
+name: FNO scaling smoke
+on:
+  push:
+    paths:
+      - 'src/**'
+      - 'scripts/scale_smoke.py'
+      - '.github/workflows/scaling-smoke.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: PYTHONPATH=src python scripts/scale_smoke.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scaling-smoke
+          path: smoke.json
+          if-no-files-found: error
