@@ -1,0 +1,55 @@
+name: AWI D2 nested historical data extraction
+on:
+  push:
+    paths:
+      - '.github/workflows/awi-d2-export.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'numpy>=1.24,<3' 'xarray>=2024.1' 'zarr>=2.16,<4' 'gcsfs>=2024.1' 'cftime>=1.6'
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-historical-cohort
+          run-id: 46557086795
+          github-token: ${{ github.token }}
+          path: data/d0
+      - run: |
+          echo 'ac0a354032836c5de5463b122d26fad2270fd5ba2ebb48f43074105c8ce7b914  data/d0/e1_cmip6_v45_awi_historical.npz' | sha256sum -c -
+          PYTHONPATH=src python scripts/export_awi_d2.py --manifest experiments/cmip6_v40_first_two_catalog_triples.json --output data/d2/awi_d2.npz
+      - run: |
+          python - <<'PY'
+          import numpy as np, hashlib, json
+          from pathlib import Path
+          a=np.load('data/d0/e1_cmip6_v45_awi_historical.npz',allow_pickle=False)
+          b=np.load('data/d2/awi_d2.npz',allow_pickle=False)
+          lookup={t:i for i,t in enumerate(b['source_times'])}
+          assert len(lookup)==3840
+          ids=[lookup[t] for t in a['source_times']]
+          for k in ('X','y','years','source_times','target_times'):
+              assert np.array_equal(a[k],b[k][ids]),k
+          assert np.array_equal(a['latitude'],b['latitude'])
+          days=(b['source_times'].astype('datetime64[D]')-b['source_times'].astype('datetime64[M]')).astype(int)+1
+          mask=(b['years']>=2005)|np.isin(days,[2,6,12,16,22,26])
+          assert mask.sum()==2040
+          np.savez_compressed('data/d2/awi_d1.npz',**{k:(b[k] if k=='latitude' else b[k][mask]) for k in b.files})
+          report={k:hashlib.sha256(Path('data/d2/'+k).read_bytes()).hexdigest() for k in ('awi_d1.npz','awi_d2.npz')}
+          report['D0_exact_overlap']=True
+          Path('data/d2/nested_manifest.json').write_text(json.dumps(report,indent=2))
+          print(report)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: awi-d1-d2-nested-historical
+          path: data/d2/
+          retention-days: 90
+          if-no-files-found: error
