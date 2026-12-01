@@ -1,0 +1,42 @@
+name: AWI frozen SSP scaling evaluation
+on:
+  push:
+    paths:
+      - '.github/workflows/awi-ssp.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install 'numpy>=1.24,<3' 'xarray>=2024.1' 'zarr>=2.16,<4' 'gcsfs>=2024.1' 'cftime>=1.6'
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/download-artifact@v4
+        with:
+          name: e1-cmip6-v45-awi-historical-only-training-data
+          repository: ys30/Climate-Shift-Neural-Operators
+          run-id: 45857281051
+          github-token: ${{ secrets.SOURCE_ACTIONS_TOKEN || github.token }}
+          path: data/processed
+      - run: echo 'ac0a354032836c5de5463b122d26fad2270fd5ba2ebb48f43074105c8ce7b914  data/processed/e1_cmip6_v45_awi_historical.npz' | sha256sum -c -
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: awi-full-*
+          run-id: 46513382306
+          github-token: ${{ github.token }}
+          path: inputs
+      - run: PYTHONPATH=src python scripts/evaluate_scaling_ssp.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: awi-frozen-ssp-scaling
+          path: ssp_results.json
+          retention-days: 90
+          if-no-files-found: error
