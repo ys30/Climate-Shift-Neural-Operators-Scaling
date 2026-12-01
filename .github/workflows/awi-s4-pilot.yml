@@ -1,0 +1,39 @@
+name: AWI S4 scaling CPU pilot
+on:
+  push:
+    paths:
+      - '.github/workflows/awi-s4-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        config: [S4]
+        seed: [11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install 'numpy>=1.24,<3'
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-historical-cohort
+          run-id: 46557086795
+          github-token: ${{ github.token }}
+          path: data/processed
+      - run: |
+          PYTHONPATH=src python scripts/fit_awi_scaling.py --input data/processed/e1_cmip6_v45_awi_historical.npz --output-dir results --config ${{ matrix.config }} --epochs 2 --seed ${{ matrix.seed }} --tail-weight 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: awi-s4-pilot-${{ matrix.config }}-seed${{ matrix.seed }}
+          path: results/
+          if-no-files-found: error
