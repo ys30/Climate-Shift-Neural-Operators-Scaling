@@ -54,7 +54,7 @@ def fit_historical(npz, output_dir, seed=11, epochs=2, width=8, modes=4,
                    tail_weight=0.0, batch_size=8, depth=2):
     started=time.perf_counter()
     import torch
-    if (epochs<1 or epochs>100 or (width,modes,depth) not in ((8,4,2),(32,8,4))
+    if (epochs<1 or epochs>100 or (width,modes,depth) not in ((8,4,2),(32,8,4),(64,8,4))
             or batch_size<1 or tail_weight not in (0.0,1.0,3.0)):
         raise ValueError("Unexpected unfrozen smoke/training configuration")
     out=Path(output_dir)
@@ -161,9 +161,9 @@ def main():
     p.add_argument("--seed",type=int,default=11)
     p.add_argument("--epochs",type=int,default=2)
     p.add_argument("--tail-weight",type=float,default=0.0)
-    p.add_argument("--config",choices=["S0","S1"],required=True)
+    p.add_argument("--config",choices=["S0","S1","S2"],required=True)
     args=p.parse_args()
-    width,modes,depth={"S0":(8,4,2),"S1":(32,8,4)}[args.config]
+    width,modes,depth={"S0":(8,4,2),"S1":(32,8,4),"S2":(64,8,4)}[args.config]
     r=fit_historical(args.input,args.output_dir,seed=args.seed,epochs=args.epochs,
                      tail_weight=args.tail_weight,width=width,modes=modes,depth=depth)
     print(json.dumps({"status":r["status"],"seed":r["seed"],"epochs":r["epochs"],
