@@ -1,0 +1,47 @@
+name: AWI recovered S4 D2 SSP evaluation
+on:
+  push:
+    paths:
+      - '.github/workflows/awi-s4-d2-ssp.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install 'numpy>=1.24,<3' 'xarray>=2024.1' 'zarr>=2.16,<4' 'gcsfs>=2024.1' 'cftime>=1.6'
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-historical-cohort
+          run-id: 46557086795
+          github-token: ${{ github.token }}
+          path: data/processed
+      - run: echo 'ac0a354032836c5de5463b122d26fad2270fd5ba2ebb48f43074105c8ce7b914  data/processed/e1_cmip6_v45_awi_historical.npz' | sha256sum -c -
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: awi-density-full-S4-D2-*
+          run-id: 47036264507
+          github-token: ${{ github.token }}
+          path: inputs
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-d1-d2-nested-historical
+          run-id: 46730268545
+          github-token: ${{ github.token }}
+          path: data/dense
+      - run: PYTHONPATH=src python scripts/evaluate_awi_density_s4d2_ssp.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: awi-s4-d2-ssp
+          path: ssp_results.json
+          retention-days: 90
+          if-no-files-found: error
