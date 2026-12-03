@@ -102,13 +102,14 @@ def fit_historical(npz, output_dir, seed=11, epochs=2, width=8, modes=4,
         elapsed_before=0.0
         peak_before=0
         if resume:
-            state=torch.load(resume,map_location="cpu",weights_only=True)
+            with torch.serialization.safe_globals([np._core.multiarray.scalar, np.dtype, type(np.dtype(np.float64))]):
+                state=torch.load(resume,map_location="cpu",weights_only=True)
             assert state["epoch"]==end_epoch-25 and state["seed"]==seed and state["npz_sha256"]==digest
             assert state["config"]==[width,modes,depth] and state["reference_sha256"]==REQUIRED_SHA
             assert state["torch_version"]==str(torch.__version__) and state["numpy_version"]==np.__version__
             model.load_state_dict(state["model"],strict=True)
             optimizer.load_state_dict(state["optimizer"])
-            history=state["history"]; best_loss=state["best_loss"]
+            history=[{"epoch":int(h["epoch"]),"training_loss_standardized":float(h["training_loss_standardized"]),"validation_mse_standardized":float(h["validation_mse_standardized"])} for h in state["history"]]; best_loss=float(state["best_loss"])
             best_epoch=state["best_epoch"]; best_state=state["best_state"]
             elapsed_before=state["elapsed_seconds"]; peak_before=state["peak_rss_kib_linux"]
             torch.set_rng_state(state["rng"])
@@ -138,7 +139,7 @@ def fit_historical(npz, output_dir, seed=11, epochs=2, width=8, modes=4,
                 total=0.0
                 for b in ids_val.split(32):
                     total+=float((model(x_tensor[b])-y_tensor[b]).square().sum())
-                val_loss=total/len(ids_val)/np.prod(y.shape[1:])
+                val_loss=float(total/len(ids_val)/np.prod(y.shape[1:]))
             if not np.isfinite(val_loss):
                 raise ValueError(f"{name} nonfinite validation MSE")
             history.append({"epoch":epoch,
