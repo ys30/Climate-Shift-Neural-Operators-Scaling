@@ -1,0 +1,131 @@
+name: AWI S4 D2 resume from epoch 25
+on:
+  push:
+    paths:
+      - '.github/workflows/awi-s4-d2-resume.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  stage50:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [11, 22, 33]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install 'numpy>=1.24,<3'
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-historical-cohort
+          run-id: 46557086795
+          github-token: ${{ github.token }}
+          path: data/d0
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-d1-d2-nested-historical
+          run-id: 46730268545
+          github-token: ${{ github.token }}
+          path: data/dense
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-s4-d2-stage25-seed${{ matrix.seed }}
+          run-id: 46958347216
+          github-token: ${{ github.token }}
+          path: resume
+      - run: |
+          PYTHONPATH=src python scripts/fit_awi_density_segmented.py --input data/dense/awi_d2.npz --d0 data/d0/e1_cmip6_v45_awi_historical.npz --density D2 --config S4 --output-dir results --epochs 100 --end-epoch 50 --seed ${{ matrix.seed }} --tail-weight 0 --resume resume/resume.pt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: awi-s4-d2-stage50-seed${{ matrix.seed }}
+          path: results/
+          retention-days: 90
+          if-no-files-found: error
+  stage75:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    needs: stage50
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [11, 22, 33]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install 'numpy>=1.24,<3'
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-historical-cohort
+          run-id: 46557086795
+          github-token: ${{ github.token }}
+          path: data/d0
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-d1-d2-nested-historical
+          run-id: 46730268545
+          github-token: ${{ github.token }}
+          path: data/dense
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-s4-d2-stage50-seed${{ matrix.seed }}
+          path: resume
+      - run: |
+          PYTHONPATH=src python scripts/fit_awi_density_segmented.py --input data/dense/awi_d2.npz --d0 data/d0/e1_cmip6_v45_awi_historical.npz --density D2 --config S4 --output-dir results --epochs 100 --end-epoch 75 --seed ${{ matrix.seed }} --tail-weight 0 --resume resume/resume.pt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: awi-s4-d2-stage75-seed${{ matrix.seed }}
+          path: results/
+          retention-days: 90
+          if-no-files-found: error
+  stage100:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    needs: stage75
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [11, 22, 33]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install 'numpy>=1.24,<3'
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-historical-cohort
+          run-id: 46557086795
+          github-token: ${{ github.token }}
+          path: data/d0
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-d1-d2-nested-historical
+          run-id: 46730268545
+          github-token: ${{ github.token }}
+          path: data/dense
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-s4-d2-stage75-seed${{ matrix.seed }}
+          path: resume
+      - run: |
+          PYTHONPATH=src python scripts/fit_awi_density_segmented.py --input data/dense/awi_d2.npz --d0 data/d0/e1_cmip6_v45_awi_historical.npz --density D2 --config S4 --output-dir results --epochs 100 --end-epoch 100 --seed ${{ matrix.seed }} --tail-weight 0 --resume resume/resume.pt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: awi-density-full-S4-D2-seed${{ matrix.seed }}
+          path: results/
+          retention-days: 90
+          if-no-files-found: error
