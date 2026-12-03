@@ -1,0 +1,41 @@
+name: Cross GCM fixed-step scaling pilot
+on:
+  push:
+    paths:
+      - '.github/workflows/cross-gcm-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        gcm: [BCC-CSM2-MR, CAMS-CSM1-0]
+        config: [S1, S2]
+        density: [D0, D2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install 'numpy>=1.24,<3'
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/download-artifact@v4
+        with:
+          name: cross-gcm-density-${{ matrix.gcm }}
+          run-id: 47164374779
+          github-token: ${{ github.token }}
+          path: data/native
+      - run: |
+          PYTHONPATH=src python scripts/fit_cross_gcm_density.py --input data/native --gcm ${{ matrix.gcm }} --config ${{ matrix.config }} --density ${{ matrix.density }} --output-dir results --epochs 2 --seed 11 --tail-weight 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cross-gcm-pilot-${{ matrix.gcm }}-${{ matrix.config }}-${{ matrix.density }}
+          path: results/
+          retention-days: 90
+          if-no-files-found: error
