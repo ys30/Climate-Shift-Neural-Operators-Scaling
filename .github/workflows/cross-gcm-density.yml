@@ -1,0 +1,29 @@
+name: Cross GCM historical density export
+on:
+  push:
+    paths:
+      - '.github/workflows/cross-gcm-density.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        gcm: [BCC-CSM2-MR, CAMS-CSM1-0]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'numpy>=1.24,<3' 'xarray>=2024.1' 'zarr>=2.16,<4' 'gcsfs>=2024.1' 'cftime>=1.6'
+      - run: PYTHONPATH=src python scripts/export_cross_gcm_density.py --gcm ${{ matrix.gcm }} --output results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cross-gcm-density-${{ matrix.gcm }}
+          path: results/
+          retention-days: 90
+          if-no-files-found: error
