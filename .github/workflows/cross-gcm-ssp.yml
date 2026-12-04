@@ -1,0 +1,44 @@
+name: Cross GCM frozen SSP evaluation
+on:
+  push:
+    paths:
+      - '.github/workflows/cross-gcm-ssp.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        gcm: [BCC-CSM2-MR, CAMS-CSM1-0]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install 'numpy>=1.24,<3' 'xarray>=2024.1' 'zarr>=2.16,<4' 'gcsfs>=2024.1' 'cftime>=1.6'
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/download-artifact@v4
+        with:
+          name: cross-gcm-density-${{ matrix.gcm }}
+          run-id: 47164374779
+          github-token: ${{ github.token }}
+          path: data/native
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cross-gcm-full-${{ matrix.gcm }}-*
+          run-id: 47222473364
+          github-token: ${{ github.token }}
+          path: inputs
+      - run: PYTHONPATH=src python scripts/evaluate_cross_gcm_ssp.py --gcm ${{ matrix.gcm }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cross-gcm-ssp-${{ matrix.gcm }}
+          path: ssp_results.json
+          retention-days: 90
+          if-no-files-found: error
