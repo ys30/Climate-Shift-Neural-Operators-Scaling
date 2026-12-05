@@ -1,6 +1,6 @@
 # Beyond Model Scaling: Data Density, Training Budget, and Extreme-Event Fidelity of Neural Operators under Climate Shift
 
-**Working manuscript v0.1 — results-backed draft, not submitted.** References, figure assets, independent reproducibility checks, and journal formatting remain to be completed.
+**Working manuscript v0.2 — results-backed draft, not submitted.** References, figure assets, independent reproducibility checks, and journal formatting remain to be completed.
 
 ## Abstract
 
@@ -10,7 +10,7 @@ Neural operators are promising for data-driven prediction, but the consequences 
 
 Neural operators approximate mappings between fields and have become an important approach to scientific machine learning. Their predictive utility under future climate conditions depends not only on interpolation within the historical training distribution but also on robustness to shifts in temperature statistics and extremes. Larger networks may fit more complex relationships, yet their relative benefits under restricted historical sampling and finite optimization budgets are not guaranteed.
 
-This study addresses three questions: (i) how capacity affects future prediction skill relative to historical validation; (ii) whether increasing the diversity of sampled historical dates improves generalization under fixed update counts; and (iii) whether aggregate prediction skill adequately reflects upper-tail and contiguous extreme-event fidelity. We examine these questions in a matched three-GCM design and use the wider AWI architecture and loss-function experiments as complementary sensitivity analyses. We do not claim a universal scaling law or operational climate forecasting skill. A targeted literature review is required before making novelty or priority claims.
+This study addresses three questions: (i) how capacity affects future prediction skill relative to historical validation; (ii) whether increasing the diversity of sampled historical dates improves generalization under fixed update counts; and (iii) whether aggregate prediction skill adequately reflects upper-tail and contiguous extreme-event fidelity. We examine these questions in a matched three-GCM design and use the wider AWI architecture and loss-function experiments as complementary sensitivity analyses. We do not claim a universal scaling law or operational climate forecasting skill. Recent work on climate-invariant learning ([2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10849594/)), NeuralGCM ([2024](https://doi.org/10.1038/s41586-024-07744-y)), and future-temperature bias ([2026](https://doi.org/10.1029/2025GL119740)) establishes that historical-to-future transfer is a known challenge. Global weather scaling experiments ([Yu et al., 2026](https://proceedings.mlr.press/v306/yu26r.html)) further identify data-versus-capacity tradeoffs at fixed compute. Heatwave cold biases are also documented in operational AI weather models ([2026](https://doi.org/10.1002/met.70249)). Our contribution is narrower: matched capacity-by-sampling-density contrasts in one-step simulated future temperature fields and contiguous hot-event fidelity, at fixed optimizer updates, with explicit initialization and temporal sensitivity. See [literature positioning](../docs/literature_positioning.md).
 
 ## 2. Methods
 
@@ -86,6 +86,8 @@ Fixed-seed 7- and 14-day block intervals excluded zero for all six D2 capacity R
 D2–D1 recall interactions were consistently negative: -17.51/-10.17 (AWI), -9.67/-8.29 (BCC), and -13.04/-10.46 (CAMS) for SSP245/585, respectively. The range was -17.51 to -8.29 percentage points. This direction consistency is descriptive and the joint intervals qualify its robustness.
 
 ## 4. Discussion
+
+The observed data-density advantage is consistent with, but does not reproduce, compute-optimal global weather scaling results (Yu et al., 2026). Existing evidence for cold-biased AI climate forecasts and heatwave temperature errors motivates the tail diagnostics; their existence alone is not a novel finding. Our factorial design instead quantifies how such errors change with capacity and sampling density. Effective-resolution studies ([2026](https://journals.ametsoc.org/view/journals/aies/5/4/AIES-D-25-0121.1.xml)) motivate spectral analysis, but our diagnostics do not establish smoothing as a causal mechanism.
 
 The study distinguishes capacity scaling from sampling density and optimization-step budgets. The three-GCM pattern suggests that a larger FNO trained under a fixed update count need not improve future temperature prediction, even when historical training data are increased. The comparison does not distinguish representational effects from architecture-dependent convergence, regularization, optimizer behavior or other training choices. Equal steps are not equal compute. The upper-tail and event-day diagnostics show that average error alone can conceal practically relevant changes in hot-event prediction. The evidence supports reporting multiple complementary fidelity metrics rather than selecting an architecture exclusively by historical MSE.
 
