@@ -1,6 +1,6 @@
 # Beyond Model Scaling: Data Density, Training Budget, and Extreme-Event Fidelity of Neural Operators under Climate Shift
 
-**Working manuscript v0.2 — results-backed draft, not submitted.** References, figure assets, independent reproducibility checks, and journal formatting remain to be completed.
+**Working manuscript v0.3 — results-backed draft, not submitted.** References, figure assets, independent reproducibility checks, and journal formatting remain to be completed.
 
 ## Abstract
 
@@ -85,11 +85,28 @@ Fixed-seed 7- and 14-day block intervals excluded zero for all six D2 capacity R
 
 D2–D1 recall interactions were consistently negative: -17.51/-10.17 (AWI), -9.67/-8.29 (BCC), and -13.04/-10.46 (CAMS) for SSP245/585, respectively. The range was -17.51 to -8.29 percentage points. This direction consistency is descriptive and the joint intervals qualify its robustness.
 
+### 3.7 Independent near-present SSP reference and baseline skill
+
+The 2015–2024 SSP reference evaluation uses 240 previously unused pairs per GCM/scenario, compared with 72 sparse future pairs, without changing any checkpoint. It is a simulated near-present reference, not an observational or CMIP6 Historical test. Monthly local climatology and monthly local linear anomaly regression are fitted exclusively to D0 historical pairs. All 36 configuration-level means (three GCMs, two scenarios, six configurations) outperform persistence, climatology and D0 linear anomaly regression in both periods. Density-matched statistical baselines remain to be evaluated.
+
+At D2, the larger S2 model has higher mean RMSE than S1 in all six reference comparisons. The future-minus-reference change in the capacity contrast is:
+
+| GCM | SSP | Reference S2-S1 (K) | Future S2-S1 (K) | Difference (K) |
+|---|---|---:|---:|---:|
+| AWI | 245 | 0.01834 | 0.00575 | -0.01259 |
+| AWI | 585 | 0.02084 | 0.03212 | 0.01128 |
+| BCC | 245 | 0.04613 | -0.02091 | -0.06704 |
+| BCC | 585 | 0.02255 | 0.07367 | 0.05112 |
+| CAMS | 245 | 0.00369 | 0.01286 | 0.00917 |
+| CAMS | 585 | 0.00444 | 0.03937 | 0.03493 |
+
+Under SSP585, the additional loss of S2 relative to S1 is positive in all three GCMs, also in persistence-normalized RMSE skill (additional relative skill loss approximately 0.65, 1.88 and 1.41 percentage points in AWI, BCC and CAMS respectively). SSP245 shows mixed signs. These results demonstrate that capacity disadvantage is not unique to future climate conditions. They suggest possible amplification under SSP585 but do not identify a causal forcing effect, because sampled years, weather variability and baseline difficulty differ. The comparison is descriptive; no new reference-to-future uncertainty interval has yet been computed.
+
 ## 4. Discussion
 
 The observed data-density advantage is consistent with, but does not reproduce, compute-optimal global weather scaling results (Yu et al., 2026). Existing evidence for cold-biased AI climate forecasts and heatwave temperature errors motivates the tail diagnostics; their existence alone is not a novel finding. Our factorial design instead quantifies how such errors change with capacity and sampling density. Effective-resolution studies ([2026](https://journals.ametsoc.org/view/journals/aies/5/4/AIES-D-25-0121.1.xml)) motivate spectral analysis, but our diagnostics do not establish smoothing as a causal mechanism.
 
-The study distinguishes capacity scaling from sampling density and optimization-step budgets. The three-GCM pattern suggests that a larger FNO trained under a fixed update count need not improve future temperature prediction, even when historical training data are increased. The comparison does not distinguish representational effects from architecture-dependent convergence, regularization, optimizer behavior or other training choices. Equal steps are not equal compute. The upper-tail and event-day diagnostics show that average error alone can conceal practically relevant changes in hot-event prediction. The evidence supports reporting multiple complementary fidelity metrics rather than selecting an architecture exclusively by historical MSE.
+The independent near-present reference establishes that the larger-model disadvantage predates the future evaluation; a climate-specific amplification claim must therefore be separated from ordinary generalization and optimization limitations. The study distinguishes capacity scaling from sampling density and optimization-step budgets. The three-GCM pattern suggests that a larger FNO trained under a fixed update count need not improve future temperature prediction, even when historical training data are increased. The comparison does not distinguish representational effects from architecture-dependent convergence, regularization, optimizer behavior or other training choices. Equal steps are not equal compute. The upper-tail and event-day diagnostics show that average error alone can conceal practically relevant changes in hot-event prediction. The evidence supports reporting multiple complementary fidelity metrics rather than selecting an architecture exclusively by historical MSE.
 
 Limitations include one realization per GCM, three sampled future summers, three seeds, native-grid differences, daily mean rather than maximum temperature, and a one-step supervised simulated target. Temporal bootstrap intervals do not capture uncertainty from the choice of climate models, years or forcing scenarios. The three-day local-P95 event is a research definition, not a universal heatwave or health-risk definition. Additional GCMs, ensembles, independent years, autoregressive evaluations, architecture-specific optimization and comparison against other operator families are future work.
 
