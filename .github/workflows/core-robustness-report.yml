@@ -1,0 +1,43 @@
+name: Core robustness tables and figures
+on:
+  push:
+    paths:
+      - '.github/workflows/core-robustness-report.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy matplotlib
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-robustness
+          run-id: 47489644323
+          github-token: ${{ github.token }}
+          path: inputs/awi
+      - uses: actions/download-artifact@v4
+        with:
+          name: cross-gcm-robustness-BCC-CSM2-MR
+          run-id: 47489651559
+          github-token: ${{ github.token }}
+          path: inputs/bcc
+      - uses: actions/download-artifact@v4
+        with:
+          name: cross-gcm-robustness-CAMS-CSM1-0
+          run-id: 47489651559
+          github-token: ${{ github.token }}
+          path: inputs/cams
+      - run: python scripts/collect_core_robustness.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: core-robustness-report
+          path: results/
+          retention-days: 90
+          if-no-files-found: error
