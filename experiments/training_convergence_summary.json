@@ -1,0 +1,293 @@
+{
+  "source_run": 47570542335,
+  "groups": [
+    {
+      "gcm": "AWI",
+      "density": "D0",
+      "config": "S1",
+      "best_intervals": [
+        14,
+        16,
+        15
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 20.10007198855491,
+      "late_validation_change_pct_mean": 0.5805589531415226,
+      "late_training_change_pct_mean": -25.792351188455665,
+      "elapsed_seconds_mean": 404.4073011856667,
+      "peak_rss_MiB_mean": 501.7513020833333
+    },
+    {
+      "gcm": "AWI",
+      "density": "D0",
+      "config": "S2",
+      "best_intervals": [
+        11,
+        10,
+        12
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 7.294521292465956,
+      "late_validation_change_pct_mean": -2.074640961356178,
+      "late_training_change_pct_mean": -20.707640154624126,
+      "elapsed_seconds_mean": 1892.6432329736665,
+      "peak_rss_MiB_mean": 604.70703125
+    },
+    {
+      "gcm": "AWI",
+      "density": "D1",
+      "config": "S1",
+      "best_intervals": [
+        24,
+        31,
+        30
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 15.15571689023114,
+      "late_validation_change_pct_mean": 2.2090205418418587,
+      "late_training_change_pct_mean": -34.710514217890434,
+      "elapsed_seconds_mean": 366.6791212813334,
+      "peak_rss_MiB_mean": 513.7421875
+    },
+    {
+      "gcm": "AWI",
+      "density": "D1",
+      "config": "S2",
+      "best_intervals": [
+        26,
+        13,
+        25
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 7.0479114255475634,
+      "late_validation_change_pct_mean": -0.032607714756009244,
+      "late_training_change_pct_mean": -20.379843082047717,
+      "elapsed_seconds_mean": 2180.2808875356664,
+      "peak_rss_MiB_mean": 621.6041666666666
+    },
+    {
+      "gcm": "AWI",
+      "density": "D2",
+      "config": "S1",
+      "best_intervals": [
+        64,
+        60,
+        48
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 11.524869190769792,
+      "late_validation_change_pct_mean": 4.610263123665481,
+      "late_training_change_pct_mean": -21.468883073857587,
+      "elapsed_seconds_mean": 451.46909461,
+      "peak_rss_MiB_mean": 533.7109375
+    },
+    {
+      "gcm": "AWI",
+      "density": "D2",
+      "config": "S2",
+      "best_intervals": [
+        35,
+        34,
+        28
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 9.72333286151467,
+      "late_validation_change_pct_mean": 2.2039104681546093,
+      "late_training_change_pct_mean": -34.39525176771044,
+      "elapsed_seconds_mean": 2308.991008509333,
+      "peak_rss_MiB_mean": 641.28515625
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "density": "D0",
+      "config": "S1",
+      "best_intervals": [
+        13,
+        14,
+        15
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 22.373942300221035,
+      "late_validation_change_pct_mean": -0.6228435383293837,
+      "late_training_change_pct_mean": -17.7772266445645,
+      "elapsed_seconds_mean": 379.3400503746666,
+      "peak_rss_MiB_mean": 493.3255208333333
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "density": "D0",
+      "config": "S2",
+      "best_intervals": [
+        6,
+        12,
+        8
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 6.366541332002503,
+      "late_validation_change_pct_mean": -1.779219216969171,
+      "late_training_change_pct_mean": -9.054823770099178,
+      "elapsed_seconds_mean": 1661.7906793083332,
+      "peak_rss_MiB_mean": 596.4283854166666
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "density": "D1",
+      "config": "S1",
+      "best_intervals": [
+        19,
+        23,
+        22
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 22.683981191408552,
+      "late_validation_change_pct_mean": 0.9106697117609549,
+      "late_training_change_pct_mean": -33.787214308981255,
+      "elapsed_seconds_mean": 527.427759086,
+      "peak_rss_MiB_mean": 500.8997395833333
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "density": "D1",
+      "config": "S2",
+      "best_intervals": [
+        11,
+        11,
+        14
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 9.232108950568682,
+      "late_validation_change_pct_mean": -1.4751580376776818,
+      "late_training_change_pct_mean": -22.754861239601222,
+      "elapsed_seconds_mean": 2018.6720911046668,
+      "peak_rss_MiB_mean": 606.7786458333334
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "density": "D2",
+      "config": "S1",
+      "best_intervals": [
+        36,
+        40,
+        36
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 12.596059866768387,
+      "late_validation_change_pct_mean": 3.394684665241369,
+      "late_training_change_pct_mean": -28.573478005278815,
+      "elapsed_seconds_mean": 500.50526418933333,
+      "peak_rss_MiB_mean": 517.56640625
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "density": "D2",
+      "config": "S2",
+      "best_intervals": [
+        25,
+        26,
+        30
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 12.23345132819258,
+      "late_validation_change_pct_mean": 0.5647714257290604,
+      "late_training_change_pct_mean": -34.3250902220685,
+      "elapsed_seconds_mean": 2030.94512856,
+      "peak_rss_MiB_mean": 622.30078125
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "density": "D0",
+      "config": "S1",
+      "best_intervals": [
+        16,
+        13,
+        19
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 18.49036279314653,
+      "late_validation_change_pct_mean": 0.5232706062770043,
+      "late_training_change_pct_mean": -27.15929071436228,
+      "elapsed_seconds_mean": 429.6676391826666,
+      "peak_rss_MiB_mean": 490.9934895833333
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "density": "D0",
+      "config": "S2",
+      "best_intervals": [
+        13,
+        7,
+        12
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 7.719334304523436,
+      "late_validation_change_pct_mean": -1.4168632926329934,
+      "late_training_change_pct_mean": -18.983070361566618,
+      "elapsed_seconds_mean": 1800.0097939766667,
+      "peak_rss_MiB_mean": 596.7421875
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "density": "D1",
+      "config": "S1",
+      "best_intervals": [
+        28,
+        25,
+        30
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 19.65662464419582,
+      "late_validation_change_pct_mean": 2.2550716223111555,
+      "late_training_change_pct_mean": -29.82756648127801,
+      "elapsed_seconds_mean": 517.9507292133334,
+      "peak_rss_MiB_mean": 497.44921875
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "density": "D1",
+      "config": "S2",
+      "best_intervals": [
+        13,
+        20,
+        18
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 10.013065120512588,
+      "late_validation_change_pct_mean": -1.2770688539606279,
+      "late_training_change_pct_mean": -25.53502193864382,
+      "elapsed_seconds_mean": 1752.7872315156667,
+      "peak_rss_MiB_mean": 610.4518229166666
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "density": "D2",
+      "config": "S1",
+      "best_intervals": [
+        38,
+        39,
+        68
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 9.184573129039478,
+      "late_validation_change_pct_mean": 1.913076696541897,
+      "late_training_change_pct_mean": -22.474336361152496,
+      "elapsed_seconds_mean": 426.12180650966667,
+      "peak_rss_MiB_mean": 513.73828125
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "density": "D2",
+      "config": "S2",
+      "best_intervals": [
+        28,
+        20,
+        33
+      ],
+      "late_best_count": 0,
+      "final_excess_pct_mean": 9.460985667404756,
+      "late_validation_change_pct_mean": 1.3924895032449907,
+      "late_training_change_pct_mean": -30.041701236763547,
+      "elapsed_seconds_mean": 1866.4337638173336,
+      "peak_rss_MiB_mean": 615.13671875
+    }
+  ]
+}
