@@ -1,6 +1,6 @@
 # Beyond Model Scaling: Data Density, Training Budget, and Extreme-Event Fidelity of Neural Operators under Climate Shift
 
-**Working manuscript v0.5 — results-backed draft, not submitted.** References, figure assets, independent reproducibility checks, and journal formatting remain to be completed.
+**Working manuscript v0.6 — results-backed draft, not submitted.** References, figure assets, independent reproducibility checks, and journal formatting remain to be completed.
 
 ## Abstract
 
@@ -122,6 +122,12 @@ Joint month/seed intervals for persistence-normalized amplification likewise all
 A historical-only audit of all 54 common-factorial fits verified 100 finite training/validation records per fit, the minimum validation checkpoint index, and 54 distinct checkpoint hashes. No fitted model selected its optimum in intervals 81–100. S2 selected an earlier mean best interval than S1 in all nine GCM–density cells. At D2, mean best intervals were 57.3 versus 32.3 (AWI), 37.3 versus 27.0 (BCC), and 48.3 versus 27.0 (CAMS), for S1 and S2 respectively. All six D2 configuration means showed declining training loss but increasing validation MSE when comparing intervals 81–100 with 61–80. This pattern is consistent with overfitting under the existing protocol and does not support a simple explanation based solely on too few optimizer updates. It does not demonstrate optimal convergence, rule out learning-rate sensitivity, or establish overfitting as the causal explanation for capacity effects.
 
 At D2, mean S2/S1 elapsed-time ratios were 5.11, 4.06 and 4.38 for AWI, BCC and CAMS respectively; peak process RSS increased approximately 20%. These measurements are observed CPU runner costs, not controlled hardware benchmarks or equal-FLOP comparisons. See supplementary training curves and the machine-readable convergence summary.
+
+### 3.10 Event-duration and target-distribution sensitivity
+
+Re-evaluating 48 frozen models with minimum event durations of three and five consecutive days reproduces the original three-day scores. At D2 the five-day S2-minus-S1 recall contrasts are -16.19/-11.76 (AWI), -22.43/-19.17 (BCC), and -6.27/-7.86 (CAMS) percentage points for SSP245/585 respectively. All six mean contrasts become more negative, with an equal-case average of approximately -13.95 pp compared with -12.17 pp for three-day events. These are descriptive sensitivity results, without new paired uncertainty intervals.
+
+For SSP585, area-weighted target mean temperature in the sampled 2080 summer exceeds that in 2030 by 4.07, 4.03 and 2.26 K (AWI, BCC and CAMS). The corresponding P99 differences are 3.06, 5.76 and 1.84 K. Historical local monthly P95 exceedance fractions increase from 17.62% to 67.42%, 24.53% to 62.86%, and 10.81% to 35.63%, respectively. The distribution changes are not identical mean shifts across GCMs. These comparisons concern sampled simulated summers, not long-term climate trends; pooled spatial-temporal variance is not temporal weather variance. The matched near-present target distribution remains a separate diagnostic.
 
 ## 4. Discussion
 
