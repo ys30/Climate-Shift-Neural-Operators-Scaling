@@ -1,6 +1,6 @@
 # Beyond Model Scaling: Data Density, Training Budget, and Extreme-Event Fidelity of Neural Operators under Climate Shift
 
-**Working manuscript v0.3 — results-backed draft, not submitted.** References, figure assets, independent reproducibility checks, and journal formatting remain to be completed.
+**Working manuscript v0.4 — results-backed draft, not submitted.** References, figure assets, independent reproducibility checks, and journal formatting remain to be completed.
 
 ## Abstract
 
@@ -87,7 +87,7 @@ D2–D1 recall interactions were consistently negative: -17.51/-10.17 (AWI), -9.
 
 ### 3.7 Independent near-present SSP reference and baseline skill
 
-The 2015–2024 SSP reference evaluation uses 240 previously unused pairs per GCM/scenario, compared with 72 sparse future pairs, without changing any checkpoint. It is a simulated near-present reference, not an observational or CMIP6 Historical test. Monthly local climatology and monthly local linear anomaly regression are fitted exclusively to D0 historical pairs. All 36 configuration-level means (three GCMs, two scenarios, six configurations) outperform persistence, climatology and D0 linear anomaly regression in both periods. Density-matched statistical baselines remain to be evaluated.
+The 2015–2024 SSP reference evaluation uses 240 previously unused pairs per GCM/scenario, compared with 72 sparse future pairs, without changing any checkpoint. It is a simulated near-present reference, not an observational or CMIP6 Historical test. Monthly local climatology and monthly local linear anomaly regression are fitted exclusively to D0 historical pairs. All 36 configuration-level means (three GCMs, two scenarios, six configurations) outperform persistence, climatology and D0 linear anomaly regression in both periods. Density-matched climatology and linear anomaly baselines were subsequently fitted using the D0, D1 and D2 historical cohorts. Across both periods, 72 of 72 configuration-period means outperform all three matched baselines (including persistence).
 
 At D2, the larger S2 model has higher mean RMSE than S1 in all six reference comparisons. The future-minus-reference change in the capacity contrast is:
 
@@ -100,7 +100,22 @@ At D2, the larger S2 model has higher mean RMSE than S1 in all six reference com
 | CAMS | 245 | 0.00369 | 0.01286 | 0.00917 |
 | CAMS | 585 | 0.00444 | 0.03937 | 0.03493 |
 
-Under SSP585, the additional loss of S2 relative to S1 is positive in all three GCMs, also in persistence-normalized RMSE skill (additional relative skill loss approximately 0.65, 1.88 and 1.41 percentage points in AWI, BCC and CAMS respectively). SSP245 shows mixed signs. These results demonstrate that capacity disadvantage is not unique to future climate conditions. They suggest possible amplification under SSP585 but do not identify a causal forcing effect, because sampled years, weather variability and baseline difficulty differ. The comparison is descriptive; no new reference-to-future uncertainty interval has yet been computed.
+Under SSP585, the additional loss of S2 relative to S1 is positive in all three GCMs, also in persistence-normalized RMSE skill (additional relative skill loss approximately 0.65, 1.88 and 1.41 percentage points in AWI, BCC and CAMS respectively). SSP245 shows mixed signs. These results demonstrate that capacity disadvantage is not unique to future climate conditions. They suggest possible amplification under SSP585 but do not identify a causal forcing effect, because sampled years, weather variability and baseline difficulty differ. A subsequent exploratory 4,000-replicate paired bootstrap resamples months within each year, retaining both scheduled dates and full spatial fields, with independent draws between reference and future periods. Whole-year resampling and joint paired seed resampling provide sensitivity analyses. All six D2 RMSE amplification joint month/seed intervals include zero; only CAMS SSP585 excludes zero under joint whole-year/seed resampling. Consequently, SSP585 amplification is a suggestive descriptive pattern, not a robustly established shift-specific effect.
+
+### 3.8 Density-matched baselines and reference-shift uncertainty
+
+For SSP585 future D2, linear anomaly RMSE is 2.0650, 2.5893 and 2.3515 K for AWI, BCC and CAMS, respectively. S1 achieves 1.6890, 2.3368 and 1.9093 K (18.21%, 9.75%, and 18.80% lower). These comparisons hold training sample density fixed, but do not establish superiority over other neural architectures.
+
+| GCM | SSP | D2 RMSE amplification (K) | Joint month/seed 95% sensitivity interval |
+|---|---|---:|---|
+| AWI | 245 | -0.01259 | [-0.05810, 0.03162] |
+| AWI | 585 | 0.01128 | [-0.05400, 0.07170] |
+| BCC | 245 | -0.06704 | [-0.16571, 0.01927] |
+| BCC | 585 | 0.05112 | [-0.01570, 0.12358] |
+| CAMS | 245 | 0.00917 | [-0.04332, 0.06369] |
+| CAMS | 585 | 0.03493 | [-0.00893, 0.08128] |
+
+Joint month/seed intervals for persistence-normalized amplification likewise all include zero. The whole-year sensitivity differs for BCC SSP245 (negative RMSE interval) and CAMS SSP585 (positive RMSE interval). Given only three future years and three seeds, neither establishes a population-level or causal forcing effect. This supplementary exploratory analysis qualifies rather than overturns the matched contiguous-summer capacity findings.
 
 ## 4. Discussion
 
