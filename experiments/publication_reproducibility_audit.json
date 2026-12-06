@@ -1,0 +1,25 @@
+{
+  "archive": {
+    "run": 47594961629,
+    "artifact": 15964344554,
+    "verified_fits": 99,
+    "asset_count": 140,
+    "files": 282,
+    "bytes": 1793516445
+  },
+  "restart": {
+    "run": 47596201156,
+    "artifact": 15966138331,
+    "test": "AWI S4 D2 4 epochs uninterrupted versus 2+2 restart",
+    "seed": 11,
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.6",
+    "best_epoch_direct": 3,
+    "best_epoch_resumed": 3,
+    "max_tensor_abs_diff": 0,
+    "max_history_abs_diff": 0,
+    "rmse_direct": 2.010189493575901,
+    "rmse_resumed": 2.010189493575901,
+    "scope": "Short same-runner regression, not a full 100-epoch reproduction or cross-hardware guarantee."
+  }
+}
