@@ -1,0 +1,309 @@
+name: Publication archive audit
+on:
+  push:
+    paths:
+      - '.github/workflows/publication-archive.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15959535362,15959115301,15958654928,15958231156,15958101221,15957972386,15957846627,15957809354,15957800534,15957703895,15957656891,15957417080'
+          run-id: 47577893631
+          github-token: ${{ github.token }}
+          path: archive/47577893631
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15799010013,15795476587,15794515946,15794425990,15793739073,15793701272,15793562236,15793287036,15793156998,15793132898,15793110931,15792985515,15792882312,15792787567,15792733275,15792656488,15792571654,15792420255,15792281364,15791730063,15791428711,15791349319,15791098322,15790837228,15790725490,15790699374,15790454589,15790357124,15790214491,15790124302,15789704607,15789413529,15788734749,15788249836,15787175949,15786273063'
+          run-id: 47222473364
+          github-token: ${{ github.token }}
+          path: archive/47222473364
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15792883916,15792447384,15792356265,15792225993,15792143642,15792026449'
+          run-id: 47222481408
+          github-token: ${{ github.token }}
+          path: archive/47222481408
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15696160772,15695269258,15694637128'
+          run-id: 47036264507
+          github-token: ${{ github.token }}
+          path: archive/47036264507
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15664910066,15660769207,15660680123,15659266288,15657791048,15656549976,15654520232,15654257302,15653216459,15651963070,15651887269,15651572759'
+          run-id: 46960006746
+          github-token: ${{ github.token }}
+          path: archive/46960006746
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15554056557,15545797714,15545560944,15542275160,15541795649,15541326511,15540345818,15540277454,15537319065'
+          run-id: 46741600404
+          github-token: ${{ github.token }}
+          path: archive/46741600404
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15532981115,15530290289,15528640946'
+          run-id: 46706937187
+          github-token: ${{ github.token }}
+          path: archive/46706937187
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15523145394,15522441120,15519957435'
+          run-id: 46698081398
+          github-token: ${{ github.token }}
+          path: archive/46698081398
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15451676032,15450740263,15449463434'
+          run-id: 46566850994
+          github-token: ${{ github.token }}
+          path: archive/46566850994
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15447960998,15447865923,15447667013,15447366649,15446978486,15446663069'
+          run-id: 46562684649
+          github-token: ${{ github.token }}
+          path: archive/46562684649
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15426141696,15425856533,15425571351,15424759620,15424582940,15424007823'
+          run-id: 46513382306
+          github-token: ${{ github.token }}
+          path: archive/46513382306
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: fig7-learning-rate
+          run-id: 47592174749
+          github-token: ${{ github.token }}
+          path: archive/47592174749/fig7-learning-rate
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-lr-evaluation
+          run-id: 47587663963
+          github-token: ${{ github.token }}
+          path: archive/47587663963/awi-lr-evaluation
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-duration
+          run-id: 47571633399
+          github-token: ${{ github.token }}
+          path: archive/47571633399/awi-duration
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15954299135,15953529771'
+          run-id: 47571641786
+          github-token: ${{ github.token }}
+          path: archive/47571641786
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: training-convergence-audit
+          run-id: 47570542335
+          github-token: ${{ github.token }}
+          path: archive/47570542335/training-convergence-audit
+      - uses: actions/download-artifact@v4
+        with:
+          name: manuscript-figures-v05
+          run-id: 47557269732
+          github-token: ${{ github.token }}
+          path: archive/47557269732/manuscript-figures-v05
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15947339194,15947113165'
+          run-id: 47555051658
+          github-token: ${{ github.token }}
+          path: archive/47555051658
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-shift
+          run-id: 47555043435
+          github-token: ${{ github.token }}
+          path: archive/47555043435/awi-shift
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-reference
+          run-id: 47498492286
+          github-token: ${{ github.token }}
+          path: archive/47498492286/awi-reference
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15923604152,15923334240'
+          run-id: 47498427602
+          github-token: ${{ github.token }}
+          path: archive/47498427602
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: core-robustness-report
+          run-id: 47494015215
+          github-token: ${{ github.token }}
+          path: archive/47494015215/core-robustness-report
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15920027580,15919509957'
+          run-id: 47489651559
+          github-token: ${{ github.token }}
+          path: archive/47489651559
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-robustness
+          run-id: 47489644323
+          github-token: ${{ github.token }}
+          path: archive/47489644323/awi-robustness
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15911928521,15911703974'
+          run-id: 47469758242
+          github-token: ${{ github.token }}
+          path: archive/47469758242
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-bootstrap
+          run-id: 47469787693
+          github-token: ${{ github.token }}
+          path: archive/47469787693/awi-bootstrap
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-s2-summer-events
+          run-id: 47464621317
+          github-token: ${{ github.token }}
+          path: archive/47464621317/awi-s2-summer-events
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15903853577,15903029568'
+          run-id: 47436858961
+          github-token: ${{ github.token }}
+          path: archive/47436858961
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15895243606,15893837043'
+          run-id: 47435135093
+          github-token: ${{ github.token }}
+          path: archive/47435135093
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-s2-density-fixed-ssp
+          run-id: 47435170596
+          github-token: ${{ github.token }}
+          path: archive/47435170596/awi-s2-density-fixed-ssp
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15761632026,15758682519'
+          run-id: 47164374779
+          github-token: ${{ github.token }}
+          path: archive/47164374779
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-summer-events
+          run-id: 47159954810
+          github-token: ${{ github.token }}
+          path: archive/47159954810/awi-summer-events
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-conditional
+          run-id: 47156580608
+          github-token: ${{ github.token }}
+          path: archive/47156580608/awi-conditional
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-mechanistic
+          run-id: 47153935445
+          github-token: ${{ github.token }}
+          path: archive/47153935445/awi-mechanistic
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-s4-d2-ssp
+          run-id: 47141363449
+          github-token: ${{ github.token }}
+          path: archive/47141363449/awi-s4-d2-ssp
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-density-fixed-ssp
+          run-id: 47037208496
+          github-token: ${{ github.token }}
+          path: archive/47037208496/awi-density-fixed-ssp
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-density-partial-ssp
+          run-id: 46961693890
+          github-token: ${{ github.token }}
+          path: archive/46961693890/awi-density-partial-ssp
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-d1-d2-nested-historical
+          run-id: 46730268545
+          github-token: ${{ github.token }}
+          path: archive/46730268545/awi-d1-d2-nested-historical
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-s4-ssp-scaling
+          run-id: 46730156706
+          github-token: ${{ github.token }}
+          path: archive/46730156706/awi-frozen-s4-ssp-scaling
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-s3-ssp-scaling
+          run-id: 46713111042
+          github-token: ${{ github.token }}
+          path: archive/46713111042/awi-frozen-s3-ssp-scaling
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-s2-ssp-scaling
+          run-id: 46698122200
+          github-token: ${{ github.token }}
+          path: archive/46698122200/awi-frozen-s2-ssp-scaling
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-tail-ssp-scaling
+          run-id: 46566879127
+          github-token: ${{ github.token }}
+          path: archive/46566879127/awi-frozen-tail-ssp-scaling
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-ssp-scaling
+          run-id: 46557641794
+          github-token: ${{ github.token }}
+          path: archive/46557641794/awi-frozen-ssp-scaling
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-historical-cohort
+          run-id: 46557086795
+          github-token: ${{ github.token }}
+          path: archive/46557086795/awi-frozen-historical-cohort
+      - run: python scripts/build_publication_archive.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: publication-archive-v09
+          path: release_bundle/
+          compression-level: 0
+          retention-days: 90
+          if-no-files-found: error
