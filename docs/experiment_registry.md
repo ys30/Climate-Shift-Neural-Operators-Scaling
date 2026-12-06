@@ -34,3 +34,17 @@ All runs are in [Climate-Shift-Neural-Operators-Scaling](https://github.com/ys30
 ## Remaining reproducibility tasks
 
 Archive durable data/checkpoints with checksums, package dependency versions, independently test segmented restart equivalence, verify full source-to-table replay, and obtain a persistent archive DOI. No DOI is assigned yet.
+
+## Post-freeze supplementary evaluation and publication audit
+
+| Stage | Run ID | Scope |
+|---|---|---|
+| Independent SSP reference | 47498492286, 47498427602 | 54 common-factorial frozen fits |
+| Matched statistical baselines and shift sensitivity | 47555043435, 47555051658 | 72 configuration-period comparisons |
+| Manuscript figures | 47557269732 | Figures 1–6 and S1 |
+| Training convergence audit | 47570542335 | 54 fits, 5,400 history records |
+| Event duration sensitivity | 47571633399, 47571641786 | 48 frozen fits, 3/5-day definitions |
+| AWI learning rate sensitivity training | 47577893631 | 12 supplementary fits |
+| AWI learning rate future evaluation | 47587663963 | 18 fits including six existing controls |
+
+Final inventory: 99 completed formal fits = 87 primary + 12 supplementary learning-rate fits. No additional pilots or failed/restarted partial attempts counted. The historically selected rate is 0.0003 for both AWI architectures among the three tested rates; high-rate recall reversals are retained. Main cross-GCM results remain conditional on the primary 0.001 protocol. Archived summaries in experiments/ are not substitutes for per-seed full evaluation artifacts or checkpoint archives.
