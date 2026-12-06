@@ -1,0 +1,13 @@
+# Reconstructed from one successful original job per formal training workflow (11 runs).
+# CPU wheels: use the same PyTorch CPU index as the original workflow.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.4.6
+torch==2.15.0+cpu
+sympy==1.14.0
+networkx==3.6.1
+Jinja2==3.1.6
+fsspec==2026.9.0
+filelock==4.2.4
+typing-extensions==4.16.0
+MarkupSafe==3.0.3
+mpmath==1.3.0
