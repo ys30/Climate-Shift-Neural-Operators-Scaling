@@ -1,0 +1,35 @@
+name: Revision event result collection
+on:
+  push:
+    paths: ['.github/workflows/collect-revision-events.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-revision-events
+          run-id: 47676634291
+          github-token: ${{ github.token }}
+          path: inputs/AWI
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cross-revision-events-*
+          run-id: 47676639709
+          github-token: ${{ github.token }}
+          path: inputs
+      - run: python scripts/collect_revision_events.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revision-event-summary
+          path: revision_event_summary.json
+          if-no-files-found: error
