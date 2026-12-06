@@ -48,3 +48,9 @@ Archive durable data/checkpoints with checksums, package dependency versions, in
 | AWI learning rate future evaluation | 47587663963 | 18 fits including six existing controls |
 
 Final inventory: 99 completed formal fits = 87 primary + 12 supplementary learning-rate fits. No additional pilots or failed/restarted partial attempts counted. The historically selected rate is 0.0003 for both AWI architectures among the three tested rates; high-rate recall reversals are retained. Main cross-GCM results remain conditional on the primary 0.001 protocol. Archived summaries in experiments/ are not substitutes for per-seed full evaluation artifacts or checkpoint archives.
+
+## Verified publication reproducibility audits
+- Publication archive: run 47594961629, artifact 15964344554. 99/99 checkpoint hashes, 140 assets, 282 files, 1,793,516,445 uncompressed bytes; ZIP integrity passed. Permanent DOI not yet assigned.
+- S4-D2 restart regression: run 47596201156, artifact 15966138331. Four uninterrupted vs 2+2 epochs, seed 11, exact best tensors and loss histories, epoch 3, RMSE 2.010189493575901 K. Short same-runner test only.
+- Figure 7: run 47592174749, artifact 15963048291, generated successfully; independent visual inspection pending.
+- Original dependency versions and complete independent source-to-table replay remain outstanding.
