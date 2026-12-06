@@ -1,0 +1,40 @@
+name: S4 D2 restart equivalence regression
+on:
+  push:
+    paths:
+      - '.github/workflows/restart-equivalence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install 'numpy>=1.24,<3'
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-historical-cohort
+          run-id: 46557086795
+          github-token: ${{ github.token }}
+          path: data/d0
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-d1-d2-nested-historical
+          run-id: 46730268545
+          github-token: ${{ github.token }}
+          path: data/dense
+      - run: PYTHONPATH=src python scripts/test_segmented_restart_equivalence.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: restart-equivalence
+          path: restart_equivalence.json
+          if-no-files-found: error
