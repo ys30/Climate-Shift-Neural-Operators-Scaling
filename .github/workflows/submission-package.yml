@@ -1,0 +1,59 @@
+name: AIES submission candidate package
+on:
+  push:
+    paths:
+      - '.github/workflows/submission-package.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y pandoc libreoffice-writer
+      - uses: actions/download-artifact@v4
+        with:
+          name: manuscript-figures-v05
+          run-id: 47557269732
+          github-token: ${{ github.token }}
+          path: submission/Figures/main
+      - uses: actions/download-artifact@v4
+        with:
+          name: training-convergence-audit
+          run-id: 47570542335
+          github-token: ${{ github.token }}
+          path: submission/Figures/supplement
+      - uses: actions/download-artifact@v4
+        with:
+          name: fig7-learning-rate
+          run-id: 47592174749
+          github-token: ${{ github.token }}
+          path: submission/Figures/learning-rate
+      - run: |
+          mkdir -p submission/Source submission/Provenance
+          cp manuscript/*.md manuscript/*.bib submission/Source/
+          cp docs/{cmip6_data_citations,final_consistency_audit,journal_targeting,training_environment,experiment_registry}.md submission/Provenance/
+          cp experiments/*.json submission/Provenance/
+          cp requirements-training-reconstructed.txt submission/Provenance/
+          cp -r environments submission/Provenance/
+          cp docs/submission_checklist.md submission/README.md
+          for pair in draft:Manuscript supplementary_materials:Supplementary_Materials figure_captions:Figure_Captions cover_letter_aies_draft:Cover_Letter; do
+            src=${pair%:*}
+            out=${pair#*:}
+            pandoc "manuscript/$src.md" -o "submission/$out.docx"
+            libreoffice -env:UserInstallation=file:///tmp/lo-submission --headless --convert-to pdf --outdir submission "submission/$out.docx"
+            test -s "submission/$out.pdf"
+          done
+          find submission/Figures -type f | sort
+          cd submission
+          find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AIES-submission-candidate-v1.0
+          path: submission/
+          if-no-files-found: error
+          retention-days: 90
