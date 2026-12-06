@@ -1,0 +1,36 @@
+name: Learning rate manuscript figure
+on:
+  push:
+    paths:
+      - '.github/workflows/lr-figure.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  figure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy matplotlib
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: awi-density-fixed-full-S1-D2-*
+          run-id: 46960006746
+          github-token: ${{ github.token }}
+          path: inputs
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: awi-density-fixed-full-S2-D2-*
+          run-id: 47222481408
+          github-token: ${{ github.token }}
+          path: inputs
+      - run: python scripts/plot_learning_rate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fig7-learning-rate
+          path: figures/
+          if-no-files-found: error
