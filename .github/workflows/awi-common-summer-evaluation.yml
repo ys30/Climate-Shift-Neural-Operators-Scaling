@@ -51,11 +51,11 @@ jobs:
           run-id: 47694074040
           github-token: ${{ github.token }}
           path: inputs
-      - run: PYTHONPATH=src python scripts/evaluate_awi_decadal.py
+      - run: PYTHONPATH=src python scripts/evaluate_awi_common_summers.py
       - uses: actions/upload-artifact@v4
         with:
           name: awi-common-summer-results
           path: common_summer_results.json
           retention-days: 90
           if-no-files-found: error
-# Rerun after bootstrap name-shadowing correction.
+# Strict common-cohort recovery: invoke the correct eight-summer script.
