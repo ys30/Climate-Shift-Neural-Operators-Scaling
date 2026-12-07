@@ -1,0 +1,46 @@
+name: Revision T4 AWI matched CNN
+on:
+  push:
+    paths:
+      - '.github/workflows/awi-revision-cnn.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        config: [S1, S2]
+        density: [D2]
+        seed: [11, 22, 33]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install -r requirements-training-reconstructed.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-frozen-historical-cohort
+          run-id: 46557086795
+          github-token: ${{ github.token }}
+          path: data/d0
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-d1-d2-nested-historical
+          run-id: 46730268545
+          github-token: ${{ github.token }}
+          path: data/dense
+      - run: |
+          density="${{ matrix.density }}"
+          PYTHONPATH=src python scripts/fit_awi_revision_cnn.py --input "data/dense/awi_${density,,}.npz" --d0 data/d0/e1_cmip6_v45_awi_historical.npz --density "$density" --config ${{ matrix.config }} --output-dir results --epochs 100 --seed ${{ matrix.seed }} --tail-weight 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revision-cnn-${{ matrix.config }}-${{ matrix.density }}-seed${{ matrix.seed }}
+          path: results/
+          if-no-files-found: error
