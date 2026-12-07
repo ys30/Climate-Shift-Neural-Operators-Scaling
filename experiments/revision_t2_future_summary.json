@@ -1,0 +1,986 @@
+{
+  "source_run": 47891784652,
+  "training_run": 47857348254,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "years": [
+    2030,
+    2050,
+    2080
+  ],
+  "rows": [
+    {
+      "scenario": "ssp245",
+      "result": {
+        "pseudo-S1-seed11": {
+          "rmse_K": 1.4787872744368569,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 3455.596472571566,
+              "weighted_censored_event_count": 244.9790636784548,
+              "mean_uncensored_duration_days": 6.6617694546828545,
+              "mean_uncensored_event_day_excess_K": 1.3922525780851105
+            },
+            "event_day_recall": 0.7181423192055265,
+            "event_day_precision": 0.7663904761535097,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.16142461463320903
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1948.9867102018304,
+              "weighted_censored_event_count": 131.49382383557835,
+              "mean_uncensored_duration_days": 9.177523247247443,
+              "mean_uncensored_event_day_excess_K": 1.5352442736139775
+            },
+            "event_day_recall": 0.7130109579745731,
+            "event_day_precision": 0.7450674261417644,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.12536226180947532
+          },
+          "p99_bias_K": -0.8076372462847985
+        },
+        "pseudo-S1-seed22": {
+          "rmse_K": 1.4851986483134032,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 3157.386961731769,
+              "weighted_censored_event_count": 212.33910640967676,
+              "mean_uncensored_duration_days": 5.956158996321257,
+              "mean_uncensored_event_day_excess_K": 1.2506594716995836
+            },
+            "event_day_recall": 0.6397426768516654,
+            "event_day_precision": 0.8375918456678526,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.13157767865695222
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1642.4399730113846,
+              "weighted_censored_event_count": 111.03014486663051,
+              "mean_uncensored_duration_days": 8.316679724555126,
+              "mean_uncensored_event_day_excess_K": 1.3900540333942466
+            },
+            "event_day_recall": 0.6123201574049362,
+            "event_day_precision": 0.8387168884464253,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.09563775213754694
+          },
+          "p99_bias_K": -0.768864557074437
+        },
+        "pseudo-S1-seed33": {
+          "rmse_K": 1.490120082710813,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 3439.288065744455,
+              "weighted_censored_event_count": 228.26839696987295,
+              "mean_uncensored_duration_days": 6.501607469343851,
+              "mean_uncensored_event_day_excess_K": 1.437661024898867
+            },
+            "event_day_recall": 0.6903027673018152,
+            "event_day_precision": 0.7731434324946219,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.15381152598383735
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1912.8445031706926,
+              "weighted_censored_event_count": 109.65418841155245,
+              "mean_uncensored_duration_days": 8.993782817801744,
+              "mean_uncensored_event_day_excess_K": 1.586009834928238
+            },
+            "event_day_recall": 0.6782602248273135,
+            "event_day_precision": 0.756053323883252,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.11751954841668968
+          },
+          "p99_bias_K": -0.48717464215053496
+        },
+        "pseudo-S2-seed11": {
+          "rmse_K": 1.4806734387297193,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2645.045873181866,
+              "weighted_censored_event_count": 143.27194717091018,
+              "mean_uncensored_duration_days": 6.064671479011124,
+              "mean_uncensored_event_day_excess_K": 1.2235209803055365
+            },
+            "event_day_recall": 0.551427444574073,
+            "event_day_precision": 0.8670683842729581,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.1095580676779502
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1347.6179132838697,
+              "weighted_censored_event_count": 60.20937739390029,
+              "mean_uncensored_duration_days": 8.66406877241641,
+              "mean_uncensored_event_day_excess_K": 1.3582831926542418
+            },
+            "event_day_recall": 0.5307829132929697,
+            "event_day_precision": 0.8781514761030511,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.0791796704090225
+          },
+          "p99_bias_K": -0.5998821835100898
+        },
+        "pseudo-S2-seed22": {
+          "rmse_K": 1.5524436839211029,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 3104.565102760477,
+              "weighted_censored_event_count": 168.0061317739433,
+              "mean_uncensored_duration_days": 6.209250354119871,
+              "mean_uncensored_event_day_excess_K": 1.3612542924288016
+            },
+            "event_day_recall": 0.6129597014507038,
+            "event_day_precision": 0.7996088653030798,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.13205767905200985
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1631.0676261577107,
+              "weighted_censored_event_count": 86.12933061287984,
+              "mean_uncensored_duration_days": 8.767610650439828,
+              "mean_uncensored_event_day_excess_K": 1.5207661825102814
+            },
+            "event_day_recall": 0.5909479463234915,
+            "event_day_precision": 0.7926694058979449,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.09766148481048685
+          },
+          "p99_bias_K": -0.649405310164525
+        },
+        "pseudo-S2-seed33": {
+          "rmse_K": 1.5554115734502,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 3157.9596869310676,
+              "weighted_censored_event_count": 232.10467965399206,
+              "mean_uncensored_duration_days": 6.09653237290801,
+              "mean_uncensored_event_day_excess_K": 1.26670894657934
+            },
+            "event_day_recall": 0.6476655884874393,
+            "event_day_precision": 0.8193136868727655,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.13617894036991124
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1704.5145419067776,
+              "weighted_censored_event_count": 130.60110478775835,
+              "mean_uncensored_duration_days": 8.37386165082936,
+              "mean_uncensored_event_day_excess_K": 1.375481976787028
+            },
+            "event_day_recall": 0.6260952432384134,
+            "event_day_precision": 0.8096860933262707,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.1012954447444144
+          },
+          "p99_bias_K": -0.9936344764309979
+        },
+        "long-S1-seed11": {
+          "rmse_K": 1.4007513191331558,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 3281.775895459713,
+              "weighted_censored_event_count": 199.48014430980842,
+              "mean_uncensored_duration_days": 6.103068071744019,
+              "mean_uncensored_event_day_excess_K": 1.2384780927367731
+            },
+            "event_day_recall": 0.6733149461842318,
+            "event_day_precision": 0.8378161590666797,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.13844550512371084
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1770.8203701823984,
+              "weighted_censored_event_count": 85.83185808454043,
+              "mean_uncensored_duration_days": 8.445521337031815,
+              "mean_uncensored_event_day_excess_K": 1.3655663591419214
+            },
+            "event_day_recall": 0.6553860668323787,
+            "event_day_precision": 0.8353189285391197,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.10278058210844819
+          },
+          "p99_bias_K": -0.8009116848542703
+        },
+        "long-S1-seed22": {
+          "rmse_K": 1.4909838715112242,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2342.930803132587,
+              "weighted_censored_event_count": 100.13334658585718,
+              "mean_uncensored_duration_days": 5.75069682583787,
+              "mean_uncensored_event_day_excess_K": 1.192666460912377
+            },
+            "event_day_recall": 0.48147814770813013,
+            "event_day_precision": 0.9083833156001927,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.09130966927943569
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1178.8566865188795,
+              "weighted_censored_event_count": 36.01161725774054,
+              "mean_uncensored_duration_days": 8.096979733197333,
+              "mean_uncensored_event_day_excess_K": 1.3175060736832178
+            },
+            "event_day_recall": 0.45067145858750246,
+            "event_day_precision": 0.9198797108252603,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.06417933402118123
+          },
+          "p99_bias_K": -1.1925708552322476
+        },
+        "long-S1-seed33": {
+          "rmse_K": 1.38636189747681,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 3529.9865327697817,
+              "weighted_censored_event_count": 208.85073567078615,
+              "mean_uncensored_duration_days": 6.298041431137246,
+              "mean_uncensored_event_day_excess_K": 1.3490110846097185
+            },
+            "event_day_recall": 0.7280670596984045,
+            "event_day_precision": 0.8143282381680063,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.154021456205319
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1931.8538659869678,
+              "weighted_censored_event_count": 101.31561314898704,
+              "mean_uncensored_duration_days": 8.729475701238144,
+              "mean_uncensored_event_day_excess_K": 1.493940233232681
+            },
+            "event_day_recall": 0.7268795096628811,
+            "event_day_precision": 0.8170562718565672,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.11654043906235671
+          },
+          "p99_bias_K": -0.35226526188330354
+        },
+        "long-S2-seed11": {
+          "rmse_K": 1.4565605729289994,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 3245.9648555828744,
+              "weighted_censored_event_count": 180.23861534824727,
+              "mean_uncensored_duration_days": 6.128664370463556,
+              "mean_uncensored_event_day_excess_K": 1.349939138398445
+            },
+            "event_day_recall": 0.6522150897317817,
+            "event_day_precision": 0.8210581635762408,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.13684415636079686
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1740.6383816441914,
+              "weighted_censored_event_count": 82.48243520321545,
+              "mean_uncensored_duration_days": 8.509839590852364,
+              "mean_uncensored_event_day_excess_K": 1.485332290138369
+            },
+            "event_day_recall": 0.6332823665561513,
+            "event_day_precision": 0.8179305658830323,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.10142549805142143
+          },
+          "p99_bias_K": -0.32544625064650745
+        },
+        "long-S2-seed22": {
+          "rmse_K": 1.422151906156742,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 3058.451506897034,
+              "weighted_censored_event_count": 184.83543931781267,
+              "mean_uncensored_duration_days": 7.105391121279622,
+              "mean_uncensored_event_day_excess_K": 1.437012656376513
+            },
+            "event_day_recall": 0.7031640882588276,
+            "event_day_precision": 0.7769887314583792,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.15590186112148574
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1691.3574813480711,
+              "weighted_censored_event_count": 103.77794355082946,
+              "mean_uncensored_duration_days": 10.111119537430115,
+              "mean_uncensored_event_day_excess_K": 1.5660456812023094
+            },
+            "event_day_recall": 0.708676162141288,
+            "event_day_precision": 0.7499625537093517,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.12378682869194754
+          },
+          "p99_bias_K": 0.007329587684239414
+        },
+        "long-S2-seed33": {
+          "rmse_K": 1.5680311382547298,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 3827.1543970639573,
+              "weighted_censored_event_count": 264.8725898193227,
+              "mean_uncensored_duration_days": 6.306432436300448,
+              "mean_uncensored_event_day_excess_K": 1.5264480156512035
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2296.763662985393,
+              "weighted_censored_event_count": 77.28255739268447,
+              "mean_uncensored_duration_days": 5.344621950556908,
+              "mean_uncensored_event_day_excess_K": 1.1471824260601284
+            },
+            "event_day_recall": 0.42118473822783015,
+            "event_day_precision": 0.8763880162583132,
+            "event_day_fraction_target": 0.17226987459603516,
+            "event_day_fraction_prediction": 0.08279145845244655
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 2069.9877445892303,
+              "weighted_censored_event_count": 162.04550939203494,
+              "mean_uncensored_duration_days": 8.790643925719959,
+              "mean_uncensored_event_day_excess_K": 1.6749725958965724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 1107.4022495878207,
+              "weighted_censored_event_count": 36.47078559471367,
+              "mean_uncensored_duration_days": 7.461733303282709,
+              "mean_uncensored_event_day_excess_K": 1.2676472026769283
+            },
+            "event_day_recall": 0.3695759069661349,
+            "event_day_precision": 0.8700483736388298,
+            "event_day_fraction_target": 0.1309984603981734,
+            "event_day_fraction_prediction": 0.05564503799982915
+          },
+          "p99_bias_K": -1.505160266978237
+        }
+      }
+    },
+    {
+      "scenario": "ssp585",
+      "result": {
+        "pseudo-S1-seed11": {
+          "rmse_K": 1.4423672178752218,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 4964.935392087583,
+              "weighted_censored_event_count": 438.8698103226551,
+              "mean_uncensored_duration_days": 8.723378904418453,
+              "mean_uncensored_event_day_excess_K": 1.8687230740368475
+            },
+            "event_day_recall": 0.8224960083642919,
+            "event_day_precision": 0.8688222157926776,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.3396895200817508
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2914.303977079824,
+              "weighted_censored_event_count": 300.82554001576773,
+              "mean_uncensored_duration_days": 12.437666740096176,
+              "mean_uncensored_event_day_excess_K": 2.029840824094286
+            },
+            "event_day_recall": 0.8120055456580662,
+            "event_day_precision": 0.8694489720188255,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.29040131406370656
+          },
+          "p99_bias_K": -1.1561480428089226
+        },
+        "pseudo-S1-seed22": {
+          "rmse_K": 1.4941988110155184,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 4659.526275233772,
+              "weighted_censored_event_count": 402.0072270375215,
+              "mean_uncensored_duration_days": 8.638512709218475,
+              "mean_uncensored_event_day_excess_K": 1.7858408886306782
+            },
+            "event_day_recall": 0.7701285559555664,
+            "event_day_precision": 0.9034732474620221,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.30586317796286366
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2757.9876157517892,
+              "weighted_censored_event_count": 301.3335261643029,
+              "mean_uncensored_duration_days": 12.231118925874645,
+              "mean_uncensored_event_day_excess_K": 1.9406959190925424
+            },
+            "event_day_recall": 0.7646702443071853,
+            "event_day_precision": 0.910999931185782,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.260999410750508
+          },
+          "p99_bias_K": -1.0746329089528786
+        },
+        "pseudo-S1-seed33": {
+          "rmse_K": 1.4527043346559159,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 4825.448833857348,
+              "weighted_censored_event_count": 433.45567325160863,
+              "mean_uncensored_duration_days": 9.081477690133623,
+              "mean_uncensored_event_day_excess_K": 1.9575776634482038
+            },
+            "event_day_recall": 0.8244793256706013,
+            "event_day_precision": 0.8613888306508205,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.3434470580639498
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2868.074483630628,
+              "weighted_censored_event_count": 320.88790460113034,
+              "mean_uncensored_duration_days": 12.93367928630262,
+              "mean_uncensored_event_day_excess_K": 2.1183075569752288
+            },
+            "event_day_recall": 0.8215415733186818,
+            "event_day_precision": 0.8601808939630504,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.29697742253890747
+          },
+          "p99_bias_K": -0.7437344467357434
+        },
+        "pseudo-S2-seed11": {
+          "rmse_K": 1.544990273475925,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 4544.690347823832,
+              "weighted_censored_event_count": 326.0367265199153,
+              "mean_uncensored_duration_days": 8.487651276981067,
+              "mean_uncensored_event_day_excess_K": 1.6185961361751897
+            },
+            "event_day_recall": 0.7163903732681707,
+            "event_day_precision": 0.9198185628509892,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.27946462247860865
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2655.839359583814,
+              "weighted_censored_event_count": 241.96907859304002,
+              "mean_uncensored_duration_days": 12.096793552498763,
+              "mean_uncensored_event_day_excess_K": 1.7593795197786832
+            },
+            "event_day_recall": 0.7023454689142234,
+            "event_day_precision": 0.9274474849995205,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.23547517989650807
+          },
+          "p99_bias_K": -1.2559320443847355
+        },
+        "pseudo-S2-seed22": {
+          "rmse_K": 1.5777517815539728,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 4784.945221121328,
+              "weighted_censored_event_count": 420.62514265282437,
+              "mean_uncensored_duration_days": 8.387797152960278,
+              "mean_uncensored_event_day_excess_K": 1.785560225812
+            },
+            "event_day_recall": 0.7415553322725861,
+            "event_day_precision": 0.8862383619205378,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.3002425803438481
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2793.2942515063037,
+              "weighted_censored_event_count": 284.7358951709497,
+              "mean_uncensored_duration_days": 11.923754087849932,
+              "mean_uncensored_event_day_excess_K": 1.9414880568289237
+            },
+            "event_day_recall": 0.7248359499354547,
+            "event_day_precision": 0.8924517104530435,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.2525449444565201
+          },
+          "p99_bias_K": -1.0449364336705003
+        },
+        "pseudo-S2-seed33": {
+          "rmse_K": 1.5238860038567994,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 4531.20801949149,
+              "weighted_censored_event_count": 440.65446835504616,
+              "mean_uncensored_duration_days": 8.946501256028137,
+              "mean_uncensored_event_day_excess_K": 1.8544378119286178
+            },
+            "event_day_recall": 0.7793614640130174,
+            "event_day_precision": 0.8891317485997522,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.31452275909247757
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2735.323558507447,
+              "weighted_censored_event_count": 310.1747962953625,
+              "mean_uncensored_duration_days": 12.571142329112835,
+              "mean_uncensored_event_day_excess_K": 1.9950607266063924
+            },
+            "event_day_recall": 0.7822069563256059,
+            "event_day_precision": 0.8964079769393892,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.2713311412837072
+          },
+          "p99_bias_K": -1.1416426223098597
+        },
+        "long-S1-seed11": {
+          "rmse_K": 1.397972899244262,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 4784.785429166853,
+              "weighted_censored_event_count": 396.26697990018573,
+              "mean_uncensored_duration_days": 8.651391485839108,
+              "mean_uncensored_event_day_excess_K": 1.6808920051065441
+            },
+            "event_day_recall": 0.794643092145761,
+            "event_day_precision": 0.9092564034344535,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.31359202600948893
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2842.345433715075,
+              "weighted_censored_event_count": 292.9255854872474,
+              "mean_uncensored_duration_days": 12.216736978110795,
+              "mean_uncensored_event_day_excess_K": 1.8121297960032745
+            },
+            "event_day_recall": 0.7858374961877842,
+            "event_day_precision": 0.9128402364469366,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.2676835312099749
+          },
+          "p99_bias_K": -1.3192265886322048
+        },
+        "long-S1-seed22": {
+          "rmse_K": 1.6060018785052188,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 3982.2637025404265,
+              "weighted_censored_event_count": 271.64783927602446,
+              "mean_uncensored_duration_days": 8.15615409756476,
+              "mean_uncensored_event_day_excess_K": 1.5989609516479308
+            },
+            "event_day_recall": 0.6273959649465191,
+            "event_day_precision": 0.9563614040002225,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.23539592864445144
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2253.825567571161,
+              "weighted_censored_event_count": 189.65722567421705,
+              "mean_uncensored_duration_days": 11.800004104954322,
+              "mean_uncensored_event_day_excess_K": 1.7449090025149354
+            },
+            "event_day_recall": 0.6056908738996291,
+            "event_day_precision": 0.9652891601812348,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.1951089901386908
+          },
+          "p99_bias_K": -1.7112521089459278
+        },
+        "long-S1-seed33": {
+          "rmse_K": 1.3614346886459048,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 4927.686722426735,
+              "weighted_censored_event_count": 465.6981182326346,
+              "mean_uncensored_duration_days": 8.906506684612285,
+              "mean_uncensored_event_day_excess_K": 1.8317140447561597
+            },
+            "event_day_recall": 0.8330724828410284,
+            "event_day_precision": 0.8918206007954139,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.33518498536808944
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2954.6572061203096,
+              "weighted_censored_event_count": 331.8776861450175,
+              "mean_uncensored_duration_days": 12.55111038814911,
+              "mean_uncensored_event_day_excess_K": 1.9766292740709006
+            },
+            "event_day_recall": 0.8302501988082809,
+            "event_day_precision": 0.8972719916925782,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.2877190098303856
+          },
+          "p99_bias_K": -0.7037652936527365
+        },
+        "long-S2-seed11": {
+          "rmse_K": 1.4657350745914475,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 4646.502933156474,
+              "weighted_censored_event_count": 317.06369596192644,
+              "mean_uncensored_duration_days": 8.402286994521022,
+              "mean_uncensored_event_day_excess_K": 1.7993291868171575
+            },
+            "event_day_recall": 0.7246254756743579,
+            "event_day_precision": 0.9088363574430419,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.2860929611716428
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2744.9156416138726,
+              "weighted_censored_event_count": 217.9245693273631,
+              "mean_uncensored_duration_days": 11.836617681393111,
+              "mean_uncensored_event_day_excess_K": 1.9500706962908543
+            },
+            "event_day_recall": 0.7055427678616462,
+            "event_day_precision": 0.9100807628866221,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.24106107576081662
+          },
+          "p99_bias_K": -0.7648325180629172
+        },
+        "long-S2-seed22": {
+          "rmse_K": 1.433734585924697,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 4600.6360210284165,
+              "weighted_censored_event_count": 378.48501535715826,
+              "mean_uncensored_duration_days": 9.06999655996947,
+              "mean_uncensored_event_day_excess_K": 1.8707408393875091
+            },
+            "event_day_recall": 0.7693437298894583,
+            "event_day_precision": 0.886623516637036,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.3113582941371869
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2748.5499266968,
+              "weighted_censored_event_count": 240.40298231127977,
+              "mean_uncensored_duration_days": 12.862103146458645,
+              "mean_uncensored_event_day_excess_K": 2.0149567610859584
+            },
+            "event_day_recall": 0.7562215195900511,
+            "event_day_precision": 0.8820088058529159,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.26659978261629286
+          },
+          "p99_bias_K": -0.5743406576384587
+        },
+        "long-S2-seed33": {
+          "rmse_K": 1.7439771906852874,
+          "event3": {
+            "target": {
+              "weighted_uncensored_event_count": 5110.0331391906675,
+              "weighted_censored_event_count": 514.3269529564831,
+              "mean_uncensored_duration_days": 9.312752934007909,
+              "mean_uncensored_event_day_excess_K": 2.2096598595798724
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 3961.679174955242,
+              "weighted_censored_event_count": 269.4266536914013,
+              "mean_uncensored_duration_days": 7.677871064802069,
+              "mean_uncensored_event_day_excess_K": 1.5037549561859715
+            },
+            "event_day_recall": 0.5807461953625102,
+            "event_day_precision": 0.9464930058664983,
+            "event_day_fraction_target": 0.3588221687615315,
+            "event_day_fraction_prediction": 0.22016497536525523
+          },
+          "event5": {
+            "target": {
+              "weighted_uncensored_event_count": 3142.512446673611,
+              "weighted_censored_event_count": 348.5240602806263,
+              "mean_uncensored_duration_days": 12.987302691335305,
+              "mean_uncensored_event_day_excess_K": 2.367292992682796
+            },
+            "prediction": {
+              "weighted_uncensored_event_count": 2238.544119423686,
+              "weighted_censored_event_count": 181.5330910060915,
+              "mean_uncensored_duration_days": 10.980379692579698,
+              "mean_uncensored_event_day_excess_K": 1.6531343310985425
+            },
+            "event_day_recall": 0.5519106631710577,
+            "event_day_precision": 0.9530856937076791,
+            "event_day_fraction_target": 0.3109450733873786,
+            "event_day_fraction_prediction": 0.18006135523385267
+          },
+          "p99_bias_K": -2.024175523974634
+        }
+      }
+    }
+  ]
+}
