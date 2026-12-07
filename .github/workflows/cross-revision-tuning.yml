@@ -1,0 +1,37 @@
+name: Revision T1 cross GCM optimizer sensitivity
+on:
+  push:
+    paths: ['.github/workflows/cross-revision-tuning.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        gcm: [BCC-CSM2-MR, CAMS-CSM1-0]
+        config: [S1, S2]
+        seed: [11, 22, 33]
+        protocol: [low, high, cosine_wd]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements-training-reconstructed.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: cross-gcm-density-${{ matrix.gcm }}
+          run-id: 47164374779
+          github-token: ${{ github.token }}
+          path: data/native
+      - run: PYTHONPATH=src python scripts/fit_cross_revision_tuning.py --input data/native --gcm ${{ matrix.gcm }} --density D2 --config ${{ matrix.config }} --seed ${{ matrix.seed }} --protocol ${{ matrix.protocol }} --epochs 100 --output-dir results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revision-tuning-${{ matrix.protocol }}-${{ matrix.gcm }}-${{ matrix.config }}-D2-seed${{ matrix.seed }}
+          path: results/
+          if-no-files-found: error
