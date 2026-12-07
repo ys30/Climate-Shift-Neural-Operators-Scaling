@@ -1,0 +1,36 @@
+name: Revision T1 historical protocol selection
+on:
+  push:
+    paths: ['.github/workflows/select-revision-tuning.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements-training-reconstructed.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cross-gcm-full-*-D2-seed*
+          run-id: 47222473364
+          github-token: ${{ github.token }}
+          path: inputs
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: revision-tuning-*
+          run-id: 47741880014
+          github-token: ${{ github.token }}
+          path: inputs
+      - run: PYTHONPATH=src python scripts/select_revision_tuning.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revision-t1-historical-selection
+          path: t1_selection.json
+          if-no-files-found: error
