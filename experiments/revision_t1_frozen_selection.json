@@ -1,0 +1,51 @@
+{
+  "run": 47760732011,
+  "selection_metric": "mean historical standardized unweighted validation MSE",
+  "ssp_data_read": false,
+  "rows": [
+    {
+      "gcm": "CAMS-CSM1-0",
+      "config": "S1",
+      "selected": "cosine_wd",
+      "mean_validation_mse": {
+        "original": 0.04083907250170196,
+        "low": 0.0403999799741614,
+        "high": 0.042125472950349456,
+        "cosine_wd": 0.04031544344637029
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "config": "S2",
+      "selected": "low",
+      "mean_validation_mse": {
+        "original": 0.041605230410342905,
+        "low": 0.040578807148956446,
+        "high": 0.042918167402703725,
+        "cosine_wd": 0.041554254685297554
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "config": "S1",
+      "selected": "low",
+      "mean_validation_mse": {
+        "original": 0.040734618182343564,
+        "low": 0.03918345330568252,
+        "high": 0.042419777004640155,
+        "cosine_wd": 0.03985366068124721
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "config": "S2",
+      "selected": "low",
+      "mean_validation_mse": {
+        "original": 0.041523785461925755,
+        "low": 0.03971969582057505,
+        "high": 0.043062037255828606,
+        "cosine_wd": 0.040783929133760756
+      }
+    }
+  ]
+}
