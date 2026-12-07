@@ -28,17 +28,25 @@ def read_future(row,scenario,lat,lon,cal):
         t=ds.time; assert str(t.attrs.get("calendar",t.encoding.get("calendar","standard")))==cal
         units=str(t.attrs["units"]);num=np.asarray(t.values,dtype=float)
         x=[];y=[];yr=[];times=[]
+        import cftime
+        coverage={"store":store,"scenario":scenario,"calendar":cal,"first":str(cftime.num2date(num[0],units,cal)),"last":str(cftime.num2date(num[-1],units,cal)),"available":[],"missing":[]}
         for year in YEARS:
-            i,j,a,b=exact_daily_pair_indices(num,(year,5,31),units,cal)
-            k,l,a2,b2=exact_daily_pair_indices(num,(year,8,30),units,cal)
+            try:
+                i,j,a,b=exact_daily_pair_indices(num,(year,5,31),units,cal)
+                k,l,a2,b2=exact_daily_pair_indices(num,(year,8,30),units,cal)
+            except ValueError as exc:
+                coverage["missing"].append({"year":year,"reason":str(exc)})
+                continue
+            coverage["available"].append(year)
             assert b[:10]==f"{year}-06-01" and b2[:10]==f"{year}-08-31" and l-i==92
             assert np.allclose(np.diff(num[i:l+1]),1,rtol=0,atol=1e-8)
             z=np.asarray(v.isel(time=slice(i,l+1),lat=ilat,lon=ilon).transpose("time","lat","lon").values,dtype=np.float32)
             assert z.shape==(93,23,23) and np.isfinite(z).all() and z.min()>150 and z.max()<350
             x.append(z[:-1,None]);y.append(z[1:,None]);yr.extend([year]*92)
             times.extend(np.arange(np.datetime64(f"{year}-06-01"),np.datetime64(f"{year}-09-01"),dtype="datetime64[D]"))
-        assert len(times)==828
-        return np.concatenate(x),np.concatenate(y),np.array(yr),np.array(times)
+        print(json.dumps({"coverage":coverage}),flush=True)
+        assert len(times)==92*len(coverage["available"]) and len(times)>0
+        return np.concatenate(x),np.concatenate(y),np.array(yr),np.array(times),coverage
     finally: ds.close()
 
 def main():
@@ -77,12 +85,13 @@ def main():
     report={"gcm":gcm,"source_runs":[47222473364,47694078737],"checkpoint_sha256":hashes,"historical":historical,"ssp_used_for_fitting_or_selection":False,"scenarios":{}}
     report["five_seed_bootstrap"]={}
     for scenario in SCENARIOS:
-        a,b,yr,t=read_future(manifest["source"],scenario,lat,lon,manifest["native_calendar"])
+        a,b,yr,t,coverage=read_future(manifest["source"],scenario,lat,lon,manifest["native_calendar"])
         predictions={}
         with torch.no_grad():
             for key,model in models.items():
                 mu,sd=norms[key];predictions[key]=np.concatenate([model(torch.from_numpy(z)).numpy()*sd+mu for z in np.array_split((a-mu)/sd,35)])
-        result=decadal_metrics(a,b,t,yr,lat,p95,predictions,baseline)
+        result=decadal_metrics(a,b,t,yr,lat,p95,predictions,baseline,allow_partial=True)
+        result['coverage']=coverage
         report["five_seed_bootstrap"][scenario]=result
         print(json.dumps({"gcm":gcm,"scenario":scenario,"result":result}))
     Path("decadal_results.json").write_text(json.dumps(report,indent=2,allow_nan=False))
