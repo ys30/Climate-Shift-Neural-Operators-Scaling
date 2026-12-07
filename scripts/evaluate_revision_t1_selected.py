@@ -75,7 +75,7 @@ def main():
                 assert sha==m["checkpoint_sha256"] and r["npz_sha256"]==digest and r["gcm"]==gcm
                 assert r["protocol"]==selected and any(q["sha256"]==sha and q["gcm"]==gcm and q["config"]==config and q["seed"]==seed and q["protocol"]==selected for q in selection["rows"])
                 assert r["density"]==density and r["evaluation_reference_npz_sha256"]==PINNED[gcm]["D0"]
-                assert r["seed"]==seed and r["epochs"]==60 and r["tail_weight"]==0 and r["ssp_data_read"] is False
+                assert r["seed"]==seed and r["epochs"]==100 and r["tail_weight"]==0 and r["ssp_data_read"] is False
                 assert r["optimizer_steps_total"]==11300 and r["budget_type"]=="fixed_optimizer_steps"
                 assert r["train_count"]==int(tr.sum()) and r["validation_count"]==240
                 ck=torch.load(f,map_location="cpu",weights_only=True)
@@ -89,11 +89,11 @@ def main():
                 h=score(pred,y[va],times[va],lat,p95)
                 assert np.isclose(h["weighted"]["rmse"],m["validation_weighted"]["rmse"],rtol=1e-5)
                 models[cfg,seed]=model;norms[cfg,seed]=(mu,sd);hashes[f"{cfg}-{seed}"]=sha;historical[f"{cfg}-{seed}"]=h
-    assert len(models)==len(set(hashes.values()))==10
+    assert len(models)==len(set(hashes.values()))==6
     with np.load(root/"D0.npz",allow_pickle=False) as z: lon=z["longitude_east"]
     configs=tuple(f"{s}-{d}" for s in ("S1","S2") for d in ("D0","D1","D2"))
-    report={"gcm":gcm,"source_runs":[47222473364,47694078737],"checkpoint_sha256":hashes,"historical":historical,"ssp_used_for_fitting_or_selection":False,"scenarios":{}}
-    report["five_seed_bootstrap"]={}
+    report={"gcm":gcm,"source_runs":[47741880014,47760732011],"checkpoint_sha256":hashes,"historical":historical,"ssp_used_for_fitting_or_selection":False,"scenarios":{}}
+    report["selected_protocol_evaluation"]={}
     for scenario in SCENARIOS:
         a,b,yr,t,coverage=read_future(manifest["source"],scenario,lat,lon,manifest["native_calendar"])
         predictions={}
@@ -107,7 +107,7 @@ def main():
         result["persistence"]={"rmse_K":latitude_weighted_metrics(a,b,lat)["rmse"],"historical_p95":event_summary(a,b,t,yr,lat,p95,3)}
         
         result['coverage']=coverage
-        report["five_seed_bootstrap"][scenario]=result
+        report["selected_protocol_evaluation"][scenario]=result
         print(json.dumps({"gcm":gcm,"scenario":scenario,"result":result}))
     Path("t1_future_results.json").write_text(json.dumps(report,indent=2,allow_nan=False))
 if __name__=="__main__":main()
