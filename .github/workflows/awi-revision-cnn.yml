@@ -13,6 +13,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
+      max-parallel: 2
       matrix:
         config: [S1, S2]
         density: [D2]
@@ -36,6 +37,25 @@ jobs:
           run-id: 46730268545
           github-token: ${{ github.token }}
           path: data/dense
+      - name: Validate CNN parameter matching and gradient
+        run: |
+          PYTHONPATH=src python - <<'PY'
+          import torch
+          from climate_shift.models import FNO2d
+          from climate_shift.revision_cnn import MatchedCNN, matched_width
+          torch.set_num_threads(1)
+          width = 32 if "${{ matrix.config }}" == "S1" else 64
+          fno = FNO2d(width=width,modes_y=8,modes_x=8,depth=4)
+          target = sum(p.numel()*(2 if p.is_complex() else 1) for p in fno.parameters())
+          model = MatchedCNN(matched_width(target))
+          actual = sum(p.numel() for p in model.parameters())
+          assert abs(actual/target-1)<0.02
+          y = model(torch.randn(2,1,26,27))
+          assert y.shape == (2,1,26,27)
+          y.square().mean().backward()
+          assert all(p.grad is not None and torch.isfinite(p.grad).all() for p in model.parameters())
+          print({"target":target,"actual":actual,"status":"cnn_preflight_passed"})
+          PY
       - run: |
           density="${{ matrix.density }}"
           PYTHONPATH=src python scripts/fit_awi_revision_cnn.py --input "data/dense/awi_${density,,}.npz" --d0 data/d0/e1_cmip6_v45_awi_historical.npz --density "$density" --config ${{ matrix.config }} --output-dir results --epochs 100 --seed ${{ matrix.seed }} --tail-weight 0
