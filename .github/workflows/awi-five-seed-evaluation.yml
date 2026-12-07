@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/awi-five-seed-evaluation.yml'
+      - 'scripts/evaluate_awi_five_seeds.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -57,3 +58,4 @@ jobs:
           path: five_seed_results.json
           retention-days: 90
           if-no-files-found: error
+# Rerun after bootstrap name-shadowing correction.
