@@ -1,0 +1,36 @@
+name: Revision T8 native land fraction audit
+on:
+  push:
+    paths: ['.github/workflows/revision-land-mask-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy pandas xarray zarr gcsfs cftime
+      - uses: actions/download-artifact@v4
+        with:
+          name: cross-gcm-density-BCC-CSM2-MR
+          run-id: 47164374779
+          github-token: ${{ github.token }}
+          path: data/BCC-CSM2-MR
+      - uses: actions/download-artifact@v4
+        with:
+          name: cross-gcm-density-CAMS-CSM1-0
+          run-id: 47164374779
+          github-token: ${{ github.token }}
+          path: data/CAMS-CSM1-0
+      - run: PYTHONPATH=src python scripts/audit_revision_land_masks.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revision-land-mask-audit
+          path: land_mask_audit.json
+          if-no-files-found: error
