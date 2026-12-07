@@ -12,8 +12,11 @@ def mask(z,th,yr,k):
         for i in range(len(ids)-k+1):
             out[ids[i:i+k]] |= np.all(h[i:i+k],axis=0)
     return out
-def decadal_metrics(a,b,t,yr,lat,p95,predictions,baseline):
-    assert tuple(np.unique(yr))==YEARS and len(t)==828
+def decadal_metrics(a,b,t,yr,lat,p95,predictions,baseline,allow_partial=False):
+    years=tuple(int(y) for y in np.unique(yr))
+    assert set(years)<=set(YEARS) and len(t)==92*len(years)
+    assert allow_partial or years==YEARS
+    assert all(np.sum(yr==y)==92 for y in years)
     assert set(predictions)=={(c,s) for c in ("S1-D2","S2-D2") for s in SEEDS}
     months=t.astype("datetime64[M]").astype(int)%12
     clim,am,beta=baseline
@@ -24,8 +27,8 @@ def decadal_metrics(a,b,t,yr,lat,p95,predictions,baseline):
     relative=p95.copy()
     for m in (5,6,7):
         relative[m]=np.quantile(b[months==m,0],.95,axis=0)
-    out={"years":list(YEARS),"relative_threshold":"pooled nine summers, retrospective target-only P95","scopes":{}}
-    for label,sel in [("pooled",np.ones(len(t),bool))]+[(str(y),yr==y) for y in YEARS]:
+    out={"years":list(years),"relative_threshold":"pooled available summers, retrospective target-only P95","scopes":{}}
+    for label,sel in [("pooled",np.ones(len(t),bool))]+[(str(y),yr==y) for y in years]:
         out["scopes"][label]={"target_distribution":target_distribution(b[sel],t[sel],lat,p95),"models":{}}
         for n,z in preds.items():
             out["scopes"][label]["models"][n]={"rmse_K":float(np.sqrt(daily[n][sel].mean())),"p99_bias_K":target_distribution(z[sel],t[sel],lat,p95)["p99_K"]-target_distribution(b[sel],t[sel],lat,p95)["p99_K"]}
@@ -36,6 +39,6 @@ def decadal_metrics(a,b,t,yr,lat,p95,predictions,baseline):
             for n,z in preds.items():
                 pred=mask(z,thr[months],yr,k)
                 tp=np.sum((pred&target)*w,axis=(1,2)); pn=np.sum(pred*w,axis=(1,2))
-                for label,sel in [("pooled",np.ones(len(t),bool))]+[(str(y),yr==y) for y in YEARS]:
+                for label,sel in [("pooled",np.ones(len(t),bool))]+[(str(y),yr==y) for y in years]:
                     out["scopes"][label]["models"][n][f"{name}_{k}"]={"recall":float(tp[sel].sum()/den[sel].sum()) if den[sel].sum()>0 else None,"precision":float(tp[sel].sum()/pn[sel].sum()) if pn[sel].sum()>0 else None,"target_event_fraction":float(den[sel].sum()/(sel.sum()*w.sum()))}
     return out
