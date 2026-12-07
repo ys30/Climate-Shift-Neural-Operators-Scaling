@@ -1,0 +1,3 @@
+# T9 decadal summer coverage audit
+
+AWI run 47747009305 and BCC job in run 47747015135 completed nine summers (2020–2100). CAMS recovery run 47755945320 completed eight summers. Both audited CAMS r2i1p1f1 daily tas stores end 2099-12-31 12:00:00 Gregorian (SSP245 v20200720; SSP585 v20191106). No imputation or member substitution. Primary cross-GCM comparisons must recompute pooled metrics and relative thresholds on eight common summers 2020–2090; nine-summer AWI/BCC results remain sensitivity analyses. Do not average yearly recalls to obtain pooled recall or reuse nine-summer relative thresholds for common-cohort results.
