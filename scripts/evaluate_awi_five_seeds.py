@@ -7,7 +7,7 @@ from climate_shift.models import FNO2d
 from event_duration_sensitivity import compare_events,target_distribution
 from revision_five_seed_bootstrap import paired_bootstrap
 from reference_shift_metrics import baseline_fit
-from paired_summer_bootstrap import paired_bootstrap
+
 from climate_shift.metrics import latitude_weighted_metrics
 from climate_shift.seasonal_extremes import local_monthly_hot_diagnostics
 from fit_awi_scaling import verify_historical_only, REQUIRED_SHA
@@ -268,6 +268,8 @@ def main():
             for key,model in models.items():
                 mu,sd=norms[key];predictions[key]=np.concatenate([model(torch.from_numpy(z)).numpy()*sd+mu for z in np.array_split((a-mu)/sd,35)])
         result=paired_bootstrap(predictions,b,t,yr,lat,p95)
+        assert result['replicates']==4000 and len(result['blocks']['7']['capacity_D2']['rmse_K']['seed_effects'])==5
+        assert 'seed_and_block_sensitivity_95_interval' in result['blocks']['7']['capacity_D2']['rmse_K']
         report["five_seed_bootstrap"][scenario]=result
         print(json.dumps({"gcm":"AWI","scenario":scenario,"result":result}))
     Path("five_seed_results.json").write_text(json.dumps(report,indent=2,allow_nan=False))
