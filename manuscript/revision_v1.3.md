@@ -144,7 +144,7 @@ Increasing historical sampling density generally improves future RMSE in this be
 
 ## Data and code availability
 
-Code: https://github.com/ys30/Climate-Shift-Neural-Operators-Scaling . The original 99-fit archive is checksum-audited and time-limited; an updated 165-fit archive and permanent DOI are not yet available. Exact dataset-version citations and final environment locks require verification.
+Code: https://github.com/ys30/Climate-Shift-Neural-Operators-Scaling . The expanded 165-fit archive contains 221 source assets and 437 files (2,494,424,389 uncompressed bytes). All formal checkpoint SHA-256 hashes were checked against historical fit summaries, and the archive builder verified distinct checkpoints and ZIP integrity. The time-limited archive is available at https://github.com/ys30/Climate-Shift-Neural-Operators-Scaling/actions/runs/48196855397/artifacts/16234397554 . Permanent deposition and DOI remain pending. Exact dataset-version citations and final environment locks require verification.
 
 ## References
 
