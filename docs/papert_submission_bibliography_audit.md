@@ -19,3 +19,6 @@ Prior climate-invariance, global weather scaling, temperature bias and heat-wave
 
 ## Remaining gates
 Verify exact dataset-version citations and all author/article-locator fields; check full claim support and add missing relevant literature where warranted. No exhaustive novelty search or journal submission is claimed.
+
+## 2026-12-09 additional FNO verification
+The author list and title of Li et al. are independently confirmed by https://arxiv.org/abs/2010.08895 (v3, 17 May 2021) and https://authors.library.caltech.edu/records/hpbg9-9ea84. The ICLR 2021 classification is corroborated by https://mlanthology.org/iclr/2021/li2021iclr-fourier/. Direct OpenReview access remains unverified. Keep the conference citation and record arXiv:2010.08895 as an alternate identifier.
