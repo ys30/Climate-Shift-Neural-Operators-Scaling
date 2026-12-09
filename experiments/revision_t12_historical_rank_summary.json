@@ -1,0 +1,436 @@
+{
+  "source_run": 48353474985,
+  "source_archive_run": 48196855397,
+  "limitations": "Fixed validation dates; empirical paired seed-only sensitivity; not selection-adjusted inference.",
+  "rows": [
+    {
+      "gcm": "AWI",
+      "protocol": "original_five_seed",
+      "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "S1_rmse": [
+        1.8510668608803862,
+        1.8550367960606857,
+        1.85183864269838,
+        1.8484212178920507,
+        1.8335329547075914
+      ],
+      "S2_rmse": [
+        1.8697209575776546,
+        1.8613915969791512,
+        1.876554979062375,
+        1.8710414984646664,
+        1.8615227208456557
+      ],
+      "paired_difference_K": [
+        0.018654096697268363,
+        0.00635480091846552,
+        0.02471633636399506,
+        0.02262028057261567,
+        0.027989766138064365
+      ],
+      "mean_difference_K": 0.020067056138081796,
+      "seed_only_percentile_interval_K": [
+        0.01286099278012558,
+        0.025606497115346905
+      ],
+      "positive_seed_count": 5,
+      "leave_one_seed_out_K": [
+        0.020420295998285154,
+        0.023495119942985865,
+        0.01890473608160348,
+        0.019428750029448327,
+        0.018086378638086154
+      ],
+      "source_artifacts": [
+        "awi-density-fixed-full-S1-D2-seed11",
+        "awi-density-fixed-full-S1-D2-seed22",
+        "awi-density-fixed-full-S1-D2-seed33",
+        "revision-awi-extra-S1-D2-seed44",
+        "revision-awi-extra-S1-D2-seed55",
+        "awi-density-fixed-full-S2-D2-seed11",
+        "awi-density-fixed-full-S2-D2-seed22",
+        "awi-density-fixed-full-S2-D2-seed33",
+        "revision-awi-extra-S2-D2-seed44",
+        "revision-awi-extra-S2-D2-seed55"
+      ]
+    },
+    {
+      "gcm": "AWI",
+      "protocol": "original_three_seed",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "S1_rmse": [
+        1.8510668608803862,
+        1.8550367960606857,
+        1.85183864269838
+      ],
+      "S2_rmse": [
+        1.8697209575776546,
+        1.8613915969791512,
+        1.876554979062375
+      ],
+      "paired_difference_K": [
+        0.018654096697268363,
+        0.00635480091846552,
+        0.02471633636399506
+      ],
+      "mean_difference_K": 0.01657507799324298,
+      "seed_only_percentile_interval_K": [
+        0.009019648337206136,
+        0.02340285110287094
+      ],
+      "positive_seed_count": 3,
+      "leave_one_seed_out_K": [
+        0.01553556864123029,
+        0.021685216530631712,
+        0.012504448807866941
+      ],
+      "source_artifacts": [
+        "awi-density-fixed-full-S1-D2-seed11",
+        "awi-density-fixed-full-S1-D2-seed22",
+        "awi-density-fixed-full-S1-D2-seed33",
+        "awi-density-fixed-full-S2-D2-seed11",
+        "awi-density-fixed-full-S2-D2-seed22",
+        "awi-density-fixed-full-S2-D2-seed33"
+      ]
+    },
+    {
+      "gcm": "AWI",
+      "protocol": "historically_selected",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "S1_rmse": [
+        1.8359364584420972,
+        1.8561742610760559,
+        1.8465817840930077
+      ],
+      "S2_rmse": [
+        1.8366156336176864,
+        1.8148175860115254,
+        1.838821516128614
+      ],
+      "paired_difference_K": [
+        0.0006791751755892417,
+        -0.041356675064530446,
+        -0.007760267964393552
+      ],
+      "mean_difference_K": -0.016145922617778252,
+      "seed_only_percentile_interval_K": [
+        -0.03407745352616745,
+        -0.0011493708380737031
+      ],
+      "positive_seed_count": 1,
+      "leave_one_seed_out_K": [
+        -0.024558471514462,
+        -0.0035405463944021554,
+        -0.020338749944470602
+      ],
+      "source_artifacts": [
+        "awi-lr-0.0003-S1-D2-seed11",
+        "awi-lr-0.0003-S1-D2-seed22",
+        "awi-lr-0.0003-S1-D2-seed33",
+        "awi-lr-0.0003-S2-D2-seed11",
+        "awi-lr-0.0003-S2-D2-seed22",
+        "awi-lr-0.0003-S2-D2-seed33"
+      ]
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "protocol": "original_five_seed",
+      "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "S1_rmse": [
+        2.224397235110083,
+        2.2299071603266563,
+        2.2320260802869756,
+        2.2187954018732667,
+        2.2203292047052647
+      ],
+      "S2_rmse": [
+        2.2491194336819125,
+        2.23688343659299,
+        2.270619715740014,
+        2.251596929973705,
+        2.218609796474309
+      ],
+      "paired_difference_K": [
+        0.024722198571829335,
+        0.006976276266333681,
+        0.03859363545303829,
+        0.032801528100438127,
+        -0.0017194082309557324
+      ],
+      "mean_difference_K": 0.02027484603213674,
+      "seed_only_percentile_interval_K": [
+        0.006923915934780922,
+        0.033502505135756436
+      ],
+      "positive_seed_count": 4,
+      "leave_one_seed_out_K": [
+        0.01916300789721359,
+        0.023599488473587504,
+        0.015695148676911352,
+        0.017143175515061393,
+        0.025773409597909858
+      ],
+      "source_artifacts": [
+        "cross-gcm-full-BCC-CSM2-MR-S1-D2-seed11",
+        "cross-gcm-full-BCC-CSM2-MR-S1-D2-seed22",
+        "cross-gcm-full-BCC-CSM2-MR-S1-D2-seed33",
+        "revision-cross-extra-BCC-CSM2-MR-S1-D2-seed44",
+        "revision-cross-extra-BCC-CSM2-MR-S1-D2-seed55",
+        "cross-gcm-full-BCC-CSM2-MR-S2-D2-seed11",
+        "cross-gcm-full-BCC-CSM2-MR-S2-D2-seed22",
+        "cross-gcm-full-BCC-CSM2-MR-S2-D2-seed33",
+        "revision-cross-extra-BCC-CSM2-MR-S2-D2-seed44",
+        "revision-cross-extra-BCC-CSM2-MR-S2-D2-seed55"
+      ]
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "protocol": "original_three_seed",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "S1_rmse": [
+        2.224397235110083,
+        2.2299071603266563,
+        2.2320260802869756
+      ],
+      "S2_rmse": [
+        2.2491194336819125,
+        2.23688343659299,
+        2.270619715740014
+      ],
+      "paired_difference_K": [
+        0.024722198571829335,
+        0.006976276266333681,
+        0.03859363545303829
+      ],
+      "mean_difference_K": 0.023430703430400435,
+      "seed_only_percentile_interval_K": [
+        0.010821226099191072,
+        0.03558815746210967
+      ],
+      "positive_seed_count": 3,
+      "leave_one_seed_out_K": [
+        0.022784955859685985,
+        0.03165791701243381,
+        0.015849237419081508
+      ],
+      "source_artifacts": [
+        "cross-gcm-full-BCC-CSM2-MR-S1-D2-seed11",
+        "cross-gcm-full-BCC-CSM2-MR-S1-D2-seed22",
+        "cross-gcm-full-BCC-CSM2-MR-S1-D2-seed33",
+        "cross-gcm-full-BCC-CSM2-MR-S2-D2-seed11",
+        "cross-gcm-full-BCC-CSM2-MR-S2-D2-seed22",
+        "cross-gcm-full-BCC-CSM2-MR-S2-D2-seed33"
+      ]
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "protocol": "historically_selected",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "S1_rmse": [
+        2.186006956137382,
+        2.1815677207637214,
+        2.193075882961745
+      ],
+      "S2_rmse": [
+        2.206362384320129,
+        2.2006238922889714,
+        2.193444521387599
+      ],
+      "paired_difference_K": [
+        0.020355428182746937,
+        0.019056171525249965,
+        0.0003686384258538844
+      ],
+      "mean_difference_K": 0.013260079377950262,
+      "seed_only_percentile_interval_K": [
+        0.004417603930723036,
+        0.02007392257362259
+      ],
+      "positive_seed_count": 3,
+      "leave_one_seed_out_K": [
+        0.009712404975551925,
+        0.010362033304300411,
+        0.01970579985399845
+      ],
+      "source_artifacts": [
+        "revision-tuning-low-BCC-CSM2-MR-S1-D2-seed11",
+        "revision-tuning-low-BCC-CSM2-MR-S1-D2-seed22",
+        "revision-tuning-low-BCC-CSM2-MR-S1-D2-seed33",
+        "revision-tuning-low-BCC-CSM2-MR-S2-D2-seed11",
+        "revision-tuning-low-BCC-CSM2-MR-S2-D2-seed22",
+        "revision-tuning-low-BCC-CSM2-MR-S2-D2-seed33"
+      ]
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "protocol": "original_five_seed",
+      "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "S1_rmse": [
+        2.0524183299527197,
+        2.067614814639053,
+        2.076246321834353,
+        2.07098895082092,
+        2.07353782376774
+      ],
+      "S2_rmse": [
+        2.077615339936637,
+        2.089039822930544,
+        2.0871157405511482,
+        2.094413586293758,
+        2.071957753990295
+      ],
+      "paired_difference_K": [
+        0.025197009983917162,
+        0.021425008291490855,
+        0.010869418716795032,
+        0.023424635472837796,
+        -0.001580069777445292
+      ],
+      "mean_difference_K": 0.01586720053751911,
+      "seed_only_percentile_interval_K": [
+        0.005910768971459391,
+        0.023733659841000156
+      ],
+      "positive_seed_count": 4,
+      "leave_one_seed_out_K": [
+        0.013534748175919598,
+        0.014477748599026175,
+        0.01711664599270013,
+        0.01397784180368944,
+        0.02022901811626021
+      ],
+      "source_artifacts": [
+        "cross-gcm-full-CAMS-CSM1-0-S1-D2-seed11",
+        "cross-gcm-full-CAMS-CSM1-0-S1-D2-seed22",
+        "cross-gcm-full-CAMS-CSM1-0-S1-D2-seed33",
+        "revision-cross-extra-CAMS-CSM1-0-S1-D2-seed44",
+        "revision-cross-extra-CAMS-CSM1-0-S1-D2-seed55",
+        "cross-gcm-full-CAMS-CSM1-0-S2-D2-seed11",
+        "cross-gcm-full-CAMS-CSM1-0-S2-D2-seed22",
+        "cross-gcm-full-CAMS-CSM1-0-S2-D2-seed33",
+        "revision-cross-extra-CAMS-CSM1-0-S2-D2-seed44",
+        "revision-cross-extra-CAMS-CSM1-0-S2-D2-seed55"
+      ]
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "protocol": "original_three_seed",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "S1_rmse": [
+        2.0524183299527197,
+        2.067614814639053,
+        2.076246321834353
+      ],
+      "S2_rmse": [
+        2.077615339936637,
+        2.089039822930544,
+        2.0871157405511482
+      ],
+      "paired_difference_K": [
+        0.025197009983917162,
+        0.021425008291490855,
+        0.010869418716795032
+      ],
+      "mean_difference_K": 0.01916381233073435,
+      "seed_only_percentile_interval_K": [
+        0.013156463124645794,
+        0.024379742950558125
+      ],
+      "positive_seed_count": 3,
+      "leave_one_seed_out_K": [
+        0.016147213504142943,
+        0.018033214350356097,
+        0.02331100913770401
+      ],
+      "source_artifacts": [
+        "cross-gcm-full-CAMS-CSM1-0-S1-D2-seed11",
+        "cross-gcm-full-CAMS-CSM1-0-S1-D2-seed22",
+        "cross-gcm-full-CAMS-CSM1-0-S1-D2-seed33",
+        "cross-gcm-full-CAMS-CSM1-0-S2-D2-seed11",
+        "cross-gcm-full-CAMS-CSM1-0-S2-D2-seed22",
+        "cross-gcm-full-CAMS-CSM1-0-S2-D2-seed33"
+      ]
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "protocol": "historically_selected",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "S1_rmse": [
+        2.0490900783985553,
+        2.0552427634916106,
+        2.0509951936486006
+      ],
+      "S2_rmse": [
+        2.0500999574100454,
+        2.0550363663695648,
+        2.069297573923381
+      ],
+      "paired_difference_K": [
+        0.001009879011490078,
+        -0.0002063971220458427,
+        0.018302380274780372
+      ],
+      "mean_difference_K": 0.0063686207214082025,
+      "seed_only_percentile_interval_K": [
+        0.00005712937355360678,
+        0.01455567166773413
+      ],
+      "positive_seed_count": 2,
+      "leave_one_seed_out_K": [
+        0.009047991576367265,
+        0.009656129643135225,
+        0.00040174094472211763
+      ],
+      "source_artifacts": [
+        "revision-tuning-cosine_wd-CAMS-CSM1-0-S1-D2-seed11",
+        "revision-tuning-cosine_wd-CAMS-CSM1-0-S1-D2-seed22",
+        "revision-tuning-cosine_wd-CAMS-CSM1-0-S1-D2-seed33",
+        "revision-tuning-low-CAMS-CSM1-0-S2-D2-seed11",
+        "revision-tuning-low-CAMS-CSM1-0-S2-D2-seed22",
+        "revision-tuning-low-CAMS-CSM1-0-S2-D2-seed33"
+      ]
+    }
+  ]
+}
