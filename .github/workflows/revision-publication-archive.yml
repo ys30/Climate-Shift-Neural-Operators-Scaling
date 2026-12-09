@@ -1,0 +1,396 @@
+name: Revision publication archive
+on:
+  push:
+    paths: ['.github/workflows/revision-publication-archive.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47577893631
+          github-token: ${{ github.token }}
+          path: archive/47577893631
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47222473364
+          github-token: ${{ github.token }}
+          path: archive/47222473364
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47222481408
+          github-token: ${{ github.token }}
+          path: archive/47222481408
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47036264507
+          github-token: ${{ github.token }}
+          path: archive/47036264507
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46960006746
+          github-token: ${{ github.token }}
+          path: archive/46960006746
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46741600404
+          github-token: ${{ github.token }}
+          path: archive/46741600404
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46706937187
+          github-token: ${{ github.token }}
+          path: archive/46706937187
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46698081398
+          github-token: ${{ github.token }}
+          path: archive/46698081398
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46566850994
+          github-token: ${{ github.token }}
+          path: archive/46566850994
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46562684649
+          github-token: ${{ github.token }}
+          path: archive/46562684649
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46513382306
+          github-token: ${{ github.token }}
+          path: archive/46513382306
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47592174749
+          github-token: ${{ github.token }}
+          path: archive/47592174749
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47587663963
+          github-token: ${{ github.token }}
+          path: archive/47587663963
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47571633399
+          github-token: ${{ github.token }}
+          path: archive/47571633399
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47571641786
+          github-token: ${{ github.token }}
+          path: archive/47571641786
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47570542335
+          github-token: ${{ github.token }}
+          path: archive/47570542335
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47557269732
+          github-token: ${{ github.token }}
+          path: archive/47557269732
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47555051658
+          github-token: ${{ github.token }}
+          path: archive/47555051658
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47555043435
+          github-token: ${{ github.token }}
+          path: archive/47555043435
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47498492286
+          github-token: ${{ github.token }}
+          path: archive/47498492286
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47498427602
+          github-token: ${{ github.token }}
+          path: archive/47498427602
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47494015215
+          github-token: ${{ github.token }}
+          path: archive/47494015215
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47489651559
+          github-token: ${{ github.token }}
+          path: archive/47489651559
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47489644323
+          github-token: ${{ github.token }}
+          path: archive/47489644323
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47469758242
+          github-token: ${{ github.token }}
+          path: archive/47469758242
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47469787693
+          github-token: ${{ github.token }}
+          path: archive/47469787693
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47464621317
+          github-token: ${{ github.token }}
+          path: archive/47464621317
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47436858961
+          github-token: ${{ github.token }}
+          path: archive/47436858961
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47435135093
+          github-token: ${{ github.token }}
+          path: archive/47435135093
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47435170596
+          github-token: ${{ github.token }}
+          path: archive/47435170596
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47164374779
+          github-token: ${{ github.token }}
+          path: archive/47164374779
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47159954810
+          github-token: ${{ github.token }}
+          path: archive/47159954810
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47156580608
+          github-token: ${{ github.token }}
+          path: archive/47156580608
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47153935445
+          github-token: ${{ github.token }}
+          path: archive/47153935445
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47141363449
+          github-token: ${{ github.token }}
+          path: archive/47141363449
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47037208496
+          github-token: ${{ github.token }}
+          path: archive/47037208496
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46961693890
+          github-token: ${{ github.token }}
+          path: archive/46961693890
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46730268545
+          github-token: ${{ github.token }}
+          path: archive/46730268545
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46730156706
+          github-token: ${{ github.token }}
+          path: archive/46730156706
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46713111042
+          github-token: ${{ github.token }}
+          path: archive/46713111042
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46698122200
+          github-token: ${{ github.token }}
+          path: archive/46698122200
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46566879127
+          github-token: ${{ github.token }}
+          path: archive/46566879127
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46557641794
+          github-token: ${{ github.token }}
+          path: archive/46557641794
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46557086795
+          github-token: ${{ github.token }}
+          path: archive/46557086795
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47694074040
+          github-token: ${{ github.token }}
+          path: archive/47694074040
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47694078737
+          github-token: ${{ github.token }}
+          path: archive/47694078737
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47741880014
+          github-token: ${{ github.token }}
+          path: archive/47741880014
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47857348254
+          github-token: ${{ github.token }}
+          path: archive/47857348254
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47903316809
+          github-token: ${{ github.token }}
+          path: archive/47903316809
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47760732011
+          github-token: ${{ github.token }}
+          path: archive/47760732011
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47767742380
+          github-token: ${{ github.token }}
+          path: archive/47767742380
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47891784652
+          github-token: ${{ github.token }}
+          path: archive/47891784652
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48097358060
+          github-token: ${{ github.token }}
+          path: archive/48097358060
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47904839296
+          github-token: ${{ github.token }}
+          path: archive/47904839296
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48105611674
+          github-token: ${{ github.token }}
+          path: archive/48105611674
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48105636692
+          github-token: ${{ github.token }}
+          path: archive/48105636692
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47857256017
+          github-token: ${{ github.token }}
+          path: archive/47857256017
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47774207840
+          github-token: ${{ github.token }}
+          path: archive/47774207840
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47755945320
+          github-token: ${{ github.token }}
+          path: archive/47755945320
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48118908438
+          github-token: ${{ github.token }}
+          path: archive/48118908438
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48118932269
+          github-token: ${{ github.token }}
+          path: archive/48118932269
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48196429613
+          github-token: ${{ github.token }}
+          path: archive/48196429613
+          merge-multiple: false
+      - run: python scripts/build_revision_publication_archive.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revision-publication-archive-165
+          path: revision_release_bundle/
+          retention-days: 90
+          if-no-files-found: error
