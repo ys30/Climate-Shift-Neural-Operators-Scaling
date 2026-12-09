@@ -66,11 +66,11 @@ For AWI S1, increasing training density to D2 at fixed 11,300 updates reduced hi
 D0-to-D2 density increases reduced sparse future RMSE in 11/12 matched comparisons and all six SSP585 comparisons. The exception was BCC S1 under SSP245 (+0.37% RMSE). At D2, S2 had higher sparse future RMSE in five of six GCM–scenario comparisons; BCC SSP245 was the exception. These exceptions demonstrate dependence on target cohort and climate model.
 
 
-In AWI, Pseudo-D2 S1/S2 summer RMSE was 1.4847/1.5295 K (SSP245) and 1.4631/1.5489 K (SSP585); D2-long gave 1.4260/1.4822 and 1.4551/1.5478 K. Relative to original D2, D2-long improved both RMSE and historical-P95 recall for S2, but worsened both for S1 in both scenarios. The mean capacity recall deficit narrowed from 12.62 to 4.78 pp (approximately 62%). The contrast is protocol-sensitive, not a clean causal decomposition of unique-date diversity and repeat exposure.
+In AWI, Pseudo-D2 S1/S2 summer RMSE was 1.4847/1.5295 K (SSP245) and 1.4631/1.5489 K (SSP585); D2-long gave 1.4260/1.4822 and 1.4551/1.5478 K. Relative to original D2, D2-long improved both RMSE and historical-P95 recall for S2, but worsened both for S1 in both scenarios. The mean capacity recall deficit narrowed from 12.62 to 4.78 pp (approximately 62%). Figure 2 shows the individual seed results for the exposure and CNN controls. The contrast is protocol-sensitive, not a clean causal decomposition of unique-date diversity and repeat exposure.
 
 ### 3.2 Extended capacity comparison
 
-Across eight common summers and five seeds, the mean S2-minus-S1 RMSE is positive and recall difference negative for all six GCM–scenario cases. Table 1 reports paired estimates and joint 14-day seed/block sensitivity intervals.
+Across eight common summers and five seeds, the mean S2-minus-S1 RMSE is positive and recall difference negative for all six GCM–scenario cases. Table 1 reports paired estimates and joint 14-day seed/block sensitivity intervals (Fig. 1).
 
 | GCM | SSP | RMSE difference (K) | Historical P95 recall (pp) | Relative P95 recall (pp) |
 |---|---|---:|---:|---:|
@@ -95,7 +95,7 @@ The AWI CNN controls have historical validation RMSE 2.0314 and 2.0691 K for sma
 
 ### 3.5 Spatial and temporal robustness
 
-Restricting evaluation to native grid cells with at least 50% land retains positive RMSE and negative recall capacity differences in all four AWI/CAMS cases. Equal-case historical recall deficit changes from 6.02 to 5.70 pp, and the relative deficit from 7.87 to 6.99 pp. Fractional land weighting preserves the directions. BCC is not included because a matching native sftlf source has not yet been verified. This sensitivity does not include land-specific joint uncertainty intervals.
+Restricting evaluation to native grid cells with at least 50% land retains positive RMSE and negative recall capacity differences in all four AWI/CAMS cases. Equal-case historical recall deficit changes from 6.02 to 5.70 pp, and the relative deficit from 7.87 to 6.99 pp. Fractional land weighting preserves the directions (Fig. 3). BCC is not included because a matching native sftlf source has not yet been verified. This sensitivity does not include land-specific joint uncertainty intervals.
 
 ### 3.6 Limits of climate-shift attribution
 
