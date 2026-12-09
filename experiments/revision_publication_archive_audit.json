@@ -1,0 +1,25 @@
+{
+  "source_run": 48196855397,
+  "artifact_id": 16234397554,
+  "verified_fits": 165,
+  "fno": 159,
+  "cnn": 6,
+  "asset_count": 221,
+  "files": 437,
+  "uncompressed_bytes": 2494424389,
+  "artifact_bytes": 2323208798,
+  "digest": "sha256:eb6f6df5eac97f09812c119eff48507fecba083c779c6569da1f2e2d4eca7a4f",
+  "expires_at": "2027-03-09T00:31:59Z",
+  "checks": [
+    "checkpoint SHA-256 matches historical summary",
+    "165 distinct checkpoint hashes",
+    "historical-only flag",
+    "ZIP CRC test",
+    "file and bundle SHA-256 manifests"
+  ],
+  "limitations": [
+    "temporary GitHub artifact",
+    "not independent retraining",
+    "not permanent DOI"
+  ]
+}
