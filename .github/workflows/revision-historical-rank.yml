@@ -1,0 +1,30 @@
+name: Revision T12 historical rank sensitivity
+on:
+  push:
+    paths: ['.github/workflows/revision-historical-rank.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: revision-publication-archive-165
+          run-id: 48196855397
+          github-token: ${{ github.token }}
+          path: archive
+      - run: python scripts/audit_revision_historical_rank.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revision-historical-rank-sensitivity
+          path: historical_rank_sensitivity.json
+          if-no-files-found: error
