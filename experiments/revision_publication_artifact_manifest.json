@@ -1,0 +1,2215 @@
+{
+  "inventory": "165 formal fits, original archive plus revision sources; no intermediate checkpoints",
+  "entries": [
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.0003-S2-D2-seed33",
+      "id": 15959535362,
+      "run": 47577893631,
+      "size_in_bytes": 15714367,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:6f8877a0973e1ecf4c544277531f0c9f63efd7c6b6bc06142079a550e0a027c4"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.003-S2-D2-seed33",
+      "id": 15959115301,
+      "run": 47577893631,
+      "size_in_bytes": 15717087,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:0e7a691207e34925374619e990eafcec186ac998a7dbca51793457a73e18b168"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.0003-S2-D2-seed22",
+      "id": 15958654928,
+      "run": 47577893631,
+      "size_in_bytes": 15714264,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:1fce673eb04c5f8b3aa0b43e3b1d284bf88010a0271d5d8bb1269eff62d4f738"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.003-S2-D2-seed11",
+      "id": 15958231156,
+      "run": 47577893631,
+      "size_in_bytes": 15714716,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:242467be09ee74830a6da6321f7a97e73776074428362bbe274950b200e8922a"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.0003-S1-D2-seed11",
+      "id": 15958101221,
+      "run": 47577893631,
+      "size_in_bytes": 3957037,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:84a8b98b4c42088934a253f715520a7ea30f8b384c6c6e60fd37ba4689bf598b"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.003-S2-D2-seed22",
+      "id": 15957972386,
+      "run": 47577893631,
+      "size_in_bytes": 15712726,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:947bfaa116873dce0ae85d433f05a4e9b4470b31301a70f27e10bee7f2e18008"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.0003-S1-D2-seed22",
+      "id": 15957846627,
+      "run": 47577893631,
+      "size_in_bytes": 3955742,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:8cc271391e2c61baf96f58087585dd2ba67489840f12226fb79d46c758a25068"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.0003-S2-D2-seed11",
+      "id": 15957809354,
+      "run": 47577893631,
+      "size_in_bytes": 15715800,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:d7261f86c32d87f7fb6016dcfe4517bdd5950eda83c76c19b41dc004491215b7"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.003-S1-D2-seed11",
+      "id": 15957800534,
+      "run": 47577893631,
+      "size_in_bytes": 3960910,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:936e43195ff8248e04740ae1c535fc2c919f5b32ff4cd6cec1b88c6d193bf172"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.003-S1-D2-seed33",
+      "id": 15957703895,
+      "run": 47577893631,
+      "size_in_bytes": 3960718,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:1bc2c3a747e69e75ef622e6d2f85876316ee7d3c892facf219ec805951ee3a9e"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.0003-S1-D2-seed33",
+      "id": 15957656891,
+      "run": 47577893631,
+      "size_in_bytes": 3956847,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:f5e9411164f1bd3100c4097852ab1af3f775c9909b9c108cbec7d77ae86b6317"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-lr-0.003-S1-D2-seed22",
+      "id": 15957417080,
+      "run": 47577893631,
+      "size_in_bytes": 3958185,
+      "expires_at": "2027-03-05T22:36:57Z",
+      "expired": false,
+      "digest": "sha256:6afb919d43c682dbd60b5ef816320809e7797ff1d80d392b7dc08f158d2a46c7"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S2-D2-seed11",
+      "id": 15799010013,
+      "run": 47222473364,
+      "size_in_bytes": 15722636,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:63609bac864fd5b5df102bb34bd29c2e225c99e46671a5d4a93b7db78b23cede"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S2-D1-seed33",
+      "id": 15795476587,
+      "run": 47222473364,
+      "size_in_bytes": 15736764,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:760ad91bbfd887e706560ea5210d3a9629e3903bf1829fa162dd02b6fa08880b"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S1-D0-seed11",
+      "id": 15794515946,
+      "run": 47222473364,
+      "size_in_bytes": 3953877,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:69a8a1e849d1b0fb62b9ab71a0b52046a5a0aaa7a24ad7f6d1a2f7f582353085"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S1-D2-seed22",
+      "id": 15794425990,
+      "run": 47222473364,
+      "size_in_bytes": 3950205,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:4b04473afa684cde6efa759be1236f82815c5937ebef68ee150ab39bcefc1e55"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S2-D0-seed11",
+      "id": 15793739073,
+      "run": 47222473364,
+      "size_in_bytes": 15714585,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:e9167ff16f0688312f94b7b23df6936c2ae5c77f599fdc105e82e5ac42093347"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S2-D1-seed22",
+      "id": 15793701272,
+      "run": 47222473364,
+      "size_in_bytes": 15720331,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:f255cb36078accd80eeda6f0e6248a9e1221e52e27619e04c62a99117f88f217"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S1-D0-seed33",
+      "id": 15793562236,
+      "run": 47222473364,
+      "size_in_bytes": 3954810,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:6049fce7104bdac29efb03bcc0e9b536db401f2c947d266aab3b4faa3274ab66"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S1-D2-seed11",
+      "id": 15793287036,
+      "run": 47222473364,
+      "size_in_bytes": 3951553,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:a383c2dbdd2062db359291f21534ff920d9943eb95030267ab2ed23497758647"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S2-D1-seed33",
+      "id": 15793156998,
+      "run": 47222473364,
+      "size_in_bytes": 15723114,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:545aa7b52378b982c99ae8b66e83d0edb0224a9e12786e0f49b83a9fa6bdb836"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S2-D2-seed33",
+      "id": 15793132898,
+      "run": 47222473364,
+      "size_in_bytes": 15723988,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:f36b94253f26407546017c0e751f7efa92e769e9e97ea3cdcbe33d5bbb4ea35e"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S1-D0-seed22",
+      "id": 15793110931,
+      "run": 47222473364,
+      "size_in_bytes": 3951545,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:83b2e1b41a9701ca78dc745cfc0f8f089ca21caaa4ee2ca1d3acf385636ab762"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S1-D2-seed22",
+      "id": 15792985515,
+      "run": 47222473364,
+      "size_in_bytes": 3951115,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:a44e0a16d32b93331344410cd62e044b60728b3a98ae7a31a3b23706161edc76"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S2-D2-seed22",
+      "id": 15792883916,
+      "run": 47222481408,
+      "size_in_bytes": 15734020,
+      "expires_at": "2027-03-03T22:56:07Z",
+      "expired": false,
+      "digest": "sha256:b61b3e88cdf69994b725928336bc99389402c4200209092549667e932b947a68"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S1-D1-seed33",
+      "id": 15792882312,
+      "run": 47222473364,
+      "size_in_bytes": 3953627,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:b75bf118a1b498dd2c0578bfdcb30cb221bfb4e816176a6d7dcba66394d8eabd"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S2-D2-seed33",
+      "id": 15792787567,
+      "run": 47222473364,
+      "size_in_bytes": 15732169,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:8ae20c1748a86a48d89743c6f02e65453aaf5fe588412e174720c3292e566a17"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S2-D0-seed22",
+      "id": 15792733275,
+      "run": 47222473364,
+      "size_in_bytes": 15725485,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:d7cf8bb8e79ab0331f946e59369ced09c693a3ec7579d1875026096548f48a1f"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S2-D1-seed22",
+      "id": 15792656488,
+      "run": 47222473364,
+      "size_in_bytes": 15738449,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:053c52a13e732c2752a4a76f670adf9dc07d8e3e9c7c8cccff8924d9c0b241fd"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S1-D0-seed11",
+      "id": 15792571654,
+      "run": 47222473364,
+      "size_in_bytes": 3956738,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:bb2d8e4ad5c195962c53759da399dcd93c33ecbd73bd2133049b64e725fba567"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S2-D1-seed11",
+      "id": 15792447384,
+      "run": 47222481408,
+      "size_in_bytes": 15742379,
+      "expires_at": "2027-03-03T22:56:07Z",
+      "expired": false,
+      "digest": "sha256:51ab74e31e989362b20564dd8f35a2ebfc0b031e24d9d74023f0e3104b107137"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S2-D2-seed11",
+      "id": 15792420255,
+      "run": 47222473364,
+      "size_in_bytes": 15730562,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:e7fd083ce9efb38f976e2c42ab4b0d63f5398e3fcb6c433694677b3573fdb674"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S2-D1-seed33",
+      "id": 15792356265,
+      "run": 47222481408,
+      "size_in_bytes": 15739360,
+      "expires_at": "2027-03-03T22:56:07Z",
+      "expired": false,
+      "digest": "sha256:5a4afd2ee150968349cd77482e5066af88d01b3323708fe84ac27f8848bbbfd9"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S2-D0-seed11",
+      "id": 15792281364,
+      "run": 47222473364,
+      "size_in_bytes": 15741600,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:01046c650b23f1383a9432d0cc992dda0849604dc7b12ef1301640a8cd31263d"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S2-D2-seed11",
+      "id": 15792225993,
+      "run": 47222481408,
+      "size_in_bytes": 15736903,
+      "expires_at": "2027-03-03T22:56:07Z",
+      "expired": false,
+      "digest": "sha256:2141a857215e37db7201f648c5a4ff37e630f15e91c7604d6106140bcd810021"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S2-D1-seed22",
+      "id": 15792143642,
+      "run": 47222481408,
+      "size_in_bytes": 15739281,
+      "expires_at": "2027-03-03T22:56:07Z",
+      "expired": false,
+      "digest": "sha256:dc553166a77fb06fba8087eeb883718664bfd5c027201c4dbbeffecb1da6cabb"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S2-D2-seed33",
+      "id": 15792026449,
+      "run": 47222481408,
+      "size_in_bytes": 15736093,
+      "expires_at": "2027-03-03T22:56:07Z",
+      "expired": false,
+      "digest": "sha256:833713c494ddca933ff97d25bdfeabacfddceb995ef83a6452c1a6cc6a38801f"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S2-D1-seed11",
+      "id": 15791730063,
+      "run": 47222473364,
+      "size_in_bytes": 15731288,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:2e96e0fc50ace72d8f13a31aa65b3813bf90f2439e709fad9c0c98e923164ef1"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S2-D0-seed33",
+      "id": 15791428711,
+      "run": 47222473364,
+      "size_in_bytes": 15742750,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:dcc5ca715a6f466583eef0d64cec4baf5b4b400dbb5fcb182b17a308cdf771a6"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S1-D0-seed22",
+      "id": 15791349319,
+      "run": 47222473364,
+      "size_in_bytes": 3952998,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:a7e368366e488492107027e99fb0a19ea7a22bb99276f03b0f884ebc609b404a"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S2-D0-seed22",
+      "id": 15791098322,
+      "run": 47222473364,
+      "size_in_bytes": 15733097,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:4dbc3d566d354eb27d049ef59141dbd1dec618663e4d52985ce0e28cf994a157"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S1-D1-seed22",
+      "id": 15790837228,
+      "run": 47222473364,
+      "size_in_bytes": 3951199,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:1c4dd4382ed797b5b5e897b37e569357da04ab8b892b987c5317e41611ae25c5"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S1-D2-seed33",
+      "id": 15790725490,
+      "run": 47222473364,
+      "size_in_bytes": 3951816,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:7e6c4b6d56068d2d561067efa4de4e513c2545f828e9eff7d7559af25ce45298"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S2-D1-seed11",
+      "id": 15790699374,
+      "run": 47222473364,
+      "size_in_bytes": 15721912,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:20bff1add099476ff6ccd94b392c46d500345a2435c40b0e910c3ecb286d3df9"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S1-D2-seed33",
+      "id": 15790454589,
+      "run": 47222473364,
+      "size_in_bytes": 3950271,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:fd5597c37f50ca19830e0f81571203bd3be672e79415ef3ec4ecbc86dfd61a7e"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S2-D2-seed22",
+      "id": 15790357124,
+      "run": 47222473364,
+      "size_in_bytes": 15719797,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:97ca9942bb99257228b2d3fd81f078bfaef0e29480b175390c52ac173e5d288f"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S1-D0-seed33",
+      "id": 15790214491,
+      "run": 47222473364,
+      "size_in_bytes": 3953678,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:a6bcf9fbf3b8539a622f1a0a489b7f6072c7e1869dc13123e73cf56a9f908bbc"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S1-D1-seed22",
+      "id": 15790124302,
+      "run": 47222473364,
+      "size_in_bytes": 3952516,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:20ac8bc9b3cdef06def267b61703a6c292a49427ce758bdb001bfcc39598e72e"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S1-D2-seed11",
+      "id": 15789704607,
+      "run": 47222473364,
+      "size_in_bytes": 3953170,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:3bf36f368d2974d2b7bbb5cb558342068b19a90a26b2f0c3439a05a88b64f6da"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S1-D1-seed11",
+      "id": 15789413529,
+      "run": 47222473364,
+      "size_in_bytes": 3952988,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:979144593f1c3f9d2f53daa05acce726a6f4e2b439ed6a234aa9e3933ce3ff81"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S1-D1-seed11",
+      "id": 15788734749,
+      "run": 47222473364,
+      "size_in_bytes": 3953867,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:d5c29d17bff26a595307dd6777ede0e0f46b800cbe9dd7df7ec5f5647861e18f"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S1-D1-seed33",
+      "id": 15788249836,
+      "run": 47222473364,
+      "size_in_bytes": 3953101,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:3dc3448e02b059e197b79b3ff9404ec224740eb3820d56ef9244741bd0ee19ae"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-BCC-CSM2-MR-S2-D0-seed33",
+      "id": 15787175949,
+      "run": 47222473364,
+      "size_in_bytes": 15725302,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:a127714b9057a94e3f2a0b33fed2110e37750cec7802ac46cf64c8fab3668ea6"
+    },
+    {
+      "kind": "fit",
+      "name": "cross-gcm-full-CAMS-CSM1-0-S2-D2-seed22",
+      "id": 15786273063,
+      "run": 47222473364,
+      "size_in_bytes": 15728245,
+      "expires_at": "2027-03-03T22:56:05Z",
+      "expired": false,
+      "digest": "sha256:3241ba219cf42bf2cacebc2dfd7bcc93f1a37f7b28b6e84314414dbda7541986"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S4-D2-seed33",
+      "id": 15696160772,
+      "run": 47036264507,
+      "size_in_bytes": 52748414,
+      "expires_at": "2027-03-03T04:34:33Z",
+      "expired": false,
+      "digest": "sha256:af11b1425a4aca1da26d161382944b609a829884baec195953362c59b51f44cd"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S4-D2-seed11",
+      "id": 15695269258,
+      "run": 47036264507,
+      "size_in_bytes": 52734118,
+      "expires_at": "2027-03-03T04:34:33Z",
+      "expired": false,
+      "digest": "sha256:65ad2a945e58513674cfdcacb59754f783595608c02fe7b82f60375d55228a8b"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S4-D2-seed22",
+      "id": 15694637128,
+      "run": 47036264507,
+      "size_in_bytes": 52748510,
+      "expires_at": "2027-03-03T04:34:33Z",
+      "expired": false,
+      "digest": "sha256:5c3961138e6673727066723cd64e91738dfa0a3ed594c79e6cda62ed607ed812"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S4-D1-seed11",
+      "id": 15664910066,
+      "run": 46960006746,
+      "size_in_bytes": 52803279,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:c182de533927151f90eaf84e99537eaed63b349701af630d9d44862dff62fdd0"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S4-D1-seed22",
+      "id": 15660769207,
+      "run": 46960006746,
+      "size_in_bytes": 52789951,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:a5c5ed20676bb51a443739e47d3743fe698a0777962acc04b07c354bb21d02f1"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S4-D2-seed11",
+      "id": 15660680123,
+      "run": 46960006746,
+      "size_in_bytes": 52797288,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:e33bd50d85b497f6200dc4620e40fa5820349217f040f6dbed43de40b52f1081"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S4-D2-seed22",
+      "id": 15659266288,
+      "run": 46960006746,
+      "size_in_bytes": 52793824,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:49160d5b2f0b89283b04eb93ffcf6a8de7eec502a795d6402a1bcd21b7cfe967"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S4-D2-seed33",
+      "id": 15657791048,
+      "run": 46960006746,
+      "size_in_bytes": 52790437,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:f9c8c93fd81c1027a9ebf3acb698943d569a5424228b21ab942aae27ab78617f"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S4-D1-seed33",
+      "id": 15656549976,
+      "run": 46960006746,
+      "size_in_bytes": 52802880,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:72f4cff28c4e32259a3515d09a4e5220fd4ec766ddad97619ecb2623ce029c19"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S1-D1-seed33",
+      "id": 15654520232,
+      "run": 46960006746,
+      "size_in_bytes": 3960423,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:380c9dafde24942ee87c6e60dc454b5ee406a70049df09effd9b1d07b577d13d"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S1-D2-seed11",
+      "id": 15654257302,
+      "run": 46960006746,
+      "size_in_bytes": 3958209,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:f33603250b9bd6fe0ca3b68150e45547b1af3c272b58281ed50cd433ed2489f0"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S1-D1-seed22",
+      "id": 15653216459,
+      "run": 46960006746,
+      "size_in_bytes": 3958653,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:9a5b70f4593a7e4393711fe06767714a7989f3b27efbc5553b6bb7dfbf3d770f"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S1-D2-seed33",
+      "id": 15651963070,
+      "run": 46960006746,
+      "size_in_bytes": 3958502,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:185eeb751bd8b0b2dd443a5019c8374eed0fff8519209bbcc34912759b9d7500"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S1-D2-seed22",
+      "id": 15651887269,
+      "run": 46960006746,
+      "size_in_bytes": 3957301,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:65048e3168c87ade3565407259c12b4deb19ea8bcffded5b83554bb2ec1c5329"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-fixed-full-S1-D1-seed11",
+      "id": 15651572759,
+      "run": 46960006746,
+      "size_in_bytes": 3961057,
+      "expires_at": "2027-03-02T20:08:46Z",
+      "expired": false,
+      "digest": "sha256:505ee0a4a40f30a57cae0d01c39b995692fe5dd7a3d9d3009e3f55c13db31cb2"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S4-D1-seed11",
+      "id": 15554056557,
+      "run": 46741600404,
+      "size_in_bytes": 52796645,
+      "expires_at": "2027-03-01T20:47:17Z",
+      "expired": false,
+      "digest": "sha256:10443c7a78c919ca8cebdc5e0ce45e6962914664859e7410e0ba49161d364e5d"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S4-D1-seed22",
+      "id": 15545797714,
+      "run": 46741600404,
+      "size_in_bytes": 52795716,
+      "expires_at": "2027-03-01T20:47:17Z",
+      "expired": false,
+      "digest": "sha256:9235722bb8c2b210627ce154027f694bac7c1bb143a25c10d2d63de4601ed95b"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S4-D1-seed33",
+      "id": 15545560944,
+      "run": 46741600404,
+      "size_in_bytes": 52801670,
+      "expires_at": "2027-03-01T20:47:17Z",
+      "expired": false,
+      "digest": "sha256:a5f5ad010229869fdbfbd7c1838ab744c39d9bb3f9165840ac8f64780b03b53d"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S1-D2-seed11",
+      "id": 15542275160,
+      "run": 46741600404,
+      "size_in_bytes": 3957864,
+      "expires_at": "2027-03-01T20:47:17Z",
+      "expired": false,
+      "digest": "sha256:fb766b51dbad4b0f7609591d90bda1b72edd1f58bba2b2ff1b7822d63a1eca5b"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S1-D1-seed11",
+      "id": 15541795649,
+      "run": 46741600404,
+      "size_in_bytes": 3960397,
+      "expires_at": "2027-03-01T20:47:17Z",
+      "expired": false,
+      "digest": "sha256:0eb8d0fdb54516a28d64f6c5ced1aee7dc2eff62f7355e9e72d019cdef16010d"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S1-D2-seed33",
+      "id": 15541326511,
+      "run": 46741600404,
+      "size_in_bytes": 3959428,
+      "expires_at": "2027-03-01T20:47:17Z",
+      "expired": false,
+      "digest": "sha256:53255e0c77c909e3276cd902786a706d705d228473cdd3da93c8aad7e4823f97"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S1-D1-seed22",
+      "id": 15540345818,
+      "run": 46741600404,
+      "size_in_bytes": 3958071,
+      "expires_at": "2027-03-01T20:47:17Z",
+      "expired": false,
+      "digest": "sha256:0d597b305e5412a93c6ba827c4d5d30aca3f965caecf91feae32b24970a05147"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S1-D2-seed22",
+      "id": 15540277454,
+      "run": 46741600404,
+      "size_in_bytes": 3957590,
+      "expires_at": "2027-03-01T20:47:17Z",
+      "expired": false,
+      "digest": "sha256:0324a456dba1cd385f49c9ee05600ef687539fb9649194dd99e37ff97747eed8"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-density-full-S1-D1-seed33",
+      "id": 15537319065,
+      "run": 46741600404,
+      "size_in_bytes": 3959836,
+      "expires_at": "2027-03-01T20:47:17Z",
+      "expired": false,
+      "digest": "sha256:03bfa4e2554feab21f4d7ccf691d163b97d6111edc9efca03587f45838cc729e"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-s4-full-S4-seed22",
+      "id": 15532981115,
+      "run": 46706937187,
+      "size_in_bytes": 52795573,
+      "expires_at": "2027-03-01T17:45:52Z",
+      "expired": false,
+      "digest": "sha256:083cd900707103271f2201d3109eb2c2f356a28877870c6e47d2aedeb42d3538"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-s4-full-S4-seed11",
+      "id": 15530290289,
+      "run": 46706937187,
+      "size_in_bytes": 52796116,
+      "expires_at": "2027-03-01T17:45:52Z",
+      "expired": false,
+      "digest": "sha256:30e1ced1284d25b4d8af943c0fd8f55c93e24b99bd7f695a467840d75d2be315"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-s4-full-S4-seed33",
+      "id": 15528640946,
+      "run": 46706937187,
+      "size_in_bytes": 52795938,
+      "expires_at": "2027-03-01T17:45:52Z",
+      "expired": false,
+      "digest": "sha256:84becab0fad58c84a0200f23093aae2ac3c56721e3d989299b21187d857d5dcc"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-s3-full-S3-seed11",
+      "id": 15523145394,
+      "run": 46698081398,
+      "size_in_bytes": 35240599,
+      "expires_at": "2027-03-01T17:00:48Z",
+      "expired": false,
+      "digest": "sha256:c8a3f7de32901808fd2b68714da2f2116e414a7b6378ac8e0f156eee358c2456"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-s3-full-S3-seed22",
+      "id": 15522441120,
+      "run": 46698081398,
+      "size_in_bytes": 35236890,
+      "expires_at": "2027-03-01T17:00:48Z",
+      "expired": false,
+      "digest": "sha256:730572f6c96a4eb1d018621c7d7a047edd45ca13798f5fb6be680a59e7ce6727"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-s3-full-S3-seed33",
+      "id": 15519957435,
+      "run": 46698081398,
+      "size_in_bytes": 35232512,
+      "expires_at": "2027-03-01T17:00:48Z",
+      "expired": false,
+      "digest": "sha256:3bac6c3081fd6f75550b939ed65022df1d39fa816282eb61897a9dd0d761d7ac"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-s2-full-S2-seed22",
+      "id": 15451676032,
+      "run": 46566850994,
+      "size_in_bytes": 15738588,
+      "expires_at": "2027-03-01T03:12:51Z",
+      "expired": false,
+      "digest": "sha256:35c57d5668e87f302f5b5cfd9e52dbd85f50f31be3a9798b59b60f306da8ac5d"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-s2-full-S2-seed33",
+      "id": 15450740263,
+      "run": 46566850994,
+      "size_in_bytes": 15741702,
+      "expires_at": "2027-03-01T03:12:51Z",
+      "expired": false,
+      "digest": "sha256:3649b5cac8a4c0e1ce3eecc5f911cc93aa9fcf4a7ad53fab733fa0159775b05a"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-s2-full-S2-seed11",
+      "id": 15449463434,
+      "run": 46566850994,
+      "size_in_bytes": 15743095,
+      "expires_at": "2027-03-01T03:12:51Z",
+      "expired": false,
+      "digest": "sha256:31826d77b672dc826f2f45f11125404a37f13f68d85861f81e66693f41aa518d"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-tail-S1-seed22",
+      "id": 15447960998,
+      "run": 46562684649,
+      "size_in_bytes": 3957306,
+      "expires_at": "2027-03-01T02:39:08Z",
+      "expired": false,
+      "digest": "sha256:3b2c82c0a0ca0cfa179a692f5638c9b4c060907fa5a3d103d0a92dc82ac7dde5"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-tail-S0-seed11",
+      "id": 15447865923,
+      "run": 46562684649,
+      "size_in_bytes": 64592,
+      "expires_at": "2027-03-01T02:39:08Z",
+      "expired": false,
+      "digest": "sha256:8ff1ea17498bb2012a04c488e541c7f1b3a1df99b79293ae6b616274353c2e1b"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-tail-S1-seed33",
+      "id": 15447667013,
+      "run": 46562684649,
+      "size_in_bytes": 3960354,
+      "expires_at": "2027-03-01T02:39:08Z",
+      "expired": false,
+      "digest": "sha256:b89748106133cbff1df2738598ce2588070bd5f9e64078b28bb1b577f9d86fbc"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-tail-S0-seed22",
+      "id": 15447366649,
+      "run": 46562684649,
+      "size_in_bytes": 64500,
+      "expires_at": "2027-03-01T02:39:08Z",
+      "expired": false,
+      "digest": "sha256:61450bc90fa895d3c026099cd2403c5c9da35d0fd1344cfe743a1a376699d81e"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-tail-S1-seed11",
+      "id": 15446978486,
+      "run": 46562684649,
+      "size_in_bytes": 3960983,
+      "expires_at": "2027-03-01T02:39:08Z",
+      "expired": false,
+      "digest": "sha256:e167573a8750443603cd23cac3423c76f62d1df82987a8850d3cf9b124b6f888"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-tail-S0-seed33",
+      "id": 15446663069,
+      "run": 46562684649,
+      "size_in_bytes": 64600,
+      "expires_at": "2027-03-01T02:39:08Z",
+      "expired": false,
+      "digest": "sha256:2715802d4cc063d2ce42310e50eb123172d09d60d6cd461b2141e4bf45082372"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-full-S1-seed22",
+      "id": 15426141696,
+      "run": 46513382306,
+      "size_in_bytes": 3957867,
+      "expires_at": "2027-02-28T21:07:37Z",
+      "expired": false,
+      "digest": "sha256:66015b6cb78d1db0089606dc8bb924cb6815fdfdde8b06c7ba2d4979097be68a"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-full-S0-seed11",
+      "id": 15425856533,
+      "run": 46513382306,
+      "size_in_bytes": 64618,
+      "expires_at": "2027-02-28T21:07:37Z",
+      "expired": false,
+      "digest": "sha256:d6d2cab1041a04e63d36b03f119e8809367859ca8e37db8b6da1fda08e1303e8"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-full-S1-seed11",
+      "id": 15425571351,
+      "run": 46513382306,
+      "size_in_bytes": 3959551,
+      "expires_at": "2027-02-28T21:07:37Z",
+      "expired": false,
+      "digest": "sha256:8462c09bc9aa3ef7d55a133fe2f03c93045bdc029538341c66c4ae76de3c5320"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-full-S1-seed33",
+      "id": 15424759620,
+      "run": 46513382306,
+      "size_in_bytes": 3958999,
+      "expires_at": "2027-02-28T21:07:37Z",
+      "expired": false,
+      "digest": "sha256:4694cf53c9c52dabc91d0cc53e167087a8269ebe7d2595ebdbaa5f9ebafb0ab3"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-full-S0-seed33",
+      "id": 15424582940,
+      "run": 46513382306,
+      "size_in_bytes": 64574,
+      "expires_at": "2027-02-28T21:07:37Z",
+      "expired": false,
+      "digest": "sha256:da2790481f578c191d714004a1954d34b3517ae64aaa0cd971bdfa41a5a83a3a"
+    },
+    {
+      "kind": "fit",
+      "name": "awi-full-S0-seed22",
+      "id": 15424007823,
+      "run": 46513382306,
+      "size_in_bytes": 64518,
+      "expires_at": "2027-02-28T21:07:37Z",
+      "expired": false,
+      "digest": "sha256:80894292af9385e8fa436ca62c1e82ec29f762e37ed6424aef701d1844ba6a90"
+    },
+    {
+      "kind": "evaluation",
+      "name": "fig7-learning-rate",
+      "id": 15963048291,
+      "run": 47592174749,
+      "size_in_bytes": 461397,
+      "expires_at": "2027-03-06T01:15:56Z",
+      "expired": false,
+      "digest": "sha256:99d9a843ca77766409efef240b2efe2ce8edfc87205144bb71d013e918d4ce93"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-lr-evaluation",
+      "id": 15961114116,
+      "run": 47587663963,
+      "size_in_bytes": 16436,
+      "expires_at": "2027-03-06T00:25:24Z",
+      "expired": false,
+      "digest": "sha256:1a206914791f2c9dc276bc360908ea21e6904b864e62a9b6de9205c69fbf4915"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-duration",
+      "id": 15954802542,
+      "run": 47571633399,
+      "size_in_bytes": 8295,
+      "expires_at": "2027-03-05T21:31:09Z",
+      "expired": false,
+      "digest": "sha256:0b5c29d373a854c0fa3394c8c1a4c6b7955ea9d8e26345de2da8a73748b30f6d"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-duration-BCC-CSM2-MR",
+      "id": 15954299135,
+      "run": 47571641786,
+      "size_in_bytes": 11022,
+      "expires_at": "2027-03-05T21:31:15Z",
+      "expired": false,
+      "digest": "sha256:66e898a3c7d9edee6294219502be2978f98c4148aa63c1f90575a18063380be9"
+    },
+    {
+      "kind": "evaluation",
+      "name": "training-convergence-audit",
+      "id": 15953627173,
+      "run": 47570542335,
+      "size_in_bytes": 1816090,
+      "expires_at": "2027-03-05T21:19:50Z",
+      "expired": false,
+      "digest": "sha256:30f937c0a4fd33947dfc77d921ce40a51a635579f93b090d80ca59fefe30695d"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-duration-CAMS-CSM1-0",
+      "id": 15953529771,
+      "run": 47571641786,
+      "size_in_bytes": 10988,
+      "expires_at": "2027-03-05T21:31:15Z",
+      "expired": false,
+      "digest": "sha256:15cabd3088874ee905c12e43dd3b12f9dc00df67c2af291b699bed93e4ba0008"
+    },
+    {
+      "kind": "evaluation",
+      "name": "manuscript-figures-v05",
+      "id": 15948815870,
+      "run": 47557269732,
+      "size_in_bytes": 1328000,
+      "expires_at": "2027-03-05T19:02:47Z",
+      "expired": false,
+      "digest": "sha256:ad4fcb6707ed6fc4776ed4b32e4fe77af390caffa88523f7aa34b50faedca393"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-shift-CAMS-CSM1-0",
+      "id": 15947339194,
+      "run": 47555051658,
+      "size_in_bytes": 94133,
+      "expires_at": "2027-03-05T18:40:00Z",
+      "expired": false,
+      "digest": "sha256:b82d79fa1554e110af3b7bf92d4d5eaeadab4295eba5244e26bb11fdd7b8d4ef"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-shift",
+      "id": 15947287746,
+      "run": 47555043435,
+      "size_in_bytes": 92378,
+      "expires_at": "2027-03-05T18:39:55Z",
+      "expired": false,
+      "digest": "sha256:8972956cbff857d8c4e2eb476aabf1e6bb103f0a5a168c8288e1977029af5253"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-shift-BCC-CSM2-MR",
+      "id": 15947113165,
+      "run": 47555051658,
+      "size_in_bytes": 94017,
+      "expires_at": "2027-03-05T18:40:00Z",
+      "expired": false,
+      "digest": "sha256:e94473364d5c3edc8b67f259b8e0313dc42ea3e69b9ff3e0429931fe976392ff"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-reference",
+      "id": 15924507189,
+      "run": 47498492286,
+      "size_in_bytes": 76346,
+      "expires_at": "2027-03-05T08:19:27Z",
+      "expired": false,
+      "digest": "sha256:bd646f976d29dc857c1e1813ad2085522e7114bd2720507b49b5d83adb6a95f8"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-reference-BCC-CSM2-MR",
+      "id": 15923604152,
+      "run": 47498427602,
+      "size_in_bytes": 78249,
+      "expires_at": "2027-03-05T08:18:41Z",
+      "expired": false,
+      "digest": "sha256:ada886fff9bdfd307d2ee6cf70ac4187bb8ac621d419b274fa642719614200ef"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-reference-CAMS-CSM1-0",
+      "id": 15923334240,
+      "run": 47498427602,
+      "size_in_bytes": 78367,
+      "expires_at": "2027-03-05T08:18:41Z",
+      "expired": false,
+      "digest": "sha256:2934d1bb5f6a5f700e179871abf8b7495ca2963152de639eedcdccab91af5ed3"
+    },
+    {
+      "kind": "evaluation",
+      "name": "core-robustness-report",
+      "id": 15921244899,
+      "run": 47494015215,
+      "size_in_bytes": 210029,
+      "expires_at": "2027-03-05T07:25:54Z",
+      "expired": false,
+      "digest": "sha256:2d17197003d8dea8ba1e787ab457f6875f4085f5713467057fd2f84c7d982b32"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-robustness-CAMS-CSM1-0",
+      "id": 15920027580,
+      "run": 47489651559,
+      "size_in_bytes": 43675,
+      "expires_at": "2027-03-05T06:34:43Z",
+      "expired": false,
+      "digest": "sha256:b8c88dd492397280ee651225cb8d0828d4fafe570edcb568e37f2f62404ca2c4"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-robustness",
+      "id": 15919948103,
+      "run": 47489644323,
+      "size_in_bytes": 50715,
+      "expires_at": "2027-03-05T06:34:38Z",
+      "expired": false,
+      "digest": "sha256:f58425d84bd3b638735c9e8d2b53452a5a1cfa8a131a4a58e6082b163d84cc85"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-robustness-BCC-CSM2-MR",
+      "id": 15919509957,
+      "run": 47489651559,
+      "size_in_bytes": 43710,
+      "expires_at": "2027-03-05T06:34:43Z",
+      "expired": false,
+      "digest": "sha256:1d469bfbf325bdce0c6626f52b1b12158a20029b774a1f6757fb285a70bf04b2"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-bootstrap-CAMS-CSM1-0",
+      "id": 15911928521,
+      "run": 47469758242,
+      "size_in_bytes": 38776,
+      "expires_at": "2027-03-05T02:49:15Z",
+      "expired": false,
+      "digest": "sha256:bb6e65ee3cb8f64f4eac3cf5a8e2be4b7d9612b8ad3d4aa5202fe5442c866123"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-bootstrap",
+      "id": 15911853483,
+      "run": 47469787693,
+      "size_in_bytes": 47848,
+      "expires_at": "2027-03-05T02:49:35Z",
+      "expired": false,
+      "digest": "sha256:195a1214c18f60c9dc0a71921beaa699e60aa5af336f51e71f30b34c99c40d43"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-bootstrap-BCC-CSM2-MR",
+      "id": 15911703974,
+      "run": 47469758242,
+      "size_in_bytes": 38953,
+      "expires_at": "2027-03-05T02:49:15Z",
+      "expired": false,
+      "digest": "sha256:4411573e6e1b31bd4d3bebd1c764b317103f15ce4c39e24efe457197a1f89817"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-s2-summer-events",
+      "id": 15910582805,
+      "run": 47464621317,
+      "size_in_bytes": 26075,
+      "expires_at": "2027-03-05T01:57:54Z",
+      "expired": false,
+      "digest": "sha256:009e98d766a5f0bda655273c2406d4f90d6c837d911b4440692de8e770bd937d"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-summer-BCC-CSM2-MR",
+      "id": 15903853577,
+      "run": 47436858961,
+      "size_in_bytes": 35026,
+      "expires_at": "2027-03-04T22:18:06Z",
+      "expired": false,
+      "digest": "sha256:0ea46c9cd34fb4c9875de1ae23b8daafda83b4102d064c101015d3739394faf2"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-summer-CAMS-CSM1-0",
+      "id": 15903029568,
+      "run": 47436858961,
+      "size_in_bytes": 34876,
+      "expires_at": "2027-03-04T22:18:06Z",
+      "expired": false,
+      "digest": "sha256:28db80f3b6a7f13d63486fba6df5bd1190193bba6422f8c70476775e3684745b"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-ssp-BCC-CSM2-MR",
+      "id": 15895243606,
+      "run": 47435135093,
+      "size_in_bytes": 20761,
+      "expires_at": "2027-03-04T22:07:16Z",
+      "expired": false,
+      "digest": "sha256:49de611a34f7d4618018492e369791d183dd81886f981253e1b2c2e4f0c04572"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-gcm-ssp-CAMS-CSM1-0",
+      "id": 15893837043,
+      "run": 47435135093,
+      "size_in_bytes": 20707,
+      "expires_at": "2027-03-04T22:07:16Z",
+      "expired": false,
+      "digest": "sha256:2b20c54c8f8e6d4fc3f1f04ec9fe1c7d544c66bbe6de96af6e623b85927ceff4"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-s2-density-fixed-ssp",
+      "id": 15893747190,
+      "run": 47435170596,
+      "size_in_bytes": 8426,
+      "expires_at": "2027-03-04T22:07:29Z",
+      "expired": false,
+      "digest": "sha256:e8516da94350490153789f8e79ff3057089bf3dbdaaae532ee47308ed27226e0"
+    },
+    {
+      "kind": "data",
+      "name": "cross-gcm-density-BCC-CSM2-MR",
+      "id": 15761632026,
+      "run": 47164374779,
+      "size_in_bytes": 23675002,
+      "expires_at": "2027-03-03T17:36:46Z",
+      "expired": false,
+      "digest": "sha256:c1950421f7826a7f172ef9a01d3fbaf23b56fbcdb4704637ee5da9cb86ab92c1"
+    },
+    {
+      "kind": "data",
+      "name": "cross-gcm-density-CAMS-CSM1-0",
+      "id": 15758682519,
+      "run": 47164374779,
+      "size_in_bytes": 21597339,
+      "expires_at": "2027-03-03T17:36:46Z",
+      "expired": false,
+      "digest": "sha256:8b0284cb237d53a13ab074f4ff0a85360adbe63f7bdae774fd9fdd1fa6db226c"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-summer-events",
+      "id": 15754290744,
+      "run": 47159954810,
+      "size_in_bytes": 45665,
+      "expires_at": "2027-03-03T17:13:47Z",
+      "expired": false,
+      "digest": "sha256:a0fe4ccd97b1ee43d20c98c433d73621d8129ef443303c01407ad27a22adaff6"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-conditional",
+      "id": 15753101589,
+      "run": 47156580608,
+      "size_in_bytes": 42908,
+      "expires_at": "2027-03-03T16:56:31Z",
+      "expired": false,
+      "digest": "sha256:a365e360ee72eb9c9ceb0634971b27156cf7b7e0adc253c981266899889a3024"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-mechanistic",
+      "id": 15751490904,
+      "run": 47153935445,
+      "size_in_bytes": 28819,
+      "expires_at": "2027-03-03T16:43:17Z",
+      "expired": false,
+      "digest": "sha256:232adee85ce8c0f7188a6439c004e00b117e6b43efe49df8a5c4f4641af750d2"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-s4-d2-ssp",
+      "id": 15745132348,
+      "run": 47141363449,
+      "size_in_bytes": 5090,
+      "expires_at": "2027-03-03T15:40:25Z",
+      "expired": false,
+      "digest": "sha256:884466d6dbdf4c8824030655f55a94e2bb49e2d54b7f298746bff6cd06ab8191"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-density-fixed-ssp",
+      "id": 15686481810,
+      "run": 47037208496,
+      "size_in_bytes": 14891,
+      "expires_at": "2027-03-03T04:42:24Z",
+      "expired": false,
+      "digest": "sha256:854c39097be7b34e9d410bc78cf3ff8da791da8bea398d9bacbfc23ffdae8803"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-density-partial-ssp",
+      "id": 15654922341,
+      "run": 46961693890,
+      "size_in_bytes": 11670,
+      "expires_at": "2027-03-02T20:17:42Z",
+      "expired": false,
+      "digest": "sha256:645208d3ec525e9670428df074affeaa45afc2ce2cbc90a60dc4e86967a9cc98"
+    },
+    {
+      "kind": "data",
+      "name": "awi-d1-d2-nested-historical",
+      "id": 15535809320,
+      "run": 46730268545,
+      "size_in_bytes": 26152747,
+      "expires_at": "2027-03-01T19:47:14Z",
+      "expired": false,
+      "digest": "sha256:1de4fe96112df8b1938d26a09aeb66a7feffda1ec70dc972d7d96138a35a9419"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-frozen-s4-ssp-scaling",
+      "id": 15532498110,
+      "run": 46730156706,
+      "size_in_bytes": 4603,
+      "expires_at": "2027-03-01T19:46:39Z",
+      "expired": false,
+      "digest": "sha256:3cc061cbfa45a8c49e85cd4bcd6ffa31813a3a5d2ad9a12ba7bed6317c9db879"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-frozen-s3-ssp-scaling",
+      "id": 15521368358,
+      "run": 46713111042,
+      "size_in_bytes": 4559,
+      "expires_at": "2027-03-01T18:18:06Z",
+      "expired": false,
+      "digest": "sha256:7e47f2ef2eeeb78416971fcdb6c6c416eb29e46701b889f6865c11ed7aa9005b"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-frozen-s2-ssp-scaling",
+      "id": 15515265749,
+      "run": 46698122200,
+      "size_in_bytes": 4574,
+      "expires_at": "2027-03-01T17:01:00Z",
+      "expired": false,
+      "digest": "sha256:76f26e9b26162d86777b1c9938bb09cb30b6bdb9732b82e0901557e1a7a6b114"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-frozen-tail-ssp-scaling",
+      "id": 15448733135,
+      "run": 46566879127,
+      "size_in_bytes": 7521,
+      "expires_at": "2027-03-01T03:13:04Z",
+      "expired": false,
+      "digest": "sha256:babf570b4ac90a26c9b0fa557f50da0fa1a66ba254926a9aff1363997c5faa38"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-frozen-ssp-scaling",
+      "id": 15444936067,
+      "run": 46557641794,
+      "size_in_bytes": 7524,
+      "expires_at": "2027-03-01T01:59:35Z",
+      "expired": false,
+      "digest": "sha256:02a0894f0a92e589ce0012030bda702fa1669f8e89c620d012a6a8f641d04369"
+    },
+    {
+      "kind": "data",
+      "name": "awi-frozen-historical-cohort",
+      "id": 15443299654,
+      "run": 46557086795,
+      "size_in_bytes": 5084370,
+      "expires_at": "2027-03-01T01:55:10Z",
+      "expired": false,
+      "digest": "sha256:627fa549a888f147f8f3cc3f0482acf4c1457f058fedf0eb62765bc0447f4830"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-awi-extra-S1-D2-seed44",
+      "id": 16007660522,
+      "run": 47694074040,
+      "size_in_bytes": 3957021,
+      "expires_at": "2027-03-06T19:52:16Z",
+      "expired": false,
+      "digest": "sha256:96cb401d05e7e0ad11886123503a0b5547cd03253472013624b3548dc70afa28"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-awi-extra-S2-D2-seed55",
+      "id": 16007263917,
+      "run": 47694074040,
+      "size_in_bytes": 15732967,
+      "expires_at": "2027-03-06T19:52:16Z",
+      "expired": false,
+      "digest": "sha256:d17e40406c7a9f7ad03fe2b8d5496eaae051085dd3696531e1861c1d1c489d47"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-awi-extra-S1-D2-seed55",
+      "id": 16007261785,
+      "run": 47694074040,
+      "size_in_bytes": 3958048,
+      "expires_at": "2027-03-06T19:52:16Z",
+      "expired": false,
+      "digest": "sha256:28eab180e460fece871a7d16a9432dae127a81c109372f043a1c804bdd89c575"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-awi-extra-S2-D2-seed44",
+      "id": 16006794188,
+      "run": 47694074040,
+      "size_in_bytes": 15739408,
+      "expires_at": "2027-03-06T19:52:16Z",
+      "expired": false,
+      "digest": "sha256:4d92cfed99e8ea709e31dd0e50ecf2b28a17a674a709b6725d5312b4d3533b53"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cross-extra-CAMS-CSM1-0-S2-D2-seed55",
+      "id": 16008911469,
+      "run": 47694078737,
+      "size_in_bytes": 15727654,
+      "expires_at": "2027-03-06T19:52:19Z",
+      "expired": false,
+      "digest": "sha256:cd2bd11c1414a17114c210e26c2e9bb7c576f92ba52c8cea623d6a5532ec94fd"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cross-extra-BCC-CSM2-MR-S1-D2-seed55",
+      "id": 16008176211,
+      "run": 47694078737,
+      "size_in_bytes": 3950443,
+      "expires_at": "2027-03-06T19:52:19Z",
+      "expired": false,
+      "digest": "sha256:831a1c669eb082310df01bbc9c31f7b3e0ee9c9c7219a0ad69493d88cd2c8b11"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cross-extra-BCC-CSM2-MR-S2-D2-seed55",
+      "id": 16007857954,
+      "run": 47694078737,
+      "size_in_bytes": 15723031,
+      "expires_at": "2027-03-06T19:52:19Z",
+      "expired": false,
+      "digest": "sha256:13099402e45ea33bc8b1b7067336ac71138f2fc82db2da18b3b9d34638c0ad69"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cross-extra-BCC-CSM2-MR-S2-D2-seed44",
+      "id": 16007741546,
+      "run": 47694078737,
+      "size_in_bytes": 15724019,
+      "expires_at": "2027-03-06T19:52:19Z",
+      "expired": false,
+      "digest": "sha256:8b72f417d8792fa38d25695d2d0c56c96ca86e1f4910a2fde5768b3ad0f0de9f"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cross-extra-CAMS-CSM1-0-S2-D2-seed44",
+      "id": 16007519182,
+      "run": 47694078737,
+      "size_in_bytes": 15730654,
+      "expires_at": "2027-03-06T19:52:19Z",
+      "expired": false,
+      "digest": "sha256:9f2679f6941044f92967d2036c7eaebcac26dd52559246b12e4d4252c9465ae8"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cross-extra-BCC-CSM2-MR-S1-D2-seed44",
+      "id": 16007508104,
+      "run": 47694078737,
+      "size_in_bytes": 3950412,
+      "expires_at": "2027-03-06T19:52:19Z",
+      "expired": false,
+      "digest": "sha256:50c21570377abfd4b37ebfc7dec82759aa495568264ac72e549636561dd33b21"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cross-extra-CAMS-CSM1-0-S1-D2-seed44",
+      "id": 16007346684,
+      "run": 47694078737,
+      "size_in_bytes": 3950180,
+      "expires_at": "2027-03-06T19:52:19Z",
+      "expired": false,
+      "digest": "sha256:8dab830721e25a8eb26c0f53801da4bbed64ee65c58bf1b7b279a1ceb0d5119d"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cross-extra-CAMS-CSM1-0-S1-D2-seed55",
+      "id": 16007166983,
+      "run": 47694078737,
+      "size_in_bytes": 3950599,
+      "expires_at": "2027-03-06T19:52:19Z",
+      "expired": false,
+      "digest": "sha256:67b1e42ca70e62b8bb29f4348c43a918d28ba6c2dcbb6ecdb7bc3f5627c155c5"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-BCC-CSM2-MR-S2-D2-seed22",
+      "id": 16029560115,
+      "run": 47741880014,
+      "size_in_bytes": 15720498,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:301e91394860e00047be704e0c0a01ea3249a7f750769baff56528e1a3f52011"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-CAMS-CSM1-0-S2-D2-seed11",
+      "id": 16029406035,
+      "run": 47741880014,
+      "size_in_bytes": 15729287,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:1423999731fac71e5ef49f8f7eb26f761073f0eb29090f7a811f331c2f4a2896"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-CAMS-CSM1-0-S2-D2-seed11",
+      "id": 16029153167,
+      "run": 47741880014,
+      "size_in_bytes": 15717531,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:9a55cdcc51522d6cab3ed4815347969750680752ec4a79f48165cc85a4cfa95a"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-CAMS-CSM1-0-S2-D2-seed33",
+      "id": 16029010287,
+      "run": 47741880014,
+      "size_in_bytes": 15707802,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:23f148b9984b5a5396ad1eb1a53f826176370ce980e8d529a79cb9e50f53c54b"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-BCC-CSM2-MR-S2-D2-seed22",
+      "id": 16028975092,
+      "run": 47741880014,
+      "size_in_bytes": 15709430,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:50b992ffdc509605a26e4e117617482f60953b4805d33082cda5bcf3040ad137"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-BCC-CSM2-MR-S2-D2-seed11",
+      "id": 16028866787,
+      "run": 47741880014,
+      "size_in_bytes": 15698417,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:566e10873a3bf8e48c4457a8df34b82b22387fbe055f548401ae627680993412"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-CAMS-CSM1-0-S2-D2-seed22",
+      "id": 16028858993,
+      "run": 47741880014,
+      "size_in_bytes": 15710106,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:a0ee2470ce71247d2d8dfb4857a445248912eaa1f226505658a53147b5130ca6"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-BCC-CSM2-MR-S2-D2-seed33",
+      "id": 16028790079,
+      "run": 47741880014,
+      "size_in_bytes": 15722587,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:aee88dc4f76d17f8e76c70ad59817d48f9a2b55cb5e0fc7495283847c4e426b5"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-CAMS-CSM1-0-S1-D2-seed22",
+      "id": 16028735276,
+      "run": 47741880014,
+      "size_in_bytes": 3951158,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:a143b090f2d505ad7636eea5ff02621c2583f6e23558cadb1d03a561cbb7fec4"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-CAMS-CSM1-0-S2-D2-seed33",
+      "id": 16028686625,
+      "run": 47741880014,
+      "size_in_bytes": 15730754,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:bfbd6be44e42ab1d9ade7138cba9d5165a3243f171c84859a15ce62b2e083171"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-BCC-CSM2-MR-S2-D2-seed11",
+      "id": 16028594214,
+      "run": 47741880014,
+      "size_in_bytes": 15725428,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:ad320e2e599dd17663b89c0dc0468c138e53ae7ccb7ae29b7088c8719fc26af9"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-CAMS-CSM1-0-S2-D2-seed22",
+      "id": 16028426054,
+      "run": 47741880014,
+      "size_in_bytes": 15728145,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:7e444e33a4e0fb09e18c6999c8ba039f061ca4d80efcbde1ec77494def190b4d"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-BCC-CSM2-MR-S2-D2-seed33",
+      "id": 16028332903,
+      "run": 47741880014,
+      "size_in_bytes": 15744511,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:6c4e1ed76a68b4b8522e4bf52a7f3dd0a67e0131cc3b8fdf0f9ae7924f181ce7"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-CAMS-CSM1-0-S2-D2-seed22",
+      "id": 16028264128,
+      "run": 47741880014,
+      "size_in_bytes": 15744232,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:bae15dd71ca66c96d649e93d1ef792090a328e887370a6d948b1916c0b2a6b01"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-BCC-CSM2-MR-S2-D2-seed33",
+      "id": 16028239580,
+      "run": 47741880014,
+      "size_in_bytes": 15701616,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:9463752f271b128cc91dd5afd70f24e8b8671da0b0e861d9c3035d451494b350"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-CAMS-CSM1-0-S1-D2-seed33",
+      "id": 16028152002,
+      "run": 47741880014,
+      "size_in_bytes": 3952092,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:cfd531d0fd01c5f44505a02096c7dab4e4fd5082d75d10d6db275e4dff6c969b"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-CAMS-CSM1-0-S1-D2-seed22",
+      "id": 16028029140,
+      "run": 47741880014,
+      "size_in_bytes": 3952223,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:52d53c3cd7535f3823187fc4a75c36627709bb1d35f7890b78ab449ecc3092c1"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-CAMS-CSM1-0-S1-D2-seed11",
+      "id": 16028027478,
+      "run": 47741880014,
+      "size_in_bytes": 3950645,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:7ca673695ddf6bc42df91dfedf3e501df28aea67f42c1b33c17e0c09b96095d3"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-BCC-CSM2-MR-S1-D2-seed22",
+      "id": 16028005539,
+      "run": 47741880014,
+      "size_in_bytes": 3950242,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:3dccb4a07e91475441cbea013d41f30e530310eb3a2745365ef5feb53db9d480"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-CAMS-CSM1-0-S2-D2-seed33",
+      "id": 16027959982,
+      "run": 47741880014,
+      "size_in_bytes": 15708809,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:ca429185380e87f4f3c137e0326423d2fa64eb14c649432a66bfda8abb67ff10"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-BCC-CSM2-MR-S2-D2-seed22",
+      "id": 16027946852,
+      "run": 47741880014,
+      "size_in_bytes": 15702056,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:b8bfb01d93e016a295fedb833fa2b96b052f1364fed0593f9f42451643d9f9ae"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-BCC-CSM2-MR-S1-D2-seed33",
+      "id": 16027925930,
+      "run": 47741880014,
+      "size_in_bytes": 3952956,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:aab1a65e6e397a0a974ed26dd08765741d0a2c443018b57ef2253b20b5b951cc"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-CAMS-CSM1-0-S1-D2-seed22",
+      "id": 16027765210,
+      "run": 47741880014,
+      "size_in_bytes": 3948498,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:a1bc8e2a2cbb05a5196a34fedb186794962d40d2bf0b114be2700d94f9079dfe"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-CAMS-CSM1-0-S2-D2-seed11",
+      "id": 16027659849,
+      "run": 47741880014,
+      "size_in_bytes": 15706481,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:6b7f4a665c761c05d4053f1de896b5e795342110ce50d60e65d4ce90171f93fa"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-BCC-CSM2-MR-S2-D2-seed11",
+      "id": 16027532138,
+      "run": 47741880014,
+      "size_in_bytes": 15743391,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:86e162f02bb2e4eef277603c33d9bc1ff136c05e5dcda1aef4ce299152c76eea"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-BCC-CSM2-MR-S1-D2-seed11",
+      "id": 16027471916,
+      "run": 47741880014,
+      "size_in_bytes": 3951503,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:9e8b41748eae686b3c6f21037bc1332bc4148ad44a07258ed78155f23352ca29"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-BCC-CSM2-MR-S1-D2-seed33",
+      "id": 16027431662,
+      "run": 47741880014,
+      "size_in_bytes": 3948940,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:7ce5ae90f56ca3ac8585c747c57d677f7785c6083117ee696e720410209895b7"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-CAMS-CSM1-0-S1-D2-seed33",
+      "id": 16027326291,
+      "run": 47741880014,
+      "size_in_bytes": 3949226,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:1feb99ea16c7cc2b9f55f3ecc3894acfe754b11c062b8f1dfc1cc9fe7d6733df"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-BCC-CSM2-MR-S1-D2-seed22",
+      "id": 16027277119,
+      "run": 47741880014,
+      "size_in_bytes": 3948041,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:3a1a396ddddf163b2ba127f227872da1ca83b64f88b9e8f63243e6d8d17c2cb6"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-low-BCC-CSM2-MR-S1-D2-seed11",
+      "id": 16027041296,
+      "run": 47741880014,
+      "size_in_bytes": 3949316,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:0d9e5ed4d332dc0277e78f8dd750082708eb862fed2abd3fc1ede93f238bdb3d"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-CAMS-CSM1-0-S1-D2-seed33",
+      "id": 16026859107,
+      "run": 47741880014,
+      "size_in_bytes": 3953433,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:013220f7d358ad674c41d753b5afa95a5f5c8dcf46611eda3e458ffe9e5745a2"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-CAMS-CSM1-0-S1-D2-seed11",
+      "id": 16026694721,
+      "run": 47741880014,
+      "size_in_bytes": 3954134,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:8fe3c9e782ac631726ff2cc495f0778eb5cb98e37d789140852094fe2ff60e4c"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-BCC-CSM2-MR-S1-D2-seed33",
+      "id": 16026464964,
+      "run": 47741880014,
+      "size_in_bytes": 3951388,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:fbe0a2c039d8853fc56b6dc41657dba919432ba8d0a7c2d2cbd9da881df187b4"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-cosine_wd-CAMS-CSM1-0-S1-D2-seed11",
+      "id": 16026407839,
+      "run": 47741880014,
+      "size_in_bytes": 3952557,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:3fffcc4d84978cfd986cb42c077c8ef0d41a9b2b0fd3b0ae38cd0c2d19d98f40"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-BCC-CSM2-MR-S1-D2-seed22",
+      "id": 16025864435,
+      "run": 47741880014,
+      "size_in_bytes": 3949998,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:783fcbcef0477eb27dbe665dd0e00e2d12a0159ff8f62117589c47202c51a768"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-tuning-high-BCC-CSM2-MR-S1-D2-seed11",
+      "id": 16025803851,
+      "run": 47741880014,
+      "size_in_bytes": 3951143,
+      "expires_at": "2027-03-07T03:21:58Z",
+      "expired": false,
+      "digest": "sha256:fd1f02b1ebab37c0955a96c92c7bab1417d70ba50c7ab3d90b99906a6b8447b7"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-long-S2-D2-seed11",
+      "id": 16091036566,
+      "run": 47857348254,
+      "size_in_bytes": 15734831,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:817d41af10988be8401b8e6c42ee24490e9a0c4a81d82a81384224fcbe72e7af"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-long-S2-D2-seed33",
+      "id": 16087053567,
+      "run": 47857348254,
+      "size_in_bytes": 15726443,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:87f98beb3a25cd6321e8d06ded5fd74af21ceca88cd6a80a5374f12bd2c7d591"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-long-S2-D2-seed22",
+      "id": 16082737615,
+      "run": 47857348254,
+      "size_in_bytes": 15736782,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:90b307801bef40ef3b46c9da37447d221a77ec468d03fd515bef3ce3b3921bdc"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-pseudo-S2-D2-seed11",
+      "id": 16081131609,
+      "run": 47857348254,
+      "size_in_bytes": 15740155,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:6beb4f4c498efc8e8b7d10a5257db732fe5e6b3dc48731dd60b8322dc79968a1"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-pseudo-S2-D2-seed22",
+      "id": 16081013609,
+      "run": 47857348254,
+      "size_in_bytes": 15740331,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:0a2f9f9640b8e62045aeab4e331f2177a7eb9a094f0fbaa808ef8c39ba6c6879"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-long-S1-D2-seed33",
+      "id": 16080129522,
+      "run": 47857348254,
+      "size_in_bytes": 3959621,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:ebbad25fdb4d5848b1a86c8ba372914edd6217b3c9e566cc3d438a16f4213d2d"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-long-S1-D2-seed22",
+      "id": 16079192867,
+      "run": 47857348254,
+      "size_in_bytes": 3957571,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:575125cd1bc8ebadfcba2950a90fbffad90e0336749c31b3343674564ce0e659"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-pseudo-S1-D2-seed11",
+      "id": 16079055310,
+      "run": 47857348254,
+      "size_in_bytes": 3960120,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:e5ed7a28099da16adbebecb54cf1a7b6048359458d13bdadc26d7ac4d943fdcc"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-pseudo-S1-D2-seed22",
+      "id": 16078720058,
+      "run": 47857348254,
+      "size_in_bytes": 3959011,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:4c0ad6bd10bfb7caa551514a7b3e5473f7a1ef6f59e2cd7bf80310314036f813"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-long-S1-D2-seed11",
+      "id": 16078418866,
+      "run": 47857348254,
+      "size_in_bytes": 3958016,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:25c094855833081a1cab25cd7e6e586b7f8d3aeeeb8f7153f89d5778f2ca4672"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-pseudo-S2-D2-seed33",
+      "id": 16077998080,
+      "run": 47857348254,
+      "size_in_bytes": 15737667,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:4e7c49c846032d917e14baa865d8fc5136c960d04faa3696a522e66122b2abce"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-exposure-pseudo-S1-D2-seed33",
+      "id": 16076987998,
+      "run": 47857348254,
+      "size_in_bytes": 3960267,
+      "expires_at": "2027-03-07T15:42:27Z",
+      "expired": false,
+      "digest": "sha256:94b9fa33e9754f2e74ec13498e6d4d07e0c528a83ad4e15adec8ed912f970766"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cnn-S2-D2-seed33",
+      "id": 16135792436,
+      "run": 47903316809,
+      "size_in_bytes": 15615028,
+      "expires_at": "2027-03-07T19:46:54Z",
+      "expired": false,
+      "digest": "sha256:9c48f758cd80339198d316f3e1223c96619ebfe7bf47d5059e1cf2d1c0e1582b"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cnn-S2-D2-seed11",
+      "id": 16123266165,
+      "run": 47903316809,
+      "size_in_bytes": 15621291,
+      "expires_at": "2027-03-07T19:46:54Z",
+      "expired": false,
+      "digest": "sha256:49a5093151bc8a0d970fa475755b9bdc35839ba4c1761dc17c712d3a1d3f5d08"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cnn-S2-D2-seed22",
+      "id": 16117763907,
+      "run": 47903316809,
+      "size_in_bytes": 15589805,
+      "expires_at": "2027-03-07T19:46:54Z",
+      "expired": false,
+      "digest": "sha256:ad09f36bdf3aac245e83f089c70267d1ba70784fef80dfe9b3e751b4447eecf4"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cnn-S1-D2-seed33",
+      "id": 16109445343,
+      "run": 47903316809,
+      "size_in_bytes": 3944818,
+      "expires_at": "2027-03-07T19:46:54Z",
+      "expired": false,
+      "digest": "sha256:5f7a311fc9c9498ca0f52816961d482fbfc67b4c6f67cccf0a40fd5ae38de01c"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cnn-S1-D2-seed11",
+      "id": 16101701469,
+      "run": 47903316809,
+      "size_in_bytes": 3944547,
+      "expires_at": "2027-03-07T19:46:54Z",
+      "expired": false,
+      "digest": "sha256:253fcc5d40b5c95f66e2a78104a2bedb52b2f7965aa2be4ef368bb69c8383d01"
+    },
+    {
+      "kind": "fit",
+      "name": "revision-cnn-S1-D2-seed22",
+      "id": 16100859946,
+      "run": 47903316809,
+      "size_in_bytes": 3945100,
+      "expires_at": "2027-03-07T19:46:54Z",
+      "expired": false,
+      "digest": "sha256:c1089c8fbf1a970574ba06d496eebbd9e6c896d7f5a76a0fb08f6cf28f17f14b"
+    },
+    {
+      "kind": "evaluation",
+      "name": "revision-t1-historical-selection",
+      "id": 16034311668,
+      "run": 47760732011,
+      "size_in_bytes": 3822,
+      "expires_at": "2027-03-07T06:02:44Z",
+      "expired": false,
+      "digest": "sha256:fa6c435c1e18a6410028a624573520a97cf1c4ea511f288bbea1c54c900423ee"
+    },
+    {
+      "kind": "evaluation",
+      "name": "revision-t1-future-BCC-CSM2-MR",
+      "id": 16037340705,
+      "run": 47767742380,
+      "size_in_bytes": 3402,
+      "expires_at": "2027-03-07T06:56:10Z",
+      "expired": false,
+      "digest": "sha256:c4c0bbf8c9c5142e5eba5db56cce1d5945d150d5099614f337c0ac91655155db"
+    },
+    {
+      "kind": "evaluation",
+      "name": "revision-t1-future-CAMS-CSM1-0",
+      "id": 16036981330,
+      "run": 47767742380,
+      "size_in_bytes": 3415,
+      "expires_at": "2027-03-07T06:56:10Z",
+      "expired": false,
+      "digest": "sha256:1bb68757bfd23c981f3c5deb70f2dce38d6106f6d37930be8e1babc08de055ad"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-exposure-results",
+      "id": 16092373755,
+      "run": 47891784652,
+      "size_in_bytes": 6140,
+      "expires_at": "2027-03-07T18:32:13Z",
+      "expired": false,
+      "digest": "sha256:5ce294bb97d760b6bd920e445873832529b208a71aa10aad8f48a5a82a85acdc"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-cnn-future-results",
+      "id": 16184264379,
+      "run": 48097358060,
+      "size_in_bytes": 3387,
+      "expires_at": "2027-03-08T15:44:59Z",
+      "expired": false,
+      "digest": "sha256:c103213782a812b080b45f0aa11266f874642487e4fb080a89006037a2a2b66d"
+    },
+    {
+      "kind": "evaluation",
+      "name": "revision-land-mask-audit",
+      "id": 16099030926,
+      "run": 47904839296,
+      "size_in_bytes": 4136,
+      "expires_at": "2027-03-07T19:53:39Z",
+      "expired": false,
+      "digest": "sha256:ceff3e99d373774b1825fbde59a9f3227847c5a31a27c311274b4a87033981f3"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-land-results",
+      "id": 16189135222,
+      "run": 48105611674,
+      "size_in_bytes": 9365,
+      "expires_at": "2027-03-08T16:24:52Z",
+      "expired": false,
+      "digest": "sha256:c4e82ebe7052d8e19d4c369d89524d4eea106d7495f987a414e6c61c0ab1a03d"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cams-land-results-CAMS-CSM1-0",
+      "id": 16185914698,
+      "run": 48105636692,
+      "size_in_bytes": 11936,
+      "expires_at": "2027-03-08T16:24:59Z",
+      "expired": false,
+      "digest": "sha256:17bc34aad1000896c08e3409d5d265f2d0ce3cb64a9b5b183548bbecb1781e73"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-common-summer-results",
+      "id": 16077192448,
+      "run": 47857256017,
+      "size_in_bytes": 29246,
+      "expires_at": "2027-03-07T15:42:00Z",
+      "expired": false,
+      "digest": "sha256:6da7c3dbb4a9a32ff7114c00b071a61d831e564fed055d1e88a68cfa38c04ab5"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-common-summer-results-BCC-CSM2-MR",
+      "id": 16038599190,
+      "run": 47774207840,
+      "size_in_bytes": 28272,
+      "expires_at": "2027-03-07T07:43:56Z",
+      "expired": false,
+      "digest": "sha256:a4989e4abbbc20932c674a7196a70455384f542fa7c70adb0ff31af9af9dbfdd"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-decadal-results-CAMS-CSM1-0",
+      "id": 16032197397,
+      "run": 47755945320,
+      "size_in_bytes": 29843,
+      "expires_at": "2027-03-07T05:23:39Z",
+      "expired": false,
+      "digest": "sha256:38614b0b3de9fa5cc3722709b9ac782bb7c134f4c328c3790293f1c1c9601eb9"
+    },
+    {
+      "kind": "evaluation",
+      "name": "awi-common-bootstrap-results",
+      "id": 16193367923,
+      "run": 48118908438,
+      "size_in_bytes": 4966,
+      "expires_at": "2027-03-08T17:29:35Z",
+      "expired": false,
+      "digest": "sha256:67c23adbb792d3d229b9eba99a31322e94c7fb2bf1cddf38ddd8fdd0fbabbefa"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-common-bootstrap-results-BCC-CSM2-MR",
+      "id": 16195206018,
+      "run": 48118932269,
+      "size_in_bytes": 4848,
+      "expires_at": "2027-03-08T17:29:43Z",
+      "expired": false,
+      "digest": "sha256:5313e5f7c49c852c07cc9cd8dbe47fb657d844c467ca37b7f7b7bbbbfebe2dc8"
+    },
+    {
+      "kind": "evaluation",
+      "name": "cross-common-bootstrap-results-CAMS-CSM1-0",
+      "id": 16194386743,
+      "run": 48118932269,
+      "size_in_bytes": 4825,
+      "expires_at": "2027-03-08T17:29:43Z",
+      "expired": false,
+      "digest": "sha256:3691d0e422a2449c066694ae3cef6295195bfad33a6641901a3c608b2ad493f7"
+    },
+    {
+      "kind": "evaluation",
+      "name": "revision-manuscript-figures",
+      "id": 16233429408,
+      "run": 48196429613,
+      "size_in_bytes": 311729,
+      "expires_at": "2027-03-09T00:29:13Z",
+      "expired": false,
+      "digest": "sha256:5ef27714074749ddca8e69998c4be4208ec189b823a0417fa3d0f4b417ff6e29"
+    }
+  ]
+}
