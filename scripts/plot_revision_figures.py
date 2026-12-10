@@ -38,8 +38,8 @@ for ax,scenario in zip(axes,("ssp245","ssp585")):
             ax.plot(x,vals.mean(),marker="_",markersize=16,mew=2,color=("#0072B2","#D55E00")[j],label=cfg if i==0 else None)
     ax.set_xticks(range(3),["CNN","Pseudo-D2","D2-long"]);ax.set_ylim(35,100);ax.set_title(scenario.upper());ax.set_ylabel("Historical P95 event recall (%)");ax.legend(frameon=False)
 save(fig,"fig2_protocol_controls")
-land=load("revision_t8_land_summary")["rows"]
-fig,axes=plt.subplots(1,2,figsize=(8,3.8),layout="constrained")
+land=sorted(load("submission_land_all_gcm_summary")["rows"],key=lambda r:(r["gcm"],r["scenario"]))
+fig,axes=plt.subplots(1,2,figsize=(10,3.8),layout="constrained")
 for ax,metric in zip(axes,("historical_P95_3","relative_P95_3")):
     for i,r in enumerate(land):
         for j,scope in enumerate(("all","land_ge50","land_fraction")):
