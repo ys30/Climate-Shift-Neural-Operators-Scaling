@@ -20,3 +20,5 @@ jobs:
           name: revision-manuscript-figures
           path: figures/revision/
           if-no-files-found: error
+
+# Regenerate with verified six-case land sensitivity.
