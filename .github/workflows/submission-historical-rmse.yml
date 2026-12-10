@@ -1,0 +1,30 @@
+name: PaperT historical RMSE crosscheck
+on:
+  push:
+    paths: ['.github/workflows/submission-historical-rmse.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-lr-evaluation
+          run-id: 47587663963
+          github-token: ${{ github.token }}
+          path: lr
+      - run: python scripts/audit_submission_historical_rmse.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: historical-rmse-crosscheck
+          path: historical_rmse_crosscheck.json
+          if-no-files-found: error
