@@ -1,0 +1,29 @@
+name: PaperT S02 protocol seed sensitivity
+on:
+  push:
+    paths: ['.github/workflows/submission-protocol-seeds.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-lr-evaluation
+          run-id: 47587663963
+          github-token: ${{ github.token }}
+          path: lr
+      - run: python scripts/audit_submission_protocol_seed_sensitivity.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: submission-protocol-seed-sensitivity
+          path: submission_protocol_seed_sensitivity.json
+          if-no-files-found: error
