@@ -1,0 +1,682 @@
+{
+  "source_runs": [
+    47857256017,
+    47774207840,
+    47755945320
+  ],
+  "threshold": "relative thresholds pooled across common eight summers; not year-specific",
+  "rows": [
+    {
+      "gcm": "AWI",
+      "scenario": "ssp245",
+      "year": 2020,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.13505509308331,
+        "recall_difference": -0.09216759025506407
+      },
+      "relative_P95_3": {
+        "fraction": 0.018622315533944216,
+        "recall_difference": -0.1079357186378855
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp245",
+      "year": 2030,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.05318690762738645,
+        "recall_difference": -0.07062186126088485
+      },
+      "relative_P95_3": {
+        "fraction": 0.00042229041858063535,
+        "recall_difference": -0.06707905651010967
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp245",
+      "year": 2040,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.1884134586573882,
+        "recall_difference": -0.0817023137573573
+      },
+      "relative_P95_3": {
+        "fraction": 0.01470762608755618,
+        "recall_difference": -0.08543123576937603
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp245",
+      "year": 2050,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.1865172841488109,
+        "recall_difference": -0.06169961021721504
+      },
+      "relative_P95_3": {
+        "fraction": 0.026114375232318292,
+        "recall_difference": -0.13407265490527429
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp245",
+      "year": 2060,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.29994811260958293,
+        "recall_difference": -0.09728987967856703
+      },
+      "relative_P95_3": {
+        "fraction": 0.04245456784513508,
+        "recall_difference": -0.09610222769584185
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp245",
+      "year": 2070,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.2616051258132577,
+        "recall_difference": -0.10378194870932131
+      },
+      "relative_P95_3": {
+        "fraction": 0.018794613571513543,
+        "recall_difference": -0.055833743364789815
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp245",
+      "year": 2080,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.2771054320119083,
+        "recall_difference": -0.1177210714414602
+      },
+      "relative_P95_3": {
+        "fraction": 0.02128940713173961,
+        "recall_difference": -0.09798532356407563
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp245",
+      "year": 2090,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.43548709921278933,
+        "recall_difference": -0.11057614198676294
+      },
+      "relative_P95_3": {
+        "fraction": 0.08499660595857643,
+        "recall_difference": -0.14455807888579103
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp585",
+      "year": 2020,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.105645182949199,
+        "recall_difference": -0.06878217398281991
+      },
+      "relative_P95_3": {
+        "fraction": 0.0020513004561946704,
+        "recall_difference": -0.2619839216191514
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp585",
+      "year": 2030,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.15192737005135118,
+        "recall_difference": -0.05523939264708797
+      },
+      "relative_P95_3": {
+        "fraction": 0.001807963147468668,
+        "recall_difference": -0.09900123169925042
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp585",
+      "year": 2040,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.1748461620634197,
+        "recall_difference": -0.11339669687836007
+      },
+      "relative_P95_3": {
+        "fraction": 0.0005754646078336113,
+        "recall_difference": -0.016564989183888025
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp585",
+      "year": 2050,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.2803552073188886,
+        "recall_difference": -0.11970729621748646
+      },
+      "relative_P95_3": {
+        "fraction": 0.000804259946379687,
+        "recall_difference": -0.13192867462817537
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp585",
+      "year": 2060,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.42303805692221325,
+        "recall_difference": -0.10878725835244656
+      },
+      "relative_P95_3": {
+        "fraction": 0.014750052779844206,
+        "recall_difference": -0.0897083750570059
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp585",
+      "year": 2070,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.5133867742374109,
+        "recall_difference": -0.08941671965251079
+      },
+      "relative_P95_3": {
+        "fraction": 0.028270793139253424,
+        "recall_difference": -0.08623397173700977
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp585",
+      "year": 2080,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.6441839289143552,
+        "recall_difference": -0.09014314974805113
+      },
+      "relative_P95_3": {
+        "fraction": 0.0672136028879661,
+        "recall_difference": -0.15138810754081633
+      }
+    },
+    {
+      "gcm": "AWI",
+      "scenario": "ssp585",
+      "year": 2090,
+      "run": 47857256017,
+      "historical_P95_3": {
+        "fraction": 0.6959654937288572,
+        "recall_difference": -0.07008519793975573
+      },
+      "relative_P95_3": {
+        "fraction": 0.16479941704221476,
+        "recall_difference": -0.14522040910544715
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp245",
+      "year": 2020,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.04973079816384646,
+        "recall_difference": -0.07297864400514971
+      },
+      "relative_P95_3": {
+        "fraction": 0.001317948529348081,
+        "recall_difference": 0.002787956769359906
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp245",
+      "year": 2030,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.13429449179203534,
+        "recall_difference": -0.12620978664457
+      },
+      "relative_P95_3": {
+        "fraction": 0.0018250168661950673,
+        "recall_difference": -0.029045859783037288
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp245",
+      "year": 2040,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.20794153156512732,
+        "recall_difference": -0.05535408232653751
+      },
+      "relative_P95_3": {
+        "fraction": 0.0354126067796438,
+        "recall_difference": -0.12683894911224985
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp245",
+      "year": 2050,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.14854254147005996,
+        "recall_difference": -0.08096887566630466
+      },
+      "relative_P95_3": {
+        "fraction": 0.010136837624080118,
+        "recall_difference": -0.111008300247879
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp245",
+      "year": 2060,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.31186504631696066,
+        "recall_difference": -0.1112554507756837
+      },
+      "relative_P95_3": {
+        "fraction": 0.05043907759329604,
+        "recall_difference": -0.10398440058239602
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp245",
+      "year": 2070,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.3528103590059049,
+        "recall_difference": -0.09029931966634827
+      },
+      "relative_P95_3": {
+        "fraction": 0.04164156611297433,
+        "recall_difference": -0.09535366845579704
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp245",
+      "year": 2080,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.18512332703869921,
+        "recall_difference": -0.0969979434105805
+      },
+      "relative_P95_3": {
+        "fraction": 0.02137220291997142,
+        "recall_difference": -0.17403779408971812
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp245",
+      "year": 2090,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.3971367174769926,
+        "recall_difference": -0.10431147362639223
+      },
+      "relative_P95_3": {
+        "fraction": 0.05963816525650242,
+        "recall_difference": -0.11395092765326117
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp585",
+      "year": 2020,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.17752387532683248,
+        "recall_difference": -0.13519728564795586
+      },
+      "relative_P95_3": {
+        "fraction": 0.0004946162808963156,
+        "recall_difference": 0
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp585",
+      "year": 2030,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.20999042902924892,
+        "recall_difference": -0.08036057261769669
+      },
+      "relative_P95_3": {
+        "fraction": 0.00039093888423077477,
+        "recall_difference": 0.03414012076177078
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp585",
+      "year": 2040,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.2799162361663198,
+        "recall_difference": -0.08982385693865504
+      },
+      "relative_P95_3": {
+        "fraction": 0.00012049114710693717,
+        "recall_difference": 0
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp585",
+      "year": 2050,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.16931946186973904,
+        "recall_difference": -0.1463493291485837
+      },
+      "relative_P95_3": {
+        "fraction": 0.003330332929645919,
+        "recall_difference": -0.01640071344114966
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp585",
+      "year": 2060,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.4328716687474917,
+        "recall_difference": -0.0742118225635247
+      },
+      "relative_P95_3": {
+        "fraction": 0.018010096130768045,
+        "recall_difference": -0.11991312357851476
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp585",
+      "year": 2070,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.5097863737566587,
+        "recall_difference": -0.06279844928542411
+      },
+      "relative_P95_3": {
+        "fraction": 0.07444052094282846,
+        "recall_difference": -0.1695693221867724
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp585",
+      "year": 2080,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.5941802705259136,
+        "recall_difference": -0.10090353503554414
+      },
+      "relative_P95_3": {
+        "fraction": 0.04875788036022494,
+        "recall_difference": -0.11498280337417074
+      }
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "scenario": "ssp585",
+      "year": 2090,
+      "run": 47774207840,
+      "historical_P95_3": {
+        "fraction": 0.6607421462964215,
+        "recall_difference": -0.08277984848310531
+      },
+      "relative_P95_3": {
+        "fraction": 0.09901874421616357,
+        "recall_difference": -0.11905496535567772
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp245",
+      "year": 2020,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.05342804544625661,
+        "recall_difference": -0.020355350615921697
+      },
+      "relative_P95_3": {
+        "fraction": 0.0025597905416471192,
+        "recall_difference": -0.001884868750457004
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp245",
+      "year": 2030,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.054404279180482025,
+        "recall_difference": 0.03450831895855794
+      },
+      "relative_P95_3": {
+        "fraction": 0.008045887550119094,
+        "recall_difference": -0.007692489945922953
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp245",
+      "year": 2040,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.14644917881158953,
+        "recall_difference": 0.017125101448338474
+      },
+      "relative_P95_3": {
+        "fraction": 0.01913559585316581,
+        "recall_difference": -0.05650503209688349
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp245",
+      "year": 2050,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.08391751082166841,
+        "recall_difference": -0.021523523977277338
+      },
+      "relative_P95_3": {
+        "fraction": 0.013472388803546995,
+        "recall_difference": -0.002194223671504325
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp245",
+      "year": 2060,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.133979010390404,
+        "recall_difference": -0.023853109610271827
+      },
+      "relative_P95_3": {
+        "fraction": 0.023133482657212046,
+        "recall_difference": 0.000923591708053051
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp245",
+      "year": 2070,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.1178917206076855,
+        "recall_difference": -0.02688007818622079
+      },
+      "relative_P95_3": {
+        "fraction": 0.010338305653182176,
+        "recall_difference": -0.02820193897916191
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp245",
+      "year": 2080,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.14514505471121042,
+        "recall_difference": -0.03170366184195983
+      },
+      "relative_P95_3": {
+        "fraction": 0.02935858641658738,
+        "recall_difference": -0.02584431550387567
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp245",
+      "year": 2090,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.25540244000043955,
+        "recall_difference": -0.0356367624511847
+      },
+      "relative_P95_3": {
+        "fraction": 0.045703974348479906,
+        "recall_difference": -0.018029394498035416
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp585",
+      "year": 2020,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.07176555404165035,
+        "recall_difference": -0.030536609792529913
+      },
+      "relative_P95_3": {
+        "fraction": 0.003335148673094049,
+        "recall_difference": -0.07510373137649415
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp585",
+      "year": 2030,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.05656138385023972,
+        "recall_difference": 0.009015110472001885
+      },
+      "relative_P95_3": {
+        "fraction": 0.00447128962146417,
+        "recall_difference": 0.02510055211385983
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp585",
+      "year": 2040,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.11144599419814644,
+        "recall_difference": -0.03133583986407191
+      },
+      "relative_P95_3": {
+        "fraction": 0.014111554636600231,
+        "recall_difference": -0.024081322072371167
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp585",
+      "year": 2050,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.09573536959644958,
+        "recall_difference": -0.0299019328119987
+      },
+      "relative_P95_3": {
+        "fraction": 0.0028305445970277766,
+        "recall_difference": -0.03146326481525892
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp585",
+      "year": 2060,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.20117801521603082,
+        "recall_difference": -0.024629995707896236
+      },
+      "relative_P95_3": {
+        "fraction": 0.03425024832830037,
+        "recall_difference": -0.027142249764975278
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp585",
+      "year": 2070,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.3091344277101841,
+        "recall_difference": -0.03445132453478243
+      },
+      "relative_P95_3": {
+        "fraction": 0.02623107874226562,
+        "recall_difference": -0.05699545408708745
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp585",
+      "year": 2080,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.2907602955714618,
+        "recall_difference": -0.04211314454059334
+      },
+      "relative_P95_3": {
+        "fraction": 0.03312244831227167,
+        "recall_difference": -0.04948911824245967
+      }
+    },
+    {
+      "gcm": "CAMS-CSM1-0",
+      "scenario": "ssp585",
+      "year": 2090,
+      "run": 47755945320,
+      "historical_P95_3": {
+        "fraction": 0.3105329720865509,
+        "recall_difference": -0.04437419201712571
+      },
+      "relative_P95_3": {
+        "fraction": 0.060663396949016984,
+        "recall_difference": -0.0450293968466104
+      }
+    }
+  ]
+}
