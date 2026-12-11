@@ -24,19 +24,21 @@ for ax,(threshold,metric,scale,label) in zip(axes,[("historical_P95","rmse_K",1,
         ax.scatter(np.array(v["seed_effects"])*scale,np.full(5,i)+.13,s=10,color="#999999",alpha=.65)
         ax.plot(m,i,"o",color="#0072B2" if lo*hi>0 else "#555555")
     ax.axvline(0,color="black",ls="--",lw=.8);ax.set_xlabel(label);ax.set_yticks(y,labels)
-axes[0].invert_yaxis();axes[1].set_xlim(-35,15);axes[2].set_xlim(-35,15)
+axes[0].invert_yaxis();
 save(fig,"fig1_extended_capacity")
 cnn=load("revision_t4_cnn_future_summary")["rows"];exp=load("revision_t2_future_summary")["rows"]
-fig,axes=plt.subplots(1,2,figsize=(8,3.5),layout="constrained")
+lr=json.loads(Path("lr/lr_sensitivity_results.json").read_text())
+fig,axes=plt.subplots(1,2,figsize=(10,3.5),layout="constrained")
 for ax,scenario in zip(axes,("ssp245","ssp585")):
     d=next(r["result"] for r in cnn if r["scenario"]==scenario);e=next(r["result"] for r in exp if r["scenario"]==scenario)
-    for i,(name,values,prefix) in enumerate([("CNN",d,"cnn"),("Pseudo-D2",e,"pseudo"),("D2-long",e,"long")]):
+    original={f"original-{cfg}-seed{s}":{"event3":{"event_day_recall":lr["scenarios"][scenario]["events"]["3"]["models"][f"{cfg}-lr0.001-seed{s}"]["event_day_recall"]}} for cfg in ("S1","S2") for s in (11,22,33)}
+    for i,(name,values,prefix) in enumerate([("Original FNO",original,"original"),("CNN",d,"cnn"),("Pseudo-D2",e,"pseudo"),("D2-long",e,"long")]):
         for j,cfg in enumerate(("S1","S2")):
             vals=np.array([values[f"{prefix}-{cfg}-seed{s}"]["event3"]["event_day_recall"]*100 for s in (11,22,33)])
             x=i+(j-.5)*.3
             ax.scatter(np.full(3,x),vals,color=("#0072B2","#D55E00")[j],s=18,alpha=.55)
             ax.plot(x,vals.mean(),marker="_",markersize=16,mew=2,color=("#0072B2","#D55E00")[j],label=cfg if i==0 else None)
-    ax.set_xticks(range(3),["CNN","Pseudo-D2","D2-long"]);ax.set_ylim(35,100);ax.set_title(scenario.upper());ax.set_ylabel("Historical P95 event recall (%)");ax.legend(frameon=False)
+    ax.set_xticks(range(4),["Original FNO","CNN","Pseudo-D2","D2-long"]);ax.set_ylim(0,100);ax.set_title(scenario.upper());ax.set_ylabel("Historical P95 event recall (%)");ax.legend(frameon=False)
 save(fig,"fig2_protocol_controls")
 land=sorted(load("submission_land_all_gcm_summary")["rows"],key=lambda r:(r["gcm"],r["scenario"]))
 fig,axes=plt.subplots(1,2,figsize=(10,3.8),layout="constrained")
