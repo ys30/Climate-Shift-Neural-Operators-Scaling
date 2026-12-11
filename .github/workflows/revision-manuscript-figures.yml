@@ -14,6 +14,12 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install numpy matplotlib
+      - uses: actions/download-artifact@v4
+        with:
+          name: awi-lr-evaluation
+          run-id: 47587663963
+          github-token: ${{ github.token }}
+          path: lr
       - run: python scripts/plot_revision_figures.py
       - uses: actions/upload-artifact@v4
         with:
